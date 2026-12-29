@@ -4051,5 +4051,19 @@
 "es": "Apagado, {}",
 "pap": "Pagá, {}",
 "nl": "Uit, {}"
+},
+"Louvri Kay Premium dirèk kòm paj akèy": {
+"fr": "Ouvrir Kay Premium directement comme page d'accueil",
+"en": "Open Kay Premium first, as the home page",
+"es": "Abrir Kay Premium directamente como página de inicio",
+"pap": "Habri Kay Premium direkt komo página prinsipal",
+"nl": "Kay Premium meteen openen als startpagina"
+},
+"Tout moun nan kay la ap tonbe sou paj sa a lè yo louvri Home Assistant.": {
+"fr": "Tout le monde dans la maison arrivera sur cette page en ouvrant Home Assistant.",
+"en": "Everyone in the home lands on this page when they open Home Assistant.",
+"es": "Todos en casa verán esta página al abrir Home Assistant.",
+"pap": "Tur hende den kas ta yega na e página akí ora nan habri Home Assistant.",
+"nl": "Iedereen in huis komt op deze pagina als Home Assistant wordt geopend."
 }
 }

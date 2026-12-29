@@ -577,3 +577,5 @@ Alam nan ap limen.|L'alarme s'active.|The alarm is arming.|La alarma se está ac
 Men alam nan pa limen. Verifye l.|Mais l'alarme ne s'est pas activée. Vérifiez-la.|But the alarm did not turn on. Check it.|Pero la alarma no se activó. Revísala.|Pero e alarma no a sende. Chèk e.|Maar het alarm ging niet aan. Controleer het.
 Poko genyen|Pas encore|None yet|Todavía no|Ainda no|Nog geen
 Etenn, {}|Éteint, {}|Off, {}|Apagado, {}|Pagá, {}|Uit, {}
+Louvri Kay Premium dirèk kòm paj akèy|Ouvrir Kay Premium directement comme page d'accueil|Open Kay Premium first, as the home page|Abrir Kay Premium directamente como página de inicio|Habri Kay Premium direkt komo página prinsipal|Kay Premium meteen openen als startpagina
+Tout moun nan kay la ap tonbe sou paj sa a lè yo louvri Home Assistant.|Tout le monde dans la maison arrivera sur cette page en ouvrant Home Assistant.|Everyone in the home lands on this page when they open Home Assistant.|Todos en casa verán esta página al abrir Home Assistant.|Tur hende den kas ta yega na e página akí ora nan habri Home Assistant.|Iedereen in huis komt op deze pagina als Home Assistant wordt geopend.

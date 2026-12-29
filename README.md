@@ -1,4 +1,4 @@
-# Kay Premium pou Home Assistant (0.6.2)
+# Kay Premium pou Home Assistant (0.6.3)
 
 Yon ekran premium an 6 lang ki li chanm ak aparèy Home Assistant ou genyen, nan nenpòt kay.
 
@@ -9,7 +9,7 @@ Yon ekran premium an 6 lang ki li chanm ak aparèy Home Assistant ou genyen, nan
 1. Nan Home Assistant, louvri **Settings > Marketplace > Add from link**. Kole `https://github.com/hitprollc/kay-premium`.
 2. Louvri **Kay Premium** nan lis la, enstale l, epi rekòmanse Home Assistant.
 3. Louvri **Settings > Devices & services > Add integration**, chèche **Kay Premium**, epi konfime.
-4. Touche **Kay Premium** nan meni a. Bouton reglaj la anlè adwat.
+4. Touche **Kay Premium** nan meni a. Nan dènye etap gid la, ou ka fè li louvri dirèk kòm paj akèy.
 
 Mizajou yo parèt nan **Settings**. Reglaj, chanm ak woutin ou yo rete lè ou fè yon mizajou.
 
@@ -25,7 +25,7 @@ San Marketplace: kopye dosye `custom_components/kay_premium` nan dosye `config/c
 
 - `kay_premium.ask`: ekri yon demand, resevwa repons lan
 
-## Nouvo nan 0.6.2
+## Nouvo nan 0.6.3
 
 Tout reglaj yo nan paj **Sistèm**, kat **Fonksyon yo**.
 

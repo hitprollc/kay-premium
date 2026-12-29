@@ -385,6 +385,19 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     return True
 
 
+async def async_remove_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
+    """Give the first page back to Home Assistant, or everyone would land on a page that is gone."""
+    try:
+        from homeassistant.components.frontend.storage import async_system_store
+
+        store = await async_system_store(hass)
+    except ImportError:
+        return
+    core = store.data.get("core") or {}
+    if core.get("default_panel") == PANEL_URL:
+        await store.async_set_item("core", {**core, "default_panel": "lovelace"})
+
+
 def _admin(hass: HomeAssistant, manager: Manager) -> dict:
     """What only an administrator sees. No key and no address of a link."""
     engine = engine_for(hass, manager.config)
