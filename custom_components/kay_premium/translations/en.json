@@ -1,0 +1,128 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kay Premium",
+        "description": "Add the Kay Premium dashboard to the sidebar?"
+      }
+    }
+  },
+  "services": {
+    "mode": {
+      "name": "Run a mode",
+      "description": "Sets the lights, media players and alarm in one step.",
+      "fields": {
+        "mode": {
+          "name": "Mode",
+          "description": "Which mode to run."
+        },
+        "code": {
+          "name": "Code",
+          "description": "Alarm code, only if your alarm needs one. It is not stored."
+        }
+      }
+    },
+    "dismiss": {
+      "name": "Dismiss advice",
+      "description": "Hides one piece of advice until it comes back.",
+      "fields": {
+        "key": {
+          "name": "Key",
+          "description": "The key of the advice."
+        }
+      }
+    },
+    "check": {
+      "name": "Check the home now",
+      "description": "Runs the watcher at once."
+    },
+    "test_notify": {
+      "name": "Send a test notification",
+      "description": "Sends a test to the chosen phones."
+    },
+    "run_routine": {
+      "name": "Run a routine now",
+      "description": "Runs one Kay Premium routine at once.",
+      "fields": {
+        "id": {
+          "name": "ID",
+          "description": "The id of the routine."
+        }
+      }
+    },
+    "report": {
+      "name": "Send the report",
+      "description": "Sends the daily report now."
+    },
+    "ask": {
+      "name": "Ask the assistant",
+      "description": "Runs a command or asks the chosen AI.",
+      "fields": {
+        "text": {
+          "name": "Text",
+          "description": "What to ask."
+        },
+        "conversation_id": {
+          "name": "Conversation",
+          "description": "Continue an earlier conversation."
+        }
+      }
+    }
+  },
+  "selector": {
+    "mode": {
+      "options": {
+        "fim": "Movie",
+        "sware": "Evening",
+        "domi": "Sleep",
+        "soti": "Leaving",
+        "off": "All off"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kay Premium",
+        "description": "What do you want to connect?",
+        "menu_options": {
+          "whatsapp": "WhatsApp",
+          "cloud": "Cloud for backups"
+        }
+      },
+      "whatsapp": {
+        "title": "WhatsApp",
+        "description": "Fill this in to write to your home on WhatsApp. Leave the phone number ID empty to turn it off.\n\nIn Meta, Webhook > Callback URL: `{url}`\n\nVerify token: `{verify}`\n\nIf the callback URL shows -, this home has no public https address yet (Home Assistant Cloud or your own domain).",
+        "data": {
+          "phone_id": "Phone number ID",
+          "token": "Access token (empty keeps the saved one)",
+          "secret": "App secret (empty keeps the saved one)",
+          "numbers": "Numbers allowed to write, with country code, separated by commas"
+        }
+      },
+      "cloud": {
+        "title": "Cloud",
+        "description": "Keep a copy of Home Assistant's backups outside the home. Works with STRG and other storage that speaks S3. Leave the address empty to turn it off.\n\nSTRG addresses: `https://s3.us-east-1.strg.net` or `https://s3.eu-central-1.strg.net`, whichever region holds your bucket.\n\nMake a key for this one bucket only, with Full Access. After saving, choose this place in Settings > System > Backups, and keep the backup encryption key somewhere safe outside the home: without it nobody can open the copies.",
+        "data": {
+          "endpoint": "Address (endpoint)",
+          "bucket": "Bucket",
+          "key": "Access key ID",
+          "secret": "Secret access key (empty keeps the saved one)",
+          "folder": "Folder for this home"
+        }
+      }
+    },
+    "error": {
+      "bad_id": "The ID has digits only.",
+      "required": "This is required.",
+      "bad_number": "Write each number with its country code, for example +59995551234.",
+      "invalid_auth": "Meta refused this ID or token.",
+      "cannot_connect": "Meta could not be reached.",
+      "bad_address": "Use an https address without a path. Plain http is only for a machine at home, by its IP address.",
+      "bad_folder": "Use only letters without accents, digits, - and _.",
+      "bad_key": "The cloud refused the key, or the key may not write and erase here. Check the region too.",
+      "no_bucket": "This bucket was not found at this address.",
+      "no_cloud": "The cloud could not be reached."
+    }
+  }
+}

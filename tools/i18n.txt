@@ -1,0 +1,579 @@
+Kay|Maison|Home|Casa|Kas|Huis
+Tablo|Tableau|Dashboard|Panel|Tablero|Dashboard
+Medya|Médias|Media|Medios|Media|Media
+Sistèm|Système|System|Sistema|Sistema|Systeem
+Fim|Film|Movie|Película|Pelíkula|Film
+Sware|Soirée|Evening|Noche|Anochi|Avond
+Dòmi|Dormir|Sleep|Dormir|Drumi|Slapen
+Mwen soti|Je sors|Leaving|Me voy|Mi ta sali|Ik ga weg
+Etenn tout|Tout éteindre|All off|Apagar todo|Paga tur kos|Alles uit
+Salon|Salon|Living room|Sala|Sala|Woonkamer
+Kizin|Cuisine|Kitchen|Cocina|Kushina|Keuken
+Chanm|Chambre|Bedroom|Habitación|Kamber|Slaapkamer
+Twalèt|Salle de bain|Bathroom|Baño|Baño|Badkamer
+Deyò|Dehors|Outdoors|Exterior|Pafó|Buiten
+Lòt|Autre|Other|Otro|Otro|Overig
+Lò|Or|Gold|Oro|Oro|Goud
+Forè|Forêt|Forest|Bosque|Mondi|Bos
+Lanmè|Mer|Sea|Mar|Laman|Zee
+Solèy|Soleil|Sun|Sol|Solo|Zon
+Klè|Clair|Light|Claro|Kla|Licht
+Lè otomatik|Heure automatique|Automatic time|Hora automática|Ora outomátiko|Automatische tijd
+Lajounen|Journée|Daytime|Día|Den dia|Overdag
+Solèy kouche|Coucher du soleil|Sunset|Atardecer|Bahada di solo|Zonsondergang
+Lannwit|Nuit|Night|Noche|Anochi|Nacht
+solèy|ensoleillé|sunny|soleado|solo|zonnig
+syèl klè|ciel clair|clear sky|cielo despejado|shelu kla|heldere hemel
+nwaj|nuageux|cloudy|nublado|nubia|bewolkt
+kèk nyaj|quelques nuages|partly cloudy|algo nublado|poko nubia|half bewolkt
+lapli|pluie|rain|lluvia|áwaseru|regen
+gwo lapli|forte pluie|heavy rain|lluvia fuerte|áwaseru pisá|zware regen
+zèklè|éclairs|lightning|relámpagos|welek|bliksem
+loraj|orage|thunderstorm|tormenta|tempestat|onweer
+bwouya|brouillard|fog|niebla|neblina|mist
+van|vent|windy|viento|bientu|wind
+nèj|neige|snow|nieve|sneu|sneeuw
+grèl|grêle|hail|granizo|hagel|hagel
+move tan|mauvais temps|severe weather|mal tiempo|mal tempu|noodweer
+Dimanch|Dimanche|Sunday|Domingo|Djadumingu|Zondag
+Lendi|Lundi|Monday|Lunes|Djaluna|Maandag
+Madi|Mardi|Tuesday|Martes|Djamars|Dinsdag
+Mèkredi|Mercredi|Wednesday|Miércoles|Djarason|Woensdag
+Jedi|Jeudi|Thursday|Jueves|Djaweps|Donderdag
+Vandredi|Vendredi|Friday|Viernes|Djabièrnè|Vrijdag
+Samdi|Samedi|Saturday|Sábado|Djasabra|Zaterdag
+janvye|janvier|January|enero|yanüari|januari
+fevriye|février|February|febrero|febrüari|februari
+mas|mars|March|marzo|mart|maart
+avril|avril|April|abril|aprel|april
+me|mai|May|mayo|mei|mei
+jen|juin|June|junio|yüni|juni
+jiyè|juillet|July|julio|yüli|juli
+out|août|August|agosto|ougùstùs|augustus
+septanm|septembre|September|septiembre|sèptèmber|september
+oktòb|octobre|October|octubre|òktober|oktober
+novanm|novembre|November|noviembre|novèmber|november
+desanm|décembre|December|diciembre|desèmber|december
+Len|Lun|Mon|Lun|Lun|Ma
+Mad|Mar|Tue|Mar|Mar|Di
+Mèk|Mer|Wed|Mié|Ras|Wo
+Jed|Jeu|Thu|Jue|Wep|Do
+Van|Ven|Fri|Vie|Bie|Vr
+Sam|Sam|Sat|Sáb|Sab|Za
+Dim|Dim|Sun|Dom|Dum|Zo
+Jodi a|Aujourd'hui|Today|Hoy|Awe|Vandaag
+Demen|Demain|Tomorrow|Mañana|Mañan|Morgen
+Yè|Hier|Yesterday|Ayer|Ayera|Gisteren
+Bonjou {}|Bonjour {}|Good morning {}|Buenos días {}|Bon dia {}|Goedemorgen {}
+Bon apremidi {}|Bon après-midi {}|Good afternoon {}|Buenas tardes {}|Bon tardi {}|Goedemiddag {}
+Bonswa {}|Bonsoir {}|Good evening {}|Buenas noches {}|Bon nochi {}|Goedenavond {}
+{} chanm limen|{} pièces allumées|{} rooms lit|{} habitaciones con luz|{} kamber ku lus sendé|{} kamers verlicht
+Tout limyè etenn|Toutes les lumières sont éteintes|All lights are off|Todas las luces apagadas|Tur lus ta pagá|Alle lampen zijn uit
+Tout limyè etenn.|Toutes les lumières sont éteintes.|All lights are off.|Todas las luces están apagadas.|Tur lus ta pagá.|Alle lampen zijn uit.
+Etenn yo|Les éteindre|Turn them off|Apagarlas|Paga nan|Uitdoen
+{} limyè limen.|{} lumières allumées.|{} lights on.|{} luces encendidas.|{} lus sendé.|{} lampen aan.
+Alam nan limen.|L'alarme est activée.|The alarm is on.|La alarma está activada.|E alarma ta sendé.|Het alarm staat aan.
+Alam nan etenn.|L'alarme est désactivée.|The alarm is off.|La alarma está desactivada.|E alarma ta pagá.|Het alarm staat uit.
+Alam nan ap sonnen!|L'alarme sonne !|The alarm is ringing!|¡La alarma está sonando!|E alarma ta zona!|Het alarm gaat af!
+Alam nan pa reponn.|L'alarme ne répond pas.|The alarm is not responding.|La alarma no responde.|E alarma no ta kontestá.|Het alarm reageert niet.
+Louvri: {}.|Ouvert : {}.|Open: {}.|Abierto: {}.|Habrí: {}.|Open: {}.
+Pa gen anyen pou repare.|Rien à réparer.|Nothing needs fixing.|Nada que reparar.|No tin nada pa drecha.|Er hoeft niets gerepareerd te worden.
+Dlo ap koule|Fuite d'eau|Water leak|Fuga de agua|Awa ta lèk|Waterlek
+Lafimen|Fumée|Smoke|Humo|Huma|Rook
+Gaz|Gaz|Gas|Gas|Gas|Gas
+Monoksid kabòn|Monoxyde de carbone|Carbon monoxide|Monóxido de carbono|Monóksido di karbon|Koolmonoxide
+{}: {}. Al verifye touswit.|{} : {}. Vérifiez tout de suite.|{}: {}. Check right away.|{}: {}. Verifíquelo enseguida.|{}: {}. Bai wak mesora.|{}: {}. Controleer het meteen.
+Alam nan ap sonnen: {}.|L'alarme sonne : {}.|The alarm is ringing: {}.|La alarma está sonando: {}.|E alarma ta zona: {}.|Het alarm gaat af: {}.
+{} louvri, epi pa gen moun lakay la.|{} est ouvert et personne n'est à la maison.|{} is open and nobody is home.|{} está abierto y no hay nadie en casa.|{} ta habrí i no tin hende na kas.|{} is open en er is niemand thuis.
+{} limyè rete limen, epi pa gen moun lakay la.|{} lumières sont restées allumées et personne n'est à la maison.|{} lights are still on and nobody is home.|{} luces siguen encendidas y no hay nadie en casa.|{} lus a keda sendé i no tin hende na kas.|{} lampen zijn nog aan en er is niemand thuis.
+{}: batri a fèb.|{} : pile faible.|{}: low battery.|{}: batería baja.|{}: bateria ta abou.|{}: batterij bijna leeg.
+{}: batri a rete {} %.|{} : il reste {} % de pile.|{}: battery at {} %.|{}: queda {} % de batería.|{}: a sobra {} % di bateria.|{}: batterij op {} %.
+{} pa reponn.|{} ne répond pas.|{} is not responding.|{} no responde.|{} no ta kontestá.|{} reageert niet.
+{} konsome plis pase {} W depi {} minit.|{} consomme plus de {} W depuis {} minutes.|{} has used more than {} W for {} minutes.|{} consume más de {} W desde hace {} minutos.|{} ta usa mas ku {} W pa {} minüt kaba.|{} verbruikt al meer dan {} W gedurende {} minuten.
+Kay {} pa voye nouvèl ankò.|La maison {} n'envoie plus de nouvelles.|Home {} has stopped reporting.|La casa {} dejó de enviar informes.|Kas {} no ta manda informe mas.|Huis {} stuurt geen berichten meer.
+Mouvman devan {}.|Mouvement devant {}.|Movement at {}.|Movimiento en {}.|Moveshon dilanti di {}.|Beweging bij {}.
+Yon moun tounen. Mòd vakans lan etenn.|Quelqu'un est rentré. Le mode vacances est désactivé.|Someone came back. Vacation mode is off.|Alguien volvió. El modo vacaciones está apagado.|Un hende a bolbe. Modo vakashon ta pagá.|Er is iemand terug. De vakantiestand is uit.
+Tiyo dlo a fèmen poukont li.|L'arrivée d'eau s'est fermée toute seule.|The water valve closed by itself.|La llave de agua se cerró sola.|E kranchi di awa a sera su mes.|De waterkraan is vanzelf dichtgegaan.
+Tiyo dlo a PA fèmen. Al fèmen l ak men w.|L'arrivée d'eau ne s'est PAS fermée. Fermez-la à la main.|The water valve did NOT close. Close it by hand.|La llave de agua NO se cerró. Ciérrela a mano.|E kranchi di awa NO a sera. Ser'é ku man.|De waterkraan is NIET dichtgegaan. Doe hem met de hand dicht.
+Tès: avètisman yo mache.|Test : les notifications marchent.|Test: alerts are working.|Prueba: los avisos funcionan.|Tèst: e avisonan ta traha.|Test: de meldingen werken.
+Woutin «{}» fèt.|Routine « {} » exécutée.|Routine «{}» done.|Rutina «{}» hecha.|Rutina «{}» kla.|Routine «{}» uitgevoerd.
+Woutin «{}»: {} aparèy pa reponn.|Routine « {} » : {} appareils ne répondent pas.|Routine «{}»: {} devices did not respond.|Rutina «{}»: {} aparatos no responden.|Rutina «{}»: {} aparato no a kontestá.|Routine «{}»: {} apparaten reageerden niet.
+Woutin «{}» fèt, men alam nan pa limen: {}.|Routine « {} » exécutée, mais l'alarme n'est pas activée : {}.|Routine «{}» done, but the alarm is not on: {}.|Rutina «{}» hecha, pero la alarma no se activó: {}.|Rutina «{}» kla, pero e alarma no a sende: {}.|Routine «{}» uitgevoerd, maar het alarm staat niet aan: {}.
+li bezwen yon kòd|elle demande un code|it needs a code|necesita un código|e mester di un kódigo|er is een code nodig
+li pa reponn byen|elle ne répond pas bien|it did not respond properly|no responde bien|e no ta kontestá bon|het reageerde niet goed
+Tout moun soti, men alam nan bezwen yon kòd. Louvri Kay Premium pou limen l.|Tout le monde est sorti, mais l'alarme demande un code. Ouvrez Kay Premium pour l'activer.|Everyone left, but the alarm needs a code. Open Kay Premium to turn it on.|Todos salieron, pero la alarma necesita un código. Abra Kay Premium para activarla.|Tur hende a sali, pero e alarma mester di un kódigo. Habri Kay Premium pa sende e.|Iedereen is weg, maar het alarm vraagt een code. Open Kay Premium om het aan te zetten.
+Tout moun soti, men alam nan pa reponn. Verifye l.|Tout le monde est sorti, mais l'alarme ne répond pas. Vérifiez-la.|Everyone left, but the alarm is not responding. Check it.|Todos salieron, pero la alarma no responde. Verifíquela.|Tur hende a sali, pero e alarma no ta kontestá. Chèk e.|Iedereen is weg, maar het alarm reageert niet. Controleer het.
+Tout moun soti, men alam nan pa limen. Verifye pòt yo.|Tout le monde est sorti, mais l'alarme ne s'active pas. Vérifiez les portes.|Everyone left, but the alarm did not turn on. Check the doors.|Todos salieron, pero la alarma no se activó. Verifique las puertas.|Tur hende a sali, pero e alarma no a sende. Chèk e portanan.|Iedereen is weg, maar het alarm ging niet aan. Controleer de deuren.
+Tout moun soti. Alam nan limen poukont li.|Tout le monde est sorti. L'alarme s'est activée toute seule.|Everyone left. The alarm turned on by itself.|Todos salieron. La alarma se activó sola.|Tur hende a sali. E alarma a sende su mes.|Iedereen is weg. Het alarm is vanzelf aangegaan.
+Byenveni. Antre kòd la pou etenn alam nan.|Bienvenue. Entrez le code pour désactiver l'alarme.|Welcome. Enter the code to turn off the alarm.|Bienvenido. Ingrese el código para desactivar la alarma.|Bon biní. Yena e kódigo pa paga e alarma.|Welkom. Voer de code in om het alarm uit te zetten.
+Alam nan pa etenn. Etenn li ak men w.|L'alarme ne s'est pas désactivée. Désactivez-la à la main.|The alarm did not turn off. Turn it off by hand.|La alarma no se desactivó. Desactívela a mano.|E alarma no a paga. Paga e ku man.|Het alarm ging niet uit. Zet het met de hand uit.
+Byenveni. Alam nan etenn poukont li.|Bienvenue. L'alarme s'est désactivée toute seule.|Welcome. The alarm turned off by itself.|Bienvenido. La alarma se desactivó sola.|Bon biní. E alarma a paga su mes.|Welkom. Het alarm is vanzelf uitgegaan.
+Mesaj WhatsApp soti nan …{}.|Message WhatsApp de …{}.|WhatsApp message from …{}.|Mensaje de WhatsApp de …{}.|Mensahe di WhatsApp for di …{}.|WhatsApp-bericht van …{}.
+Mòd fim limen.|Mode film activé.|Movie mode is on.|Modo película activado.|Modo pelíkula ta sendé.|De filmstand staat aan.
+Mòd sware limen.|Mode soirée activé.|Evening mode is on.|Modo noche activado.|Modo anochi ta sendé.|De avondstand staat aan.
+Bòn nwit. Kay la pare pou dòmi.|Bonne nuit. La maison est prête pour dormir.|Good night. The house is ready for sleep.|Buenas noches. La casa está lista para dormir.|Bon nochi. E kas ta kla pa drumi.|Welterusten. Het huis is klaar voor de nacht.
+Kay la nan mòd «Mwen soti».|La maison est en mode « Je sors ».|The house is in «Leaving» mode.|La casa está en modo «Me voy».|E kas ta den modo «Mi ta sali».|Het huis staat in de stand «Ik ga weg».
+Tout bagay etenn.|Tout est éteint.|Everything is off.|Todo está apagado.|Tur kos ta pagá.|Alles is uit.
+Ou ka ekri: «kay la», «etenn limye», «mod fim», «mod sware», «mod domi», «mwen soti» oswa «etenn tout». Pou sekirite, mwen pa ka etenn alam nan ni louvri yon pòt.|Vous pouvez écrire : « la maison », « éteins les lumières », « mode film », « mode soirée », « mode dormir », « je sors » ou « éteins tout ». Par sécurité, je ne peux ni désactiver l'alarme ni ouvrir une porte.|You can write: «the house», «lights off», «movie mode», «evening mode», «sleep mode», «leaving» or «everything off». For safety, I cannot turn off the alarm or open a door.|Puede escribir: «la casa», «apaga las luces», «modo película», «modo noche», «modo dormir», «me voy» o «apaga todo». Por seguridad, no puedo desactivar la alarma ni abrir una puerta.|Bo por skibi: «e kas», «paga e lusnan», «pelíkula», «anochi», «drumi», «mi ta sali» òf «paga tur kos». Pa siguridat, mi no por paga e alarma ni habri un porta.|Je kunt schrijven: «het huis», «lampen uit», «filmstand», «avondstand», «slaapstand», «ik ga weg» of «alles uit». Voor de veiligheid kan ik het alarm niet uitzetten en geen deur openen.
+Oswa jis ekri sa ou vle ak pwòp mo pa w.|Ou écrivez simplement ce que vous voulez avec vos mots.|Or just write what you want in your own words.|O escriba lo que quiera con sus propias palabras.|Òf djis skibi loke bo ke den bo mes palabra.|Of schrijf gewoon in je eigen woorden wat je wilt.
+Mwen pa konprann.|Je ne comprends pas.|I do not understand.|No entiendo.|Mi no ta komprondé.|Ik begrijp het niet.
+Men {} aparèy pa reponn.|Mais {} appareils ne répondent pas.|But {} devices did not respond.|Pero {} aparatos no responden.|Pero {} aparato no a kontestá.|Maar {} apparaten reageerden niet.
+Alam nan PA limen: li mande yon kòd. Limen l nan aplikasyon an.|L'alarme n'est PAS activée : elle demande un code. Activez-la dans l'application.|The alarm is NOT on: it needs a code. Turn it on in the app.|La alarma NO está activada: pide un código. Actívela en la aplicación.|E alarma NO ta sendé: e ta pidi un kódigo. Sende e den e app.|Het alarm staat NIET aan: het vraagt een code. Zet het aan in de app.
+Alam nan PA limen: li pa reponn byen.|L'alarme n'est PAS activée : elle ne répond pas bien.|The alarm is NOT on: it did not respond properly.|La alarma NO está activada: no responde bien.|E alarma NO ta sendé: e no ta kontestá bon.|Het alarm staat NIET aan: het reageerde niet goed.
+IA a pa reponn. Eseye ankò talè.|L'IA ne répond pas. Réessayez plus tard.|The AI is not responding. Try again later.|La IA no responde. Intente más tarde.|E IA no ta kontestá. Purba atrobe despues.|De AI reageert niet. Probeer het straks opnieuw.
+IA a pa ka reponn kounye a. Verifye kont li, oswa eseye ankò talè.|L'IA ne peut pas répondre maintenant. Vérifiez son compte ou réessayez plus tard.|The AI cannot answer now. Check its account or try again later.|La IA no puede responder ahora. Verifique su cuenta o intente más tarde.|E IA no por kontestá awor. Chèk su kuenta òf purba despues.|De AI kan nu niet antwoorden. Controleer het account of probeer het straks opnieuw.
+IA a pa voye repons.|L'IA n'a pas envoyé de réponse.|The AI sent no answer.|La IA no envió respuesta.|E IA no a manda kontesta.|De AI gaf geen antwoord.
+Mesaj vwa poko regle. Ekri mesaj la.|Les messages vocaux ne sont pas encore réglés. Écrivez le message.|Voice messages are not set up yet. Write the message.|Los mensajes de voz no están configurados. Escriba el mensaje.|Mensahe di bos no ta kla ainda. Skibi e mensahe.|Spraakberichten zijn nog niet ingesteld. Typ het bericht.
+Motè vwa a pa konprann lang sa a. Ekri mesaj la.|Le moteur vocal ne comprend pas cette langue. Écrivez le message.|The voice engine does not know this language. Write the message.|El motor de voz no entiende este idioma. Escriba el mensaje.|E motor di bos no ta komprondé e idioma akí. Skibi e mensahe.|De spraakherkenning kent deze taal niet. Typ het bericht.
+Mwen pa tande mesaj la byen. Eseye ankò, oswa ekri l.|Je n'ai pas bien entendu. Réessayez ou écrivez-le.|I did not hear that well. Try again or write it.|No escuché bien. Intente de nuevo o escríbalo.|Mi no a tende bon. Purba atrobe òf skibi e.|Ik heb het niet goed verstaan. Probeer het opnieuw of typ het.
+Mwen ka li mesaj tèks ak mesaj vwa sèlman.|Je peux lire seulement les messages texte et vocaux.|I can only read text and voice messages.|Solo puedo leer mensajes de texto y de voz.|Mi por lesa solamente mensahe di teksto i di bos.|Ik kan alleen tekst en spraakberichten lezen.
+Gen yon pwoblèm. Lòd la ka pa fèt.|Il y a un problème. L'ordre n'a peut-être pas été exécuté.|Something went wrong. The request may not have been done.|Hay un problema. Es posible que la orden no se haya hecho.|Tin un problema. Kisas e òrdu no a wòrdu hasí.|Er ging iets mis. De opdracht is misschien niet uitgevoerd.
+Lyen sa a fini.|Ce lien a expiré.|This link has ended.|Este enlace ha vencido.|E link akí a kaba.|Deze link is verlopen.
+Mande mèt kay la yon nouvo lyen.|Demandez un nouveau lien au propriétaire.|Ask the owner for a new link.|Pida un enlace nuevo al dueño.|Pidi e doño un link nobo.|Vraag de bewoner om een nieuwe link.
+Lyen sa a mache jiska {}.|Ce lien marche jusqu'au {}.|This link works until {}.|Este enlace funciona hasta {}.|E link akí ta traha te ku {}.|Deze link werkt tot {}.
+Aparèy la pa reponn. Eseye ankò.|L'appareil ne répond pas. Réessayez.|The device did not respond. Try again.|El aparato no responde. Intente de nuevo.|E aparato no ta kontestá. Purba atrobe.|Het apparaat reageerde niet. Probeer het opnieuw.
+Di asistan an sa pou l fè|Dites à l'assistant quoi faire|Tell the assistant what to do|Diga al asistente qué hacer|Bisa e asistente kiko hasi|Zeg wat de assistent moet doen
+Egzanp: limen salon 40|Exemple : allume salon 40|Example: turn on living room 40|Ejemplo: enciende sala 40|Ehèmpel: sende sala 40|Voorbeeld: woonkamer aan 40
+Kay la an 3D. Touche yon chanm pou limen l, glise pou vire l.|La maison en 3D. Touchez une pièce pour l'allumer, glissez pour tourner.|The house in 3D. Tap a room to light it, drag to turn.|La casa en 3D. Toque una habitación para encenderla, deslice para girar.|E kas na 3D. Mishi ku un kamber pa sende e, lastra pa bira e.|Het huis in 3D. Tik op een kamer voor licht, sleep om te draaien.
+Paj yo|Pages|Pages|Páginas|Páginanan|Pagina's
+Detay|Détails|Details|Detalles|Detaye|Details
+Detay {}|Détails {}|Details {}|Detalles {}|Detaye {}|Details {}
+Fè l|Go|Go|Hacer|Hasi|Doe het
+Pale|Parler|Speak|Hablar|Papia|Spreek
+Meni Home Assistant|Menu Home Assistant|Home Assistant menu|Menú de Home Assistant|Menú di Home Assistant|Home Assistant-menu
+Ekran repo|Écran de repos|Rest screen|Pantalla de reposo|Pantaya di sosiegu|Rustscherm
+Reglaj|Réglages|Settings|Ajustes|Ahuste|Instellingen
+Tout bagay byen mache|Tout va bien|Everything is fine|Todo funciona bien|Tur kos ta bon|Alles werkt goed
+Tout byen mache|Tout va bien|All is well|Todo bien|Tur kos ta bon|Alles is goed
+{} bagay pou w wè|{} points à voir|{} things to check|{} cosas por revisar|{} kos pa wak|{} dingen om te bekijken
+Asistan ou|Votre assistant|Your assistant|Su asistente|Bo asistente|Je assistent
+Tout bagay an lòd|Tout est en ordre|All in order|Todo en orden|Tur kos na òrdu|Alles in orde
+{} konsèy|{} conseils|{} tips|{} consejos|{} konseho|{} tips
+Wè tout {} konsèy yo|Voir les {} conseils|See all {} tips|Ver los {} consejos|Wak tur {} konseho|Bekijk alle {} tips
+Mete sou lis|Ajouter à la liste|Add to list|Añadir a la lista|Pone riba lista|Zet op de lijst
+Kache konsèy sa a|Masquer ce conseil|Hide this tip|Ocultar este consejo|Skonde e konseho akí|Verberg deze tip
+Chanm yo|Pièces|Rooms|Habitaciones|Kambernan|Kamers
+{} aparèy san chanm|{} appareils sans pièce|{} devices without a room|{} aparatos sin habitación|{} aparato sin kamber|{} apparaten zonder kamer
+Etenn|Éteint|Off|Apagado|Pagá|Uit
+etenn|éteint|off|apagado|pagá|uit
+Limen|Allumé|On|Encendido|Sendé|Aan
+limen|allumé|on|encendido|sendé|aan
+Yon sèl touche|Une seule touche|One touch|Un solo toque|Un solo primi|Eén tik
+Ajanda|Agenda|Calendar|Agenda|Agenda|Agenda
+M ap li ajanda a.|Lecture de l'agenda.|Reading the calendar.|Leyendo la agenda.|Mi ta lesa e agenda.|De agenda wordt gelezen.
+Anyen nan ajanda a.|Rien à l'agenda.|Nothing on the calendar.|Nada en la agenda.|Nada den agenda.|Niets in de agenda.
+{}: lakay|{} : à la maison|{}: home|{}: en casa|{}: na kas|{}: thuis
+{}: pa konnen|{} : inconnu|{}: unknown|{}: desconocido|{}: no konosí|{}: onbekend
+{}: deyò|{} : dehors|{}: away|{}: fuera|{}: pafó|{}: weg
+Alam|Alarme|Alarm|Alarma|Alarma|Alarm
+Alam nan etenn|L'alarme est désactivée|The alarm is off|La alarma está desactivada|E alarma ta pagá|Het alarm staat uit
+Li p ap veye|Elle ne surveille pas|It is not watching|No está vigilando|E no ta vigilá|Het bewaakt nu niet
+Alam nan limen|L'alarme est activée|The alarm is on|La alarma está activada|E alarma ta sendé|Het alarm staat aan
+Ou lakay ou|Vous êtes à la maison|You are home|Usted está en casa|Bo ta na kas|Je bent thuis
+Mòd lannwit|Mode nuit|Night mode|Modo noche|Modo anochi|Nachtstand
+Tout kay la sou siveyans|Toute la maison est surveillée|The whole house is watched|Toda la casa está vigilada|Henter e kas ta vigilá|Het hele huis wordt bewaakt
+Mòd vakans|Mode vacances|Vacation mode|Modo vacaciones|Modo vakashon|Vakantiestand
+Alam nan ap limen|L'alarme s'active|The alarm is arming|La alarma se está activando|E alarma ta sendiendo|Het alarm gaat zo aan
+Ou gen tan soti|Vous avez le temps de sortir|You have time to leave|Tiene tiempo para salir|Bo tin tempu pa sali|Je hebt tijd om weg te gaan
+Alam nan ap tann kòd la|L'alarme attend le code|The alarm is waiting for the code|La alarma espera el código|E alarma ta warda e kódigo|Het alarm wacht op de code
+Etenn li kounye a|Désactivez-la maintenant|Turn it off now|Desactívela ahora|Paga e awor|Zet het nu uit
+ALAM NAN AP SONNEN|L'ALARME SONNE|THE ALARM IS RINGING|LA ALARMA ESTÁ SONANDO|E ALARMA TA ZONA|HET ALARM GAAT AF
+Al verifye touswit|Vérifiez tout de suite|Check right away|Verifique enseguida|Bai wak mesora|Controleer het meteen
+Alam nan ap etenn|L'alarme se désactive|The alarm is turning off|La alarma se está desactivando|E alarma ta pagando|Het alarm gaat uit
+Alam nan pa reponn|L'alarme ne répond pas|The alarm is not responding|La alarma no responde|E alarma no ta kontestá|Het alarm reageert niet
+Verifye koneksyon an|Vérifiez la connexion|Check the connection|Verifique la conexión|Chèk e konekshon|Controleer de verbinding
+Eta alam nan pa konnen|État de l'alarme inconnu|Alarm state unknown|Estado de la alarma desconocido|Estado di alarma no konosí|Status van het alarm onbekend
+Mwen lakay|Je suis là|Home|En casa|Mi ta na kas|Ik ben thuis
+Mwen deyò|Je suis dehors|Away|Fuera|Mi ta pafó|Ik ben weg
+Pa gen alam konekte ankò. Pou Smart Life, ajoute entegrasyon Tuya a.|Pas encore d'alarme connectée. Pour Smart Life, ajoutez l'intégration Tuya.|No alarm connected yet. For Smart Life, add the Tuya integration.|Aún no hay alarma conectada. Para Smart Life, añada la integración Tuya.|No tin alarma konektá ainda. Pa Smart Life, agregá e integrashon Tuya.|Nog geen alarm verbonden. Voeg voor Smart Life de Tuya-integratie toe.
+Ajoute yon entegrasyon|Ajouter une intégration|Add an integration|Añadir una integración|Agregá un integrashon|Integratie toevoegen
+Limyè chak chanm|Lumière de chaque pièce|Lights by room|Luz de cada habitación|Lus di kada kamber|Licht per kamer
+Limyè {}|Lumière {}|Light {}|Luz {}|Lus {}|Licht {}
+Pa gen limyè ki nan yon chanm ankò.|Pas encore de lumière dans une pièce.|No light is in a room yet.|Aún no hay luces en una habitación.|No tin lus den un kamber ainda.|Er staat nog geen lamp in een kamer.
+Kamera yo|Caméras|Cameras|Cámaras|Kámaranan|Camera's
+Kamera|Caméra|Camera|Cámara|Kámara|Camera
+Kamera {}|Caméra {}|Camera {}|Cámara {}|Kámara {}|Camera {}
+Kamera a pa reponn|La caméra ne répond pas|The camera is not responding|La cámara no responde|E kámara no ta kontestá|De camera reageert niet
+Pa gen kamera konekte ankò.|Pas encore de caméra connectée.|No camera connected yet.|Aún no hay cámaras conectadas.|No tin kámara konektá ainda.|Nog geen camera verbonden.
+Dènye alèt yo|Dernières alertes|Latest alerts|Últimas alertas|Último avisonan|Laatste meldingen
+Priz ak bouton|Prises et boutons|Plugs and switches|Enchufes y botones|Stòpkontakt i boton|Stekkers en schakelaars
+Pa gen priz konekte ankò.|Pas encore de prise connectée.|No plug connected yet.|Aún no hay enchufes conectados.|No tin stòpkontakt konektá ainda.|Nog geen stekker verbonden.
+Pòt ak rido|Portes et rideaux|Doors and blinds|Puertas y cortinas|Porta i kortina|Deuren en gordijnen
+Pa gen pòt oswa rido konekte ankò.|Pas encore de porte ni de rideau connecté.|No door or blind connected yet.|Aún no hay puertas ni cortinas conectadas.|No tin porta ni kortina konektá ainda.|Nog geen deur of gordijn verbonden.
+Fèmen a kle|Verrouillé|Locked|Con llave|Será ku yabi|Op slot
+Louvri|Ouvrir|Open|Abrir|Habri|Open
+Fèmen|Fermer|Close|Cerrar|Sera|Sluiten
+Ap bouje|En mouvement|Moving|En movimiento|Ta move|Beweegt
+Louvri {}|Ouvrir {}|Open {}|Abrir {}|Habri {}|{} openen
+Fèmen {}|Fermer {}|Close {}|Cerrar {}|Sera {}|{} sluiten
+Kouran|Électricité|Power|Electricidad|Koriente|Stroom
+total aparèy ki mezire|total des appareils mesurés|total of measured devices|total de aparatos medidos|total di aparatonan midí|totaal van gemeten apparaten
+Pri pa mwa ak alèt|Coût par mois et alerte|Monthly cost and alert|Costo mensual y alerta|Gastu pa luna i aviso|Kosten per maand en melding
+kounye a|maintenant|now|ahora|awor|nu
+Istwa jounen an ap parèt apre premye èdtan an.|L'historique du jour apparaîtra après la première heure.|Today's history appears after the first hour.|El historial del día aparecerá después de la primera hora.|E historia di e dia ta sali despues di e promé ora.|De geschiedenis van vandaag verschijnt na het eerste uur.
+Kouran chak èdtan jodi a|Électricité par heure aujourd'hui|Power per hour today|Electricidad por hora hoy|Koriente pa ora awe|Stroom per uur vandaag
+Pa gen aparèy ki mezire kouran. Yon priz entelijan ki mezire Watt ap parèt isit la.|Aucun appareil ne mesure l'électricité. Une prise connectée qui mesure les watts apparaîtra ici.|No device measures power. A smart plug that measures watts will appear here.|Ningún aparato mide electricidad. Un enchufe inteligente que mida vatios aparecerá aquí.|No tin aparato ku ta midi koriente. Un stòpkontakt inteligente ku ta midi watt lo sali akí.|Geen apparaat meet stroom. Een slimme stekker die watt meet, verschijnt hier.
+Ap jwe nan {}|Lecture sur {}|Playing on {}|Reproduciendo en {}|Ta toka riba {}|Speelt af op {}
+Sou poz nan {}|En pause sur {}|Paused on {}|En pausa en {}|Na pousa riba {}|Gepauzeerd op {}
+Pa ap jwe nan {}|Rien en lecture sur {}|Nothing playing on {}|Nada en {}|Nada ta toka riba {}|Speelt niets op {}
+Ap jwe|En lecture|Playing|Reproduciendo|Ta toka|Speelt af
+Ap jwe: {}|Lecture : {}|Playing: {}|Reproduciendo: {}|Ta toka: {}|Speelt af: {}
+Pa reponn|Ne répond pas|Not responding|No responde|No ta kontestá|Reageert niet
+Poz|Pause|Pause|Pausa|Pousa|Pauze
+Jwe|Lire|Play|Reproducir|Toka|Afspelen
+Apre|Suivant|Next|Siguiente|Siguiente|Volgende
+Volim|Volume|Volume|Volumen|Volúmen|Volume
+Volim {}|Volume {}|Volume {}|Volumen {}|Volúmen {}|Volume {}
+Volim televizyon|Volume de la télévision|TV volume|Volumen del televisor|Volúmen di televishon|Tv-volume
+Volim nan pa ka chanje isit la.|Le volume ne se règle pas ici.|The volume cannot be changed here.|El volumen no se puede cambiar aquí.|No por kambia e volúmen akí.|Het volume kan hier niet worden aangepast.
+Sous|Source|Source|Fuente|Fuente|Bron
+Pa gen anyen pou regle.|Rien à régler.|Nothing to adjust.|Nada que ajustar.|No tin nada pa ahustá.|Niets om in te stellen.
+Mizik ak televizyon|Musique et télévision|Music and TV|Música y televisión|Músika i televishon|Muziek en tv
+Pa gen aparèy medya konekte ankò. Televizyon ak opalè w yo ap parèt isit la.|Pas encore d'appareil média connecté. Vos télévisions et enceintes apparaîtront ici.|No media device connected yet. Your TVs and speakers will appear here.|Aún no hay aparatos de medios. Sus televisores y altavoces aparecerán aquí.|No tin aparato di media konektá ainda. Bo televishonnan i speakernan lo sali akí.|Nog geen media-apparaat verbonden. Je tv's en speakers verschijnen hier.
+Pa gen mizik konekte|Pas de musique connectée|No music connected|No hay música conectada|No tin músika konektá|Geen muziek verbonden
+Medyatèk|Médiathèque|Library|Biblioteca|Biblioteka|Bibliotheek
+Medyatèk {}|Médiathèque {}|Library {}|Biblioteca {}|Biblioteka {}|Bibliotheek {}
+Chwazi yon aparèy ki gen yon medyatèk, tankou Jellyfin, Plex oswa Spotify. Fim ak mizik li yo ap parèt isit la.|Choisissez un appareil avec une médiathèque, comme Jellyfin, Plex ou Spotify. Ses films et sa musique apparaîtront ici.|Choose a device with a library, such as Jellyfin, Plex or Spotify. Its movies and music will appear here.|Elija un aparato con biblioteca, como Jellyfin, Plex o Spotify. Sus películas y música aparecerán aquí.|Skohe un aparato ku tin biblioteka, manera Jellyfin, Plex òf Spotify. Su pelíkula i músika lo sali akí.|Kies een apparaat met een bibliotheek, zoals Jellyfin, Plex of Spotify. De films en muziek verschijnen hier.
+Louvri l|L'ouvrir|Open it|Abrirla|Habri e|Openen
+Retounen|Retour|Back|Volver|Bèk|Terug
+Mwen pa ka li dosye sa a.|Je ne peux pas lire ce dossier.|I cannot read this folder.|No puedo leer esta carpeta.|Mi no por lesa e map akí.|Ik kan deze map niet lezen.
+M ap louvri l.|Ouverture en cours.|Opening.|Abriendo.|Mi ta habri e.|Wordt geopend.
+Dosye sa a vid.|Ce dossier est vide.|This folder is empty.|Esta carpeta está vacía.|E map akí ta bashí.|Deze map is leeg.
+Aparèy yo|Appareils|Devices|Aparatos|Aparatonan|Apparaten
+Anyen ankò.|Rien pour l'instant.|Nothing yet.|Nada todavía.|Nada ainda.|Nog niets.
+Telekòmand televizyon|Télécommande|TV remote|Control del televisor|Remote di televishon|Tv-afstandsbediening
+Eta kay la|État de la maison|Home status|Estado de la casa|Estado di e kas|Status van het huis
+Dènye kopi sekirite|Dernière sauvegarde|Last backup|Última copia de seguridad|Último backup|Laatste back-up
+Pa genyen|Aucun|None|Ninguno|No tin|Geen
+Pa gen|Aucun|None|Ninguno|No tin|Geen
+Mizajou ki disponib|Mises à jour disponibles|Updates available|Actualizaciones disponibles|Update disponibel|Beschikbare updates
+Anyen|Aucune|None|Ninguna|Ningun|Geen
+Regle kopi sekirite yo|Régler les sauvegardes|Set up backups|Configurar copias|Regla e backupnan|Back-ups instellen
+Asistan otomatik|Assistant automatique|Automatic assistant|Asistente automático|Asistente outomátiko|Automatische assistent
+Kontwole|Vérifier|Check|Revisar|Chèk|Controleren
+Dènye kontwòl: {}|Dernière vérification : {}|Last check: {}|Última revisión: {}|Último kontrol: {}|Laatste controle: {}
+poko fèt|pas encore|not yet|todavía no|ainda no|nog niet
+Kache|Masquer|Hide|Ocultar|Skonde|Verbergen
+Anyen pou repare.|Rien à réparer.|Nothing to fix.|Nada que reparar.|Nada pa drecha.|Niets te repareren.
+Sèvè a|Serveur|Server|Servidor|Server|Server
+Memwa|Mémoire|Memory|Memoria|Memoria|Geheugen
+Pwosesè|Processeur|Processor|Procesador|Prosesadó|Processor
+Disk|Disque|Disk|Disco|Disko|Schijf
+Pou wè memwa, pwosesè ak disk, ajoute entegrasyon System Monitor epi limen detektè li yo.|Pour voir mémoire, processeur et disque, ajoutez l'intégration System Monitor et activez ses capteurs.|To see memory, processor and disk, add the System Monitor integration and enable its sensors.|Para ver memoria, procesador y disco, añada la integración System Monitor y active sus sensores.|Pa mira memoria, prosesadó i disko, agregá e integrashon System Monitor i sende su sensornan.|Voeg de integratie System Monitor toe en zet de sensoren aan om geheugen, processor en schijf te zien.
+Louvri entegrasyon yo|Ouvrir les intégrations|Open integrations|Abrir integraciones|Habri e integrashonnan|Integraties openen
+Sa k te pase|Ce qui s'est passé|What happened|Lo que pasó|Kiko a pasa|Wat er gebeurde
+Anyen pou kounye a.|Rien pour le moment.|Nothing for now.|Nada por ahora.|Nada pa awor.|Nog niets.
+Batri yo|Piles|Batteries|Baterías|Baterianan|Batterijen
+Pa gen aparèy ak batri.|Aucun appareil à pile.|No battery devices.|No hay aparatos con batería.|No tin aparato ku bateria.|Geen apparaten met batterij.
+Avètisman sou telefòn|Notifications sur téléphone|Phone alerts|Avisos en el teléfono|Aviso riba telefòn|Meldingen op telefoon
+Voye sou {} telefòn.|Envoyé à {} téléphones.|Sent to {} phones.|Se envía a {} teléfonos.|Ta manda pa {} telefòn.|Gaat naar {} telefoons.
+Pa gen telefòn chwazi ankò. Enstale aplikasyon Home Assistant sou telefòn ou, epi chwazi l nan reglaj yo.|Aucun téléphone choisi. Installez l'application Home Assistant sur votre téléphone, puis choisissez-le dans les réglages.|No phone chosen yet. Install the Home Assistant app on your phone, then choose it in settings.|Aún no hay teléfono elegido. Instale la aplicación Home Assistant y elíjalo en los ajustes.|No tin telefòn skohé ainda. Instalá e app Home Assistant riba bo telefòn i skoh'é den ahuste.|Nog geen telefoon gekozen. Installeer de Home Assistant-app op je telefoon en kies hem in de instellingen.
+Voye yon tès|Envoyer un test|Send a test|Enviar una prueba|Manda un tèst|Test sturen
+Voye rapò a kounye a|Envoyer le rapport maintenant|Send the report now|Enviar el informe ahora|Manda e rapòrt awor|Rapport nu sturen
+Louvri reglaj yo|Ouvrir les réglages|Open settings|Abrir ajustes|Habri ahuste|Instellingen openen
+Woutin|Routines|Routines|Rutinas|Rutina|Routines
+Nouvo woutin|Nouvelle routine|New routine|Nueva rutina|Rutina nobo|Nieuwe routine
+Chanje woutin nan|Modifier la routine|Edit routine|Editar rutina|Kambia e rutina|Routine wijzigen
+Fè limyè, priz ak mòd yo mache poukont yo.|Faites marcher lumières, prises et modes tout seuls.|Let lights, plugs and modes run by themselves.|Haga que luces, enchufes y modos funcionen solos.|Laga lus, stòpkontakt i modo traha nan mes.|Laat lampen, stekkers en standen vanzelf werken.
+Limyè deyò lè solèy kouche|Lumières dehors au coucher du soleil|Outdoor lights at sunset|Luces exteriores al atardecer|Lus pafó ora solo baha|Buitenlicht bij zonsondergang
+Tan pou dòmi|L'heure de dormir|Bedtime|Hora de dormir|Ora di drumi|Bedtijd
+Etenn limyè deyò|Éteindre les lumières dehors|Outdoor lights off|Apagar luces exteriores|Paga lus pafó|Buitenlicht uit
+Lè solèy kouche|Au coucher du soleil|At sunset|Al atardecer|Ora solo baha|Bij zonsondergang
+Lè solèy leve|Au lever du soleil|At sunrise|Al amanecer|Ora solo sali|Bij zonsopkomst
+{} min anvan solèy kouche|{} min avant le coucher du soleil|{} min before sunset|{} min antes del atardecer|{} min promé ku solo baha|{} min voor zonsondergang
+{} min apre solèy kouche|{} min après le coucher du soleil|{} min after sunset|{} min después del atardecer|{} min despues ku solo baha|{} min na zonsondergang
+{} min anvan solèy leve|{} min avant le lever du soleil|{} min before sunrise|{} min antes del amanecer|{} min promé ku solo sali|{} min voor zonsopkomst
+{} min apre solèy leve|{} min après le lever du soleil|{} min after sunrise|{} min después del amanecer|{} min despues ku solo sali|{} min na zonsopkomst
+A {}|À {}|At {}|A las {}|Na {}|Om {}
+chak jou|chaque jour|every day|cada día|tur dia|elke dag
+lendi rive vandredi|du lundi au vendredi|Monday to Friday|de lunes a viernes|djaluna te djabièrnè|maandag tot en met vrijdag
+nan wikenn|le week-end|on weekends|los fines de semana|den wikènt|in het weekend
+mòd Fim|mode Film|Movie mode|modo Película|modo Pelíkula|filmstand
+mòd Sware|mode Soirée|Evening mode|modo Noche|modo Anochi|avondstand
+mòd Dòmi|mode Dormir|Sleep mode|modo Dormir|modo Drumi|slaapstand
+mòd Mwen soti|mode Je sors|Leaving mode|modo Me voy|modo Mi ta sali|stand Ik ga weg
+mòd Etenn tout|mode Tout éteindre|All off mode|modo Apagar todo|modo Paga tur kos|stand Alles uit
+chanm ki efase|pièce supprimée|deleted room|habitación eliminada|kamber kitá|verwijderde kamer
+Pwochen fwa: {}|Prochaine fois : {}|Next: {}|Próxima vez: {}|Siguiente biaha: {}|Volgende keer: {}
+IA ak WhatsApp|IA et WhatsApp|AI and WhatsApp|IA y WhatsApp|IA i WhatsApp|AI en WhatsApp
+Pa gen IA chwazi ankò.|Pas encore d'IA choisie.|No AI chosen yet.|Aún no hay IA elegida.|No tin IA skohé ainda.|Nog geen AI gekozen.
+IA: {}|IA : {}|AI: {}|IA: {}|IA: {}|AI: {}
+Chwazi yon IA|Choisir une IA|Choose an AI|Elegir una IA|Skohe un IA|Kies een AI
+Pale ak kay la|Parler à la maison|Talk to the house|Hablar con la casa|Papia ku e kas|Praat met het huis
+WhatsApp pa konekte.|WhatsApp n'est pas connecté.|WhatsApp is not connected.|WhatsApp no está conectado.|WhatsApp no ta konektá.|WhatsApp is niet verbonden.
+WhatsApp pa pran dènye repons lan ({}).|WhatsApp n'a pas pris la dernière réponse ({}).|WhatsApp did not take the last reply ({}).|WhatsApp no aceptó la última respuesta ({}).|WhatsApp no a aseptá e último kontesta ({}).|WhatsApp nam het laatste antwoord niet aan ({}).
+WhatsApp konekte. {} nimewo otorize.|WhatsApp connecté. {} numéros autorisés.|WhatsApp connected. {} numbers allowed.|WhatsApp conectado. {} números autorizados.|WhatsApp ta konektá. {} number outorisá.|WhatsApp verbonden. {} nummers toegestaan.
+Konekte WhatsApp|Connecter WhatsApp|Connect WhatsApp|Conectar WhatsApp|Konektá WhatsApp|WhatsApp verbinden
+Reglaj WhatsApp|Réglages WhatsApp|WhatsApp settings|Ajustes de WhatsApp|Ahuste di WhatsApp|WhatsApp-instellingen
+Fonksyon yo|Fonctions|Features|Funciones|Funshonnan|Functies
+Alèt kamera|Alertes caméra|Camera alerts|Alertas de cámara|Aviso di kámara|Camerameldingen
+Dlo, lafimen ak gaz|Eau, fumée et gaz|Water, smoke and gas|Agua, humo y gas|Awa, huma i gas|Water, rook en gas
+Pri kouran ak alèt|Coût d'électricité et alerte|Power cost and alert|Costo eléctrico y alerta|Gastu di koriente i aviso|Stroomkosten en melding
+Pale ak vwa|Commande vocale|Voice|Voz|Papia ku bos|Spraak
+Aksè pou envite|Accès invité|Guest access|Acceso para invitados|Akseso pa bishita|Toegang voor gasten
+Enstalatè|Installateur|Installer|Instalador|Instaladó|Installateur
+{} kamera|{} caméras|{} cameras|{} cámaras|{} kámara|{} camera's
+Alèt apre {} W|Alerte après {} W|Alert above {} W|Alerta sobre {} W|Aviso riba {} W|Melding boven {} W
+San alèt|Sans alerte|No alert|Sin alerta|Sin aviso|Geen melding
+Poko chwazi|Pas encore choisi|Not chosen yet|Sin elegir|No skohé ainda|Nog niet gekozen
+Motè a pa konnen lang sa a|Le moteur ne connaît pas cette langue|The engine does not know this language|El motor no conoce este idioma|E motor no konosé e idioma akí|De spraakherkenning kent deze taal niet
+Pare|Prêt|Ready|Listo|Kla|Klaar
+{} lyen|{} liens|{} links|{} enlaces|{} link|{} links
+Pa gen lyen|Aucun lien|No links|Sin enlaces|No tin link|Geen links
+{} kay|{} maisons|{} homes|{} casas|{} kas|{} huizen
+Konekte|Connecté|Connected|Conectado|Konektá|Verbonden
+Pa konekte|Non connecté|Not connected|No conectado|No konektá|Niet verbonden
+Se administratè kay la ki ka regle fonksyon yo.|Seul l'administrateur peut régler ces fonctions.|Only the home's administrator can set these up.|Solo el administrador puede configurar estas funciones.|Solamente e atministradó por regla e funshonnan akí.|Alleen de beheerder van het huis kan dit instellen.
+Koulè sou ekran sa a|Couleurs de cet écran|Colors on this screen|Colores de esta pantalla|Koló riba e pantaya akí|Kleuren op dit scherm
+Ekran sa a|Cet écran|This screen|Esta pantalla|E pantaya akí|Dit scherm
+Lang sou ekran sa a|Langue de cet écran|Language on this screen|Idioma de esta pantalla|Idioma riba e pantaya akí|Taal op dit scherm
+Menm ak kay la|Comme la maison|Same as the home|Igual que la casa|Meskos ku e kas|Zelfde als het huis
+Mòd tablèt|Mode tablette|Tablet mode|Modo tableta|Modo tablet|Tabletstand
+Kache meni Home Assistant la. Bouton meni an rete louvri l.|Masque le menu de Home Assistant. Le bouton menu l'ouvre toujours.|Hides the Home Assistant menu. The menu button still opens it.|Oculta el menú de Home Assistant. El botón de menú lo abre.|Ta skonde e menú di Home Assistant. E boton di menú ta sigui habri e.|Verbergt het menu van Home Assistant. De menuknop opent het nog steeds.
+Foto sou ekran repo a|Photos sur l'écran de repos|Photos on the rest screen|Fotos en la pantalla de reposo|Potrèt riba e pantaya di sosiegu|Foto's op het rustscherm
+Mete foto yo nan dosye «foto» nan medya Home Assistant.|Mettez les photos dans le dossier « foto » des médias de Home Assistant.|Put the photos in the «foto» folder of Home Assistant media.|Ponga las fotos en la carpeta «foto» de los medios de Home Assistant.|Pone e potrètnan den e map «foto» den media di Home Assistant.|Zet de foto's in de map «foto» in de media van Home Assistant.
+Ekran repo apre|Écran de repos après|Rest screen after|Pantalla de reposo después de|Pantaya di sosiegu despues di|Rustscherm na
+Janm|Jamais|Never|Nunca|Nunka|Nooit
+Louvri an gran|Plein écran|Full screen|Pantalla completa|Pantaya kompleto|Volledig scherm
+Lis acha|Liste de courses|Shopping list|Lista de compras|Lista di kompra|Boodschappenlijst
+Gade anndan|Voir l'intérieur|Look inside|Ver el interior|Wak paden|Binnen kijken
+Fèmen kay la|Refermer la maison|Close the house|Cerrar la casa|Sera e kas|Huis sluiten
+Vire kay la|Tourner la maison|Turn the house|Girar la casa|Bira e kas|Huis draaien
+Kalite {}|Type de {}|Type of {}|Tipo de {}|Tipo di {}|Soort {}
+Salon prensipal pou «Fim» ak «Sware»|Salon principal pour « Film » et « Soirée »|Main living room for «Movie» and «Evening»|Sala principal para «Película» y «Noche»|Sala prinsipal pa «Pelíkula» i «Anochi»|Hoofdwoonkamer voor «Film» en «Avond»
+Tout salon yo|Tous les salons|All living rooms|Todas las salas|Tur sala|Alle woonkamers
+Aparèy prensipal yo|Appareils principaux|Main devices|Aparatos principales|Aparatonan prinsipal|Belangrijkste apparaten
+Otomatik|Automatique|Automatic|Automático|Outomátiko|Automatisch
+Televizyon|Télévision|TV|Televisor|Televishon|Tv
+Kontè kouran tout kay la|Compteur de toute la maison|Whole-home power meter|Medidor de toda la casa|Meter di henter e kas|Stroommeter van het hele huis
+Avètisman|Notifications|Alerts|Avisos|Aviso|Meldingen
+Batri ki fèb|Piles faibles|Low batteries|Baterías bajas|Bateria abou|Bijna lege batterijen
+Aparèy ki pa reponn|Appareils qui ne répondent pas|Devices not responding|Aparatos que no responden|Aparato ku no ta kontestá|Apparaten die niet reageren
+Limyè ki rete limen lè pa gen moun|Lumières allumées sans personne|Lights left on when nobody is home|Luces encendidas sin nadie en casa|Lus sendé ora no tin hende|Lampen die aan blijven als er niemand is
+Pòt ki louvri lè pa gen moun|Portes ouvertes sans personne|Doors open when nobody is home|Puertas abiertas sin nadie en casa|Porta habrí ora no tin hende|Deuren die open zijn als er niemand is
+Alam poukont li|Alarme automatique|Automatic alarm|Alarma automática|Alarma outomátiko|Automatisch alarm
+Konekte yon alam anvan.|Connectez d'abord une alarme.|Connect an alarm first.|Conecte primero una alarma.|Konektá un alarma promé.|Verbind eerst een alarm.
+Limen alam nan lè tout moun soti|Activer l'alarme quand tout le monde sort|Turn on the alarm when everyone leaves|Activar la alarma cuando todos salen|Sende e alarma ora tur hende sali|Alarm aanzetten als iedereen weg is
+Etenn li lè yon moun tounen|La désactiver quand quelqu'un rentre|Turn it off when someone returns|Desactivarla cuando alguien vuelve|Paga e ora un hende bolbe|Uitzetten als er iemand terugkomt
+Tann konbyen minit apre dènye moun nan soti|Minutes d'attente après le dernier départ|Minutes to wait after the last person leaves|Minutos de espera tras salir el último|Kuantu minüt warda despues ku e último hende sali|Minuten wachten nadat de laatste persoon weggaat
+Chwazi tout moun ki abite nan kay la. Chak moun bezwen aplikasyon Home Assistant ak pozisyon limen sou telefòn li.|Choisissez tous les habitants. Chacun a besoin de l'application Home Assistant avec la position activée.|Choose everyone who lives here. Each person needs the Home Assistant app with location on.|Elija a todos los que viven aquí. Cada uno necesita la aplicación Home Assistant con la ubicación activada.|Skohe tur hende ku ta biba den e kas. Kada un mester di e app Home Assistant ku lokashon sendé.|Kies iedereen die hier woont. Elke persoon heeft de Home Assistant-app nodig, met locatie aan.
+{} (pozisyon pa konnen)|{} (position inconnue)|{} (location unknown)|{} (ubicación desconocida)|{} (lokashon no konosí)|{} (locatie onbekend)
+Pa gen moun nan sistèm nan ankò.|Aucune personne dans le système.|No people in the system yet.|Aún no hay personas en el sistema.|No tin hende den e sistema ainda.|Nog geen personen in het systeem.
+Li etenn poukont li sèlman si se li ki te limen poukont li, epi si alam nan pa mande kòd.|Elle ne se désactive seule que si elle s'était activée seule et ne demande pas de code.|It only turns off by itself if it turned on by itself and the alarm needs no code.|Solo se desactiva sola si se activó sola y no pide código.|E ta paga su mes solamente si e a sende su mes i e alarma no ta pidi kódigo.|Het gaat alleen vanzelf uit als het vanzelf is aangegaan en het alarm geen code vraagt.
+Rapò chak jou|Rapport quotidien|Daily report|Informe diario|Rapòrt diario|Dagelijks rapport
+Voye yon rapò sou telefòn chwazi yo|Envoyer un rapport aux téléphones choisis|Send a report to the chosen phones|Enviar un informe a los teléfonos elegidos|Manda un rapòrt pa e telefònnan skohé|Stuur een rapport naar de gekozen telefoons
+Lè rapò a|Heure du rapport|Report time|Hora del informe|Ora di e rapòrt|Tijd van het rapport
+Entèlijans atifisyèl|Intelligence artificielle|Artificial intelligence|Inteligencia artificial|Inteligensia artifisial|Kunstmatige intelligentie
+Asistan IA|Assistant IA|AI assistant|Asistente de IA|Asistente di IA|AI-assistent
+IA a wè epi kontwole aparèy ou ekspoze bay asistan vwa yo sèlman (Settings, Voice assistants, Expose).|L'IA voit et contrôle seulement les appareils exposés aux assistants vocaux (Settings, Voice assistants, Expose).|The AI only sees and controls devices you expose to voice assistants (Settings, Voice assistants, Expose).|La IA solo ve y controla los aparatos expuestos a los asistentes de voz (Settings, Voice assistants, Expose).|E IA ta mira i kontrolá solamente e aparatonan ku bo ekspone na asistente di bos (Settings, Voice assistants, Expose).|De AI ziet en bedient alleen apparaten die je met spraakassistenten deelt (Settings, Voice assistants, Expose).
+Ajoute yon IA dabò: Settings, Devices & services, Add integration, epi chwazi Google Gemini, Anthropic, OpenAI oswa Ollama.|Ajoutez d'abord une IA : Settings, Devices & services, Add integration, puis Google Gemini, Anthropic, OpenAI ou Ollama.|Add an AI first: Settings, Devices & services, Add integration, then Google Gemini, Anthropic, OpenAI or Ollama.|Añada primero una IA: Settings, Devices & services, Add integration, y elija Google Gemini, Anthropic, OpenAI u Ollama.|Agregá un IA promé: Settings, Devices & services, Add integration, i skohe Google Gemini, Anthropic, OpenAI òf Ollama.|Voeg eerst een AI toe: Settings, Devices & services, Add integration, en kies Google Gemini, Anthropic, OpenAI of Ollama.
+«Mwen soti» etenn priz sa yo|« Je sors » éteint ces prises|«Leaving» turns off these plugs|«Me voy» apaga estos enchufes|«Mi ta sali» ta paga e stòpkontaktnan akí|«Ik ga weg» zet deze stekkers uit
+Pa chwazi frijidè, modèm oswa sèvè a.|Ne choisissez pas le réfrigérateur, le modem ni le serveur.|Do not choose the fridge, modem or server.|No elija la nevera, el módem ni el servidor.|No skohe frishidèr, modem òf server.|Kies niet de koelkast, het modem of de server.
+Pa gen priz.|Aucune prise.|No plugs.|No hay enchufes.|No tin stòpkontakt.|Geen stekkers.
+Koulè pou tout ekran yo|Couleurs de tous les écrans|Colors for all screens|Colores de todas las pantallas|Koló pa tur pantaya|Kleuren voor alle schermen
+Lang kay la|Langue de la maison|Home language|Idioma de la casa|Idioma di e kas|Taal van het huis
+Sere reglaj yo|Enregistrer les réglages|Save settings|Guardar ajustes|Warda ahuste|Instellingen opslaan
+Prepare kay la ankò|Refaire la préparation|Run setup again|Preparar la casa de nuevo|Prepará e kas atrobe|Huis opnieuw instellen
+Pa gen chanm ankò.|Pas encore de pièce.|No rooms yet.|Aún no hay habitaciones.|No tin kamber ainda.|Nog geen kamers.
+Pa gen chanm ankò. Prepare kay la an 4 ti etap.|Pas encore de pièce. Préparez la maison en 4 petites étapes.|No rooms yet. Set up the home in 4 short steps.|Aún no hay habitaciones. Prepare la casa en 4 pasos.|No tin kamber ainda. Prepará e kas den 4 paso.|Nog geen kamers. Stel het huis in met 4 korte stappen.
+Kòmanse|Commencer|Start|Empezar|Kuminsá|Beginnen
+Enstale aplikasyon Home Assistant sou telefòn ou, epi konekte. Telefòn nan ap parèt isit la.|Installez l'application Home Assistant sur votre téléphone et connectez-vous. Il apparaîtra ici.|Install the Home Assistant app on your phone and sign in. The phone will appear here.|Instale la aplicación Home Assistant en su teléfono e inicie sesión. Aparecerá aquí.|Instalá e app Home Assistant riba bo telefòn i drenta. E telefòn lo sali akí.|Installeer de Home Assistant-app op je telefoon en log in. De telefoon verschijnt hier.
+Enstale aplikasyon Home Assistant sou telefòn ou. Apre sa, w ap jwenn li nan reglaj yo.|Installez l'application Home Assistant sur votre téléphone. Vous le trouverez ensuite dans les réglages.|Install the Home Assistant app on your phone. You will then find it in settings.|Instale la aplicación Home Assistant en su teléfono. Luego lo encontrará en los ajustes.|Instalá e app Home Assistant riba bo telefòn. Despues bo ta hañ'é den ahuste.|Installeer de Home Assistant-app op je telefoon. Daarna vind je hem in de instellingen.
+Non|Nom|Name|Nombre|Nòmber|Naam
+Egzanp: Tan pou dòmi|Exemple : L'heure de dormir|Example: Bedtime|Ejemplo: Hora de dormir|Ehèmpel: Ora di drumi|Voorbeeld: Bedtijd
+Kilè|Quand|When|Cuándo|Ki ora|Wanneer
+Nan yon lè fiks|À une heure fixe|At a fixed time|A una hora fija|Na un ora fiho|Op een vaste tijd
+Lè|Heure|Time|Hora|Ora|Tijd
+Avans oswa reta|Avance ou retard|Earlier or later|Antes o después|Promé òf despues|Eerder of later
+{} minit anvan|{} minutes avant|{} minutes before|{} minutos antes|{} minüt promé|{} minuten ervoor
+{} minit apre|{} minutes après|{} minutes after|{} minutos después|{} minüt despues|{} minuten erna
+{} minit|{} minutes|{} minutes|{} minutos|{} minüt|{} minuten
+Egzakteman|Exactement|Exactly|Exactamente|Eksakto|Precies
+Ki jou|Quels jours|Which days|Qué días|Ki dia|Welke dagen
+Kisa pou l fè|Que faire|What to do|Qué hacer|Kiko hasi|Wat er moet gebeuren
+Lanse yon mòd|Lancer un mode|Run a mode|Ejecutar un modo|Kuminsá un modo|Een stand starten
+Limyè yon chanm|Lumière d'une pièce|A room's lights|Luz de una habitación|Lus di un kamber|De lampen van een kamer
+Yon priz oswa vantilatè|Une prise ou un ventilateur|A plug or fan|Un enchufe o ventilador|Un stòpkontakt òf waya|Een stekker of ventilator
+Mòd|Mode|Mode|Modo|Modo|Stand
+Limyè a|Lumière|Light|Luz|Lus|Licht
+Limyè|Lumière|Light|Luz|Lus|Licht
+Aparèy|Appareil|Device|Aparato|Aparato|Apparaat
+Aksyon|Action|Action|Acción|Akshon|Actie
+Sere woutin nan|Enregistrer la routine|Save routine|Guardar rutina|Warda e rutina|Routine opslaan
+Fè l kounye a|Le faire maintenant|Run now|Hacerlo ahora|Hasi e awor|Nu uitvoeren
+Efase|Supprimer|Delete|Eliminar|Kita|Verwijderen
+Egzanp: «Èske gen yon limyè ki rete limen?» oswa «Mete salon an yon ti jan pi dou».|Exemple : « Y a-t-il une lumière allumée ? » ou « Baisse un peu le salon ».|Example: «Is any light still on?» or «Make the living room a bit softer».|Ejemplo: «¿Quedó alguna luz encendida?» o «Baja un poco la luz de la sala».|Ehèmpel: «Tin un lus sendé ainda?» òf «Baha e lus di sala un tiki».|Voorbeeld: «Is er nog een lamp aan?» of «Maak het licht in de woonkamer iets zachter».
+Ap reflechi...|Réflexion...|Thinking...|Pensando...|Ta pensa...|Denkt na...
+Ekri isit la|Écrivez ici|Write here|Escriba aquí|Skibi akí|Schrijf hier
+Mesaj pou IA a|Message pour l'IA|Message for the AI|Mensaje para la IA|Mensahe pa e IA|Bericht voor de AI
+Voye|Envoyer|Send|Enviar|Manda|Versturen
+Ekri sa w bezwen|Écrivez ce qu'il vous faut|Write what you need|Escriba lo que necesita|Skibi loke bo mester|Schrijf wat je nodig hebt
+Nouvo atik|Nouvel article|New item|Nuevo artículo|Artíkulo nobo|Nieuw item
+Ajoute|Ajouter|Add|Añadir|Agregá|Toevoegen
+Achte {}|Acheter {}|Buy {}|Comprar {}|Kumpra {}|{} kopen
+Retire {}|Retirer {}|Remove {}|Quitar {}|Kita {}|{} verwijderen
+Limen oswa etenn|Allumer ou éteindre|Turn on or off|Encender o apagar|Sende òf paga|Aan- of uitzetten
+Anwo|Haut|Up|Arriba|Ariba|Omhoog
+Anba|Bas|Down|Abajo|Abou|Omlaag
+Agoch|Gauche|Left|Izquierda|Robes|Links
+Adwat|Droite|Right|Derecha|Drechi|Rechts
+Akèy|Accueil|Home|Inicio|Inisio|Start
+Bouton direksyon yo parèt lè televizyon an gen yon telekòmand nan Home Assistant.|Les flèches apparaissent quand la télévision a une télécommande dans Home Assistant.|Direction buttons appear when the TV has a remote in Home Assistant.|Las flechas aparecen cuando el televisor tiene un control en Home Assistant.|E flechanan ta sali ora e televishon tin un remote den Home Assistant.|De richtingknoppen verschijnen als de tv een afstandsbediening heeft in Home Assistant.
+Kòd alam nan|Code de l'alarme|Alarm code|Código de la alarma|Kódigo di alarma|Alarmcode
+Konfime|Confirmer|Confirm|Confirmar|Konfirmá|Bevestigen
+Kay Premium pa sere kòd sa a.|Kay Premium ne garde pas ce code.|Kay Premium does not store this code.|Kay Premium no guarda este código.|Kay Premium no ta warda e kódigo akí.|Kay Premium bewaart deze code niet.
+Louvri pòt la?|Ouvrir la porte ?|Unlock the door?|¿Abrir la puerta?|Habri e porta?|De deur openen?
+{} ap louvri touswit.|{} s'ouvrira tout de suite.|{} will unlock right away.|{} se abrirá enseguida.|{} lo habri mesora.|{} gaat meteen van het slot.
+Wi, louvri l|Oui, l'ouvrir|Yes, unlock|Sí, abrir|Sí, habri e|Ja, openen
+Tout limyè yo|Toutes les lumières|All lights|Todas las luces|Tur lus|Alle lampen
+{}° kounye a|{}° maintenant|{}° now|{}° ahora|{}° awor|{}° nu
+Pi fre|Plus frais|Cooler|Más frío|Mas friu|Koeler
+Pi cho|Plus chaud|Warmer|Más calor|Mas kayente|Warmer
+Pa gen aparèy nan chanm sa a ankò.|Pas encore d'appareil dans cette pièce.|No devices in this room yet.|Aún no hay aparatos en esta habitación.|No tin aparato den e kamber akí ainda.|Nog geen apparaten in deze kamer.
+Sal a manje|Salle à manger|Dining room|Comedor|Kamber di kome|Eetkamer
+Chanm {}|Chambre {}|Bedroom {}|Habitación {}|Kamber {}|Slaapkamer {}
+Biwo|Bureau|Office|Oficina|Ofisina|Kantoor
+Lakou|Cour|Yard|Patio|Kurá|Tuin
+Garaj|Garage|Garage|Garaje|Garashi|Garage
+Galri|Véranda|Porch|Galería|Pòrch|Veranda
+Kay la|La maison|The home|La casa|E kas|Het huis
+Alam ak telefòn|Alarme et téléphones|Alarm and phones|Alarma y teléfonos|Alarma i telefòn|Alarm en telefoons
+Fini|Terminé|Done|Listo|Kla|Klaar
+Etap {} sou 4|Étape {} sur 4|Step {} of 4|Paso {} de 4|Paso {} di 4|Stap {} van 4
+Non kay la|Nom de la maison|Home name|Nombre de la casa|Nòmber di e kas|Naam van het huis
+Ki chanm ki genyen?|Quelles pièces y a-t-il ?|Which rooms are there?|¿Qué habitaciones hay?|Ki kamber tin?|Welke kamers zijn er?
+Deja genyen: {}.|Déjà là : {}.|Already there: {}.|Ya existen: {}.|Tin kaba: {}.|Al aanwezig: {}.
+Lòt chanm, ak yon vigil ant yo|Autres pièces, séparées par des virgules|Other rooms, separated by commas|Otras habitaciones, separadas por comas|Otro kamber, separá ku koma|Andere kamers, met een komma ertussen
+Egzanp: Galri, Depo|Exemple : Véranda, Dépôt|Example: Porch, Storage|Ejemplo: Galería, Depósito|Ehèmpel: Pòrch, Dèpòt|Voorbeeld: Veranda, Berging
+Kontinye|Continuer|Continue|Continuar|Sigui|Doorgaan
+Anvan|Précédent|Back|Anterior|Anterior|Terug
+Mete chak aparèy nan yon chanm. Ou ka kite sa ou pa konnen vid.|Mettez chaque appareil dans une pièce. Laissez vide si vous ne savez pas.|Put each device in a room. Leave blank what you do not know.|Ponga cada aparato en una habitación. Deje vacío lo que no sepa.|Pone kada aparato den un kamber. Laga bashí loke bo no sa.|Zet elk apparaat in een kamer. Laat leeg wat je niet weet.
+Tout aparèy yo gen yon chanm deja. Si ou poko konekte yo, ou ka fè sa pita.|Tous les appareils ont déjà une pièce. S'ils ne sont pas encore connectés, faites-le plus tard.|Every device already has a room. If they are not connected yet, you can do this later.|Todos los aparatos ya tienen habitación. Si aún no están conectados, puede hacerlo después.|Tur aparato tin un kamber kaba. Si nan no ta konektá ainda, bo por hasi esaki despues.|Elk apparaat heeft al een kamer. Als ze nog niet verbonden zijn, kan dit later.
+Chanm pou {}|Pièce pour {}|Room for {}|Habitación para {}|Kamber pa {}|Kamer voor {}
+Telefòn ki resevwa avètisman|Téléphones qui reçoivent les notifications|Phones that receive alerts|Teléfonos que reciben avisos|Telefòn ku ta risibí aviso|Telefoons die meldingen krijgen
+{} pare. Ou ka chanje tout sa nan bouton reglaj la.|{} est prête. Vous pouvez tout changer avec le bouton réglages.|{} is ready. You can change all of this in settings.|{} está lista. Puede cambiar todo en los ajustes.|{} ta kla. Bo por kambia tur esaki den ahuste.|{} is klaar. Je kunt alles aanpassen in de instellingen.
+Louvri kay la|Ouvrir la maison|Open the home|Abrir la casa|Habri e kas|Huis openen
+Limyè yo limen epi etenn aswè tankou gen moun nan kay la. Chak jou diferan.|Les lumières s'allument et s'éteignent le soir comme si quelqu'un était là. Chaque jour est différent.|Lights go on and off in the evening as if someone were home. Every day is different.|Las luces se encienden y apagan de noche como si hubiera gente. Cada día es diferente.|Lusnan ta sende i paga anochi komosifuera tin hende na kas. Kada dia ta diferente.|Lampen gaan 's avonds aan en uit alsof er iemand thuis is. Elke dag anders.
+Limen mòd vakans|Activer le mode vacances|Turn on vacation mode|Activar modo vacaciones|Sende modo vakashon|Vakantiestand aanzetten
+Dènye limyè etenn vè|Dernière lumière éteinte vers|Last light goes off around|Última luz se apaga hacia|Último lus ta paga rònt di|Laatste lamp gaat uit rond
+Touche «Mwen soti» anvan ou pati pou limen alam nan. Mòd sa a etenn poukont li lè yon moun tounen.|Touchez « Je sors » avant de partir pour activer l'alarme. Ce mode s'arrête tout seul quand quelqu'un rentre.|Tap «Leaving» before you go to turn on the alarm. This mode ends by itself when someone returns.|Toque «Me voy» antes de salir para activar la alarma. Este modo se apaga solo cuando alguien vuelve.|Primi «Mi ta sali» promé ku bo bai pa sende e alarma. E modo akí ta paga su mes ora un hende bolbe.|Tik op «Ik ga weg» voordat je vertrekt om het alarm aan te zetten. Deze stand stopt vanzelf als er iemand terugkomt.
+Sere|Enregistrer|Save|Guardar|Warda|Opslaan
+Voye yon alèt ak foto lè gen mouvman|Envoyer une alerte avec photo en cas de mouvement|Send an alert with a photo when something moves|Enviar una alerta con foto cuando haya movimiento|Manda un aviso ku potrèt ora tin moveshon|Stuur een melding met foto bij beweging
+Lè pa gen moun, oswa lè alam nan limen|Quand personne n'est là ou l'alarme est activée|When nobody is home or the alarm is on|Cuando no hay nadie o la alarma está activada|Ora no tin hende òf e alarma ta sendé|Als er niemand thuis is of het alarm aan staat
+Lannwit sèlman|La nuit seulement|Only at night|Solo de noche|Solamente anochi|Alleen 's nachts
+Tout tan|Tout le temps|Always|Siempre|Semper|Altijd
+Ki detektè ki reveye chak kamera|Quel capteur réveille chaque caméra|Which sensor wakes each camera|Qué sensor despierta cada cámara|Ki sensor ta lanta kada kámara|Welke sensor elke camera wekt
+Pa gen alèt|Pas d'alerte|No alerts|Sin alertas|Sin aviso|Geen meldingen
+Eseye|Essayer|Try|Probar|Purba|Proberen
+Pa gen detektè mouvman ankò. Anpil kamera bay youn lè ou konekte yo.|Pas encore de détecteur de mouvement. Beaucoup de caméras en fournissent un une fois connectées.|No motion sensor yet. Many cameras bring one when you connect them.|Aún no hay sensor de movimiento. Muchas cámaras traen uno al conectarlas.|No tin sensor di moveshon ainda. Hopi kámara tin unu ora bo konektá nan.|Nog geen bewegingssensor. Veel camera's leveren er een als je ze verbindt.
+IA ki di sa l wè|IA qui dit ce qu'elle voit|AI that says what it sees|IA que dice lo que ve|IA ku ta bisa kiko e ta mira|AI die zegt wat ze ziet
+Si ou chwazi yon IA, foto alèt yo ale jwenn konpayi IA a. San IA, yo rete lakay ou. IA a pa idantifye moun.|Si vous choisissez une IA, les photos d'alerte sont envoyées à cette société. Sans IA, elles restent chez vous. L'IA n'identifie personne.|If you choose an AI, alert photos go to that AI company. Without one, they stay in your home. The AI does not identify people.|Si elige una IA, las fotos van a esa empresa. Sin IA, se quedan en su casa. La IA no identifica personas.|Si bo skohe un IA, e potrètnan ta bai serka e kompania di IA. Sin IA, nan ta keda na bo kas. E IA no ta identifiká hende.|Als je een AI kiest, gaan de foto's van meldingen naar dat AI-bedrijf. Zonder AI blijven ze in je huis. De AI herkent geen personen.
+Lè yon detektè jwenn dlo, lafimen oswa gaz:|Quand un détecteur trouve de l'eau, de la fumée ou du gaz :|When a detector finds water, smoke or gas:|Cuando un detector encuentra agua, humo o gas:|Ora un detektor haña awa, huma òf gas:|Als een sensor water, rook of gas vindt:
+Avèti tout telefòn ki gen aplikasyon an|Prévenir tous les téléphones avec l'application|Alert every phone that has the app|Avisar a todos los teléfonos con la aplicación|Avisá tur telefòn ku tin e app|Waarschuw elke telefoon met de app
+Limen tout limyè pou dlo ak lafimen|Allumer toutes les lumières pour l'eau et la fumée|Turn on all lights for water and smoke|Encender todas las luces por agua y humo|Sende tur lus pa awa i huma|Zet alle lampen aan bij water en rook
+Pou gaz, kay la pa limen ni etenn anyen, paske yon ti etensèl ka danjere.|Pour le gaz, la maison n'allume et n'éteint rien, car une étincelle peut être dangereuse.|For gas, the house switches nothing, because a small spark can be dangerous.|Con gas, la casa no enciende ni apaga nada, porque una chispa puede ser peligrosa.|Pa gas, e kas no ta sende ni paga nada, pasobra un chispa por ta peligroso.|Bij gas schakelt het huis niets, want een kleine vonk kan gevaarlijk zijn.
+Fèmen tiyo dlo sa yo lè dlo ap koule|Fermer ces vannes en cas de fuite|Close these water valves on a leak|Cerrar estas válvulas si hay fuga|Sera e kranchinan akí ora awa ta lèk|Sluit deze waterkranen bij een lek
+Pa gen vàn dlo entelijan.|Pas de vanne d'eau connectée.|No smart water valve.|No hay válvula de agua inteligente.|No tin kranchi di awa inteligente.|Geen slimme waterkraan.
+Sa pa ranplase yon vrè alam lafimen. Kenbe sirèn ki nan detektè yo.|Ceci ne remplace pas un vrai détecteur de fumée. Gardez la sirène des détecteurs.|This does not replace a real smoke alarm. Keep the siren in your detectors.|Esto no reemplaza una alarma de humo real. Mantenga la sirena de los detectores.|Esaki no ta remplasá un bèrdadero alarma di huma. Tene e sirena di e detektornan.|Dit vervangt geen echte rookmelder. Houd de sirene in je melders.
+M ap li istwa kouran an.|Lecture de l'historique.|Reading the power history.|Leyendo el historial.|Mi ta lesa e historia di koriente.|De stroomgeschiedenis wordt gelezen.
+Pri 1 kWh ({})|Prix de 1 kWh ({})|Price of 1 kWh ({})|Precio de 1 kWh ({})|Preis di 1 kWh ({})|Prijs van 1 kWh ({})
+Avèti m lè yon aparèy depase|M'avertir quand un appareil dépasse|Alert me when a device goes above|Avisarme cuando un aparato supere|Avisá mi ora un aparato pasa|Waarschuw me als een apparaat meer verbruikt dan
+Pa avèti m|Ne pas m'avertir|Do not alert me|No avisarme|No avisá mi|Niet waarschuwen
+Pandan plis pase|Pendant plus de|For more than|Durante más de|Pa mas ku|Langer dan
+Pa gen aparèy ki konte kWh ankò, oswa istwa a poko kòmanse. Yon priz entelijan ki konte kouran ap parèt isit la.|Aucun appareil ne compte encore les kWh, ou l'historique n'a pas commencé. Une prise connectée qui compte l'électricité apparaîtra ici.|No device counts kWh yet, or the history has not started. A smart plug that counts energy will appear here.|Ningún aparato cuenta kWh todavía, o el historial no ha empezado. Un enchufe inteligente que mida consumo aparecerá aquí.|No tin aparato ku ta konta kWh ainda, òf e historia no a kuminsá. Un stòpkontakt inteligente ku ta konta koriente lo sali akí.|Nog geen apparaat telt kWh, of de geschiedenis is nog niet begonnen. Een slimme stekker die stroom telt, verschijnt hier.
+Mwa sa a|Ce mois-ci|This month|Este mes|E luna akí|Deze maand
+Pri|Coût|Cost|Costo|Gastu|Kosten
+Fen mwa a|Fin du mois|Month end|Fin de mes|Fin di luna|Einde maand
+«Fen mwa a» se yon estimasyon.|« Fin du mois » est une estimation.|«Month end» is an estimate.|«Fin de mes» es una estimación.|«Fin di luna» ta un estimashon.|«Einde maand» is een schatting.
+Mete pri kWh a pou wè konbyen chak aparèy koute.|Entrez le prix du kWh pour voir le coût de chaque appareil.|Enter the kWh price to see what each device costs.|Ponga el precio del kWh para ver cuánto cuesta cada aparato.|Yena e preis di kWh pa mira kuantu kada aparato ta kosta.|Vul de kWh-prijs in om te zien wat elk apparaat kost.
+Motè ki tande vwa a|Moteur vocal|Speech engine|Motor de voz|Motor di bos|Spraakherkenning
+Motè sa a pa konnen lang kay la ({}). Chwazi yon lòt.|Ce moteur ne connaît pas la langue de la maison ({}). Choisissez-en un autre.|This engine does not know the home language ({}). Choose another.|Este motor no conoce el idioma de la casa ({}). Elija otro.|E motor akí no konosé e idioma di e kas ({}). Skohe un otro.|Deze spraakherkenning kent de taal van het huis niet ({}). Kies een andere.
+Menm motè a tande mikwo ekran an ak mesaj vwa sou WhatsApp. Kay la pa sere son an. Si motè a sou entènèt, son an pase lakay konpayi sa a.|Le même moteur écoute le micro de l'écran et les messages vocaux WhatsApp. La maison ne garde pas le son. Si le moteur est en ligne, le son passe par cette société.|The same engine hears the screen's microphone and WhatsApp voice messages. The home does not keep the sound. If the engine is online, the sound goes through that company.|El mismo motor escucha el micrófono de la pantalla y los mensajes de voz de WhatsApp. La casa no guarda el sonido. Si el motor está en internet, el sonido pasa por esa empresa.|E mesun motor ta skucha e mikrofon di e pantaya i mensahe di bos di WhatsApp. E kas no ta warda e zonido. Si e motor ta riba internet, e zonido ta pasa via e kompania ei.|Dezelfde spraakherkenning luistert naar de microfoon van het scherm en naar WhatsApp-spraakberichten. Het huis bewaart het geluid niet. Werkt ze online, dan gaat het geluid via dat bedrijf.
+Mikwo a mande aplikasyon Home Assistant oswa yon adrès https.|Le micro demande l'application Home Assistant ou une adresse https.|The microphone needs the Home Assistant app or an https address.|El micrófono requiere la aplicación Home Assistant o una dirección https.|E mikrofon mester di e app Home Assistant òf un adrès https.|De microfoon heeft de Home Assistant-app of een https-adres nodig.
+Yon paj ak kèk bouton sèlman. Envite a pa bezwen kont. Lyen an fini poukont li.|Une page avec quelques boutons. L'invité n'a pas besoin de compte. Le lien expire tout seul.|A page with a few buttons. The guest needs no account. The link ends by itself.|Una página con pocos botones. El invitado no necesita cuenta. El enlace vence solo.|Un página ku algun boton so. E bishita no mester di kuenta. E link ta kaba su mes.|Een pagina met een paar knoppen. De gast heeft geen account nodig. De link stopt vanzelf.
+{} aparèy|{} appareils|{} devices|{} aparatos|{} aparato|{} apparaten
+Nouvo lyen|Nouveau lien|New link|Nuevo enlace|Link nobo|Nieuwe link
+Non envite a|Nom de l'invité|Guest name|Nombre del invitado|Nòmber di e bishita|Naam van de gast
+Envite|Invité|Guest|Invitado|Bishita|Gast
+Li mache pandan|Valable pendant|Works for|Funciona durante|E ta traha pa|Werkt gedurende
+4 èdtan|4 heures|4 hours|4 horas|4 ora|4 uur
+1 jou|1 jour|1 day|1 día|1 dia|1 dag
+3 jou|3 jours|3 days|3 días|3 dia|3 dagen
+1 semèn|1 semaine|1 week|1 semana|1 siman|1 week
+30 jou|30 jours|30 days|30 días|30 dia|30 dagen
+Bouton li ka itilize|Boutons autorisés|Buttons they can use|Botones que puede usar|Boton ku e por usa|Knoppen die de gast kan gebruiken
+Pa gen aparèy.|Aucun appareil.|No devices.|No hay aparatos.|No tin aparato.|Geen apparaten.
+Seri, pòtay ak alam pa janm nan paj envite a.|Les serrures, portails et alarmes ne sont jamais sur la page invité.|Locks, gates and alarms are never on the guest page.|Cerraduras, portones y alarmas nunca están en la página del invitado.|Slòt, porta di garashi i alarma nunka ta riba e página di bishita.|Sloten, poorten en alarmen staan nooit op de gastpagina.
+Kreye lyen an|Créer le lien|Create link|Crear enlace|Krea e link|Link maken
+Kopye lyen an kounye a. Li p ap parèt ankò.|Copiez le lien maintenant. Il ne sera plus affiché.|Copy the link now. It will not be shown again.|Copie el enlace ahora. No volverá a aparecer.|Kopia e link awor. E lo no sali mas.|Kopieer de link nu. Hij wordt niet opnieuw getoond.
+Lyen|Lien|Link|Enlace|Link|Link
+Lyen sa a mache sèlman sou WiFi kay la.|Ce lien marche seulement sur le WiFi de la maison.|This link only works on the home WiFi.|Este enlace solo funciona en el WiFi de la casa.|E link akí ta traha solamente riba e WiFi di e kas.|Deze link werkt alleen op de wifi van het huis.
+Kopye|Copier|Copy|Copiar|Kopia|Kopiëren
+Pataje|Partager|Share|Compartir|Kompartí|Delen
+Kay mwen okipe yo|Maisons que je gère|Homes I look after|Casas que atiendo|Kasnan ku mi ta atendé|Huizen die ik beheer
+Poko konekte|Pas encore connectée|Not connected yet|Aún no conectada|No konektá ainda|Nog niet verbonden
+Li pa voye nouvèl ankò.|Elle n'envoie plus de nouvelles.|It has stopped reporting.|Dejó de enviar informes.|E no ta manda informe mas.|Stuurt geen berichten meer.
+{} mizajou|{} mises à jour|{} updates|{} actualizaciones|{} update|{} updates
+Pa gen kay ankò.|Pas encore de maison.|No homes yet.|Aún no hay casas.|No tin kas ainda.|Nog geen huizen.
+Non yon nouvo kay|Nom d'une nouvelle maison|Name of a new home|Nombre de una casa nueva|Nòmber di un kas nobo|Naam van een nieuw huis
+Kole lyen an nan Kay Premium lòt kay la, menm paj sa a. Sèvè ou a bezwen yon adrès https piblik.|Collez le lien dans le Kay Premium de l'autre maison, sur cette même page. Votre serveur a besoin d'une adresse https publique.|Paste the link in the other home's Kay Premium, on this same page. Your server needs a public https address.|Pegue el enlace en el Kay Premium de la otra casa, en esta misma página. Su servidor necesita una dirección https pública.|Plak e link den Kay Premium di e otro kas, riba e mesun página akí. Bo server mester di un adrès https públiko.|Plak de link in de Kay Premium van het andere huis, op dezelfde pagina. Je server heeft een openbaar https-adres nodig.
+Enstalatè kay sa a|Installateur de cette maison|This home's installer|Instalador de esta casa|Instaladó di e kas akí|Installateur van dit huis
+Dènye rapò a pa rive.|Le dernier rapport n'est pas arrivé.|The last report did not arrive.|El último informe no llegó.|E último rapòrt no a yega.|Het laatste rapport is niet aangekomen.
+Kay sa a konekte ak enstalatè li.|Cette maison est connectée à son installateur.|This home is connected to its installer.|Esta casa está conectada con su instalador.|E kas akí ta konektá ku su instaladó.|Dit huis is verbonden met de installateur.
+Dekonekte|Déconnecter|Disconnect|Desconectar|Deskonektá|Verbinding verbreken
+Lyen enstalatè a ba ou|Lien donné par l'installateur|Link from your installer|Enlace que le dio el instalador|Link ku e instaladó a duna bo|Link van je installateur
+Enstalatè a wè batri ki fèb, aparèy ki pa reponn ak mizajou yo sèlman. Li pa wè kamera, pòt, alam ni si gen moun lakay la.|L'installateur voit seulement les piles faibles, les appareils qui ne répondent pas et les mises à jour. Il ne voit ni caméras, ni portes, ni alarme, ni si quelqu'un est là.|The installer only sees low batteries, devices that do not respond and updates. They do not see cameras, doors, the alarm or whether anyone is home.|El instalador solo ve baterías bajas, aparatos que no responden y actualizaciones. No ve cámaras, puertas, alarma ni si hay alguien en casa.|E instaladó ta mira solamente bateria abou, aparato ku no ta kontestá i update. E no ta mira kámara, porta, alarma ni si tin hende na kas.|De installateur ziet alleen bijna lege batterijen, apparaten die niet reageren en updates. Niet de camera's, deuren, het alarm of of er iemand thuis is.
+Kont sa a pa gen dwa fè sa.|Ce compte n'a pas le droit de faire ça.|This account is not allowed to do that.|Esta cuenta no puede hacer eso.|E kuenta akí no tin derechi pa hasi esei.|Dit account mag dat niet doen.
+Kòd la pa bon.|Le code est faux.|Wrong code.|Código incorrecto.|E kódigo ta robes.|Verkeerde code.
+Batri a sou lis acha a.|La pile est sur la liste de courses.|The battery is on the shopping list.|La batería está en la lista de compras.|E bateria ta riba e lista di kompra.|De batterij staat op de boodschappenlijst.
+Batri pou {}|Pile pour {}|Battery for {}|Batería para {}|Bateria pa {}|Batterij voor {}
+Chwazi omwen yon aparèy.|Choisissez au moins un appareil.|Choose at least one device.|Elija al menos un aparato.|Skohe por lo ménos un aparato.|Kies minstens één apparaat.
+Chwazi omwen yon jou.|Choisissez au moins un jour.|Choose at least one day.|Elija al menos un día.|Skohe por lo ménos un dia.|Kies minstens één dag.
+Chwazi yon detektè pou omwen yon kamera.|Choisissez un capteur pour au moins une caméra.|Choose a sensor for at least one camera.|Elija un sensor para al menos una cámara.|Skohe un sensor pa por lo ménos un kámara.|Kies een sensor voor minstens één camera.
+Chwazi yon lè.|Choisissez une heure.|Choose a time.|Elija una hora.|Skohe un ora.|Kies een tijd.
+Chwazi yon motè vwa dabò: Sistèm, Pale ak vwa.|Choisissez d'abord un moteur vocal : Système, Commande vocale.|Choose a speech engine first: System, Voice.|Elija primero un motor de voz: Sistema, Voz.|Skohe un motor di bos promé: Sistema, Papia ku bos.|Kies eerst een spraakherkenning: Systeem, Spraak.
+Ekran sa a pa bay mikwo a.|Cet écran ne donne pas accès au micro.|This screen does not allow the microphone.|Esta pantalla no permite el micrófono.|E pantaya akí no ta duna e mikrofon.|Dit scherm geeft geen toegang tot de microfoon.
+Ekran sa a pa kite m louvri an gran.|Cet écran ne permet pas le plein écran.|This screen does not allow full screen.|Esta pantalla no permite pantalla completa.|E pantaya akí no ta permití pantaya kompleto.|Dit scherm staat volledig scherm niet toe.
+Ekri non yon kay, oswa kole yon lyen.|Écrivez le nom d'une maison ou collez un lien.|Write a home name or paste a link.|Escriba el nombre de una casa o pegue un enlace.|Skibi nòmber di un kas òf plak un link.|Schrijf de naam van een huis of plak een link.
+Foto a pran.|La photo est prise.|Photo taken.|Foto tomada.|E potrèt ta saká.|Foto gemaakt.
+Kamera a pa bay foto.|La caméra ne donne pas de photo.|The camera gave no photo.|La cámara no dio foto.|E kámara no a duna potrèt.|De camera gaf geen foto.
+Kay la pare.|La maison est prête.|The home is ready.|La casa está lista.|E kas ta kla.|Het huis is klaar.
+Kontwòl la fini.|Vérification terminée.|Check finished.|Revisión terminada.|E kontrol a kaba.|Controle klaar.
+Limyè sa yo pa reponn.|Ces lumières ne répondent pas.|These lights are not responding.|Estas luces no responden.|E lusnan akí no ta kontestá.|Deze lampen reageren niet.
+Lyen an kopye.|Lien copié.|Link copied.|Enlace copiado.|E link ta kopiá.|Link gekopieerd.
+Lòd la pase.|L'ordre est passé.|Done.|Orden enviada.|E òrdu a pasa.|Gelukt.
+M ap koute. Touche mikwo a ankò lè ou fini.|J'écoute. Touchez encore le micro quand vous avez fini.|Listening. Tap the microphone again when done.|Escuchando. Toque el micrófono otra vez al terminar.|Mi ta skucha. Primi e mikrofon atrobe ora bo kaba.|Ik luister. Tik weer op de microfoon als je klaar bent.
+M ap pran yon foto.|Je prends une photo.|Taking a photo.|Tomando una foto.|Mi ta saka un potrèt.|Er wordt een foto gemaakt.
+Mwen ka fè lòd sèlman. Pou poze kesyon, chwazi yon IA nan reglaj yo.|Je ne fais que des ordres. Pour poser des questions, choisissez une IA dans les réglages.|I can only do commands. To ask questions, choose an AI in settings.|Solo puedo hacer órdenes. Para preguntas, elija una IA en los ajustes.|Mi por hasi solamente òrdu. Pa hasi pregunta, skohe un IA den ahuste.|Ik kan alleen opdrachten uitvoeren. Kies een AI in de instellingen om vragen te stellen.
+Mwen pa konprann. Eseye «limen salon 40» oswa «etenn tout».|Je ne comprends pas. Essayez « allume salon 40 » ou « éteins tout ».|I do not understand. Try «turn on living room 40» or «all off».|No entiendo. Pruebe «enciende sala 40» o «apaga todo».|Mi no ta komprondé. Purba «sende sala 40» òf «paga tur kos».|Ik begrijp het niet. Probeer «woonkamer aan 40» of «alles uit».
+Mwen pa tande byen. Eseye ankò.|Je n'ai pas bien entendu. Réessayez.|I did not hear well. Try again.|No escuché bien. Intente de nuevo.|Mi no a tende bon. Purba atrobe.|Ik heb het niet goed verstaan. Probeer het opnieuw.
+Motè vwa a pa konprann lang sa a.|Le moteur vocal ne comprend pas cette langue.|The speech engine does not know this language.|El motor de voz no entiende este idioma.|E motor di bos no ta komprondé e idioma akí.|De spraakherkenning kent deze taal niet.
+Mòd vakans etenn.|Mode vacances désactivé.|Vacation mode is off.|Modo vacaciones apagado.|Modo vakashon ta pagá.|De vakantiestand is uit.
+Mòd vakans limen. Li etenn poukont li lè yon moun tounen.|Mode vacances activé. Il s'arrête tout seul quand quelqu'un rentre.|Vacation mode is on. It ends by itself when someone returns.|Modo vacaciones activado. Se apaga solo cuando alguien vuelve.|Modo vakashon ta sendé. E ta paga su mes ora un hende bolbe.|De vakantiestand is aan. Hij stopt vanzelf als er iemand terugkomt.
+Pa gen limyè nan chanm sa a.|Pas de lumière dans cette pièce.|No lights in this room.|No hay luces en esta habitación.|No tin lus den e kamber akí.|Geen lampen in deze kamer.
+Rapò a ale.|Rapport envoyé.|Report sent.|Informe enviado.|E rapòrt a bai.|Rapport verstuurd.
+Rapò a pa pati. Verifye telefòn nan nan reglaj yo.|Le rapport n'est pas parti. Vérifiez le téléphone dans les réglages.|The report was not sent. Check the phone in settings.|El informe no salió. Verifique el teléfono en los ajustes.|E rapòrt no a sali. Chèk e telefòn den ahuste.|Het rapport is niet verstuurd. Controleer de telefoon in de instellingen.
+Tès la pa pati. Verifye telefòn nan nan reglaj yo.|Le test n'est pas parti. Vérifiez le téléphone dans les réglages.|The test was not sent. Check the phone in settings.|La prueba no salió. Verifique el teléfono en los ajustes.|E tèst no a sali. Chèk e telefòn den ahuste.|De test is niet verstuurd. Controleer de telefoon in de instellingen.
+Tès la ale sou {} telefòn.|Test envoyé à {} téléphones.|Test sent to {} phones.|Prueba enviada a {} teléfonos.|E tèst a bai pa {} telefòn.|Test verstuurd naar {} telefoons.
+Reglaj yo sere.|Réglages enregistrés.|Settings saved.|Ajustes guardados.|Ahuste ta wardá.|Instellingen opgeslagen.
+Sèvè enstalatè a pa reponn. Verifye lyen an.|Le serveur de l'installateur ne répond pas. Vérifiez le lien.|The installer's server is not responding. Check the link.|El servidor del instalador no responde. Verifique el enlace.|E server di e instaladó no ta kontestá. Chèk e link.|De server van de installateur reageert niet. Controleer de link.
+Woutin nan efase.|Routine supprimée.|Routine deleted.|Rutina eliminada.|E rutina ta kitá.|Routine verwijderd.
+Woutin nan sere.|Routine enregistrée.|Routine saved.|Rutina guardada.|E rutina ta wardá.|Routine opgeslagen.
+Woutin nan fèt.|Routine exécutée.|Routine done.|Rutina hecha.|E rutina ta kla.|Routine uitgevoerd.
+Fèt, men alam nan mande yon kòd.|Fait, mais l'alarme demande un code.|Done, but the alarm needs a code.|Hecho, pero la alarma pide un código.|Kla, pero e alarma ta pidi un kódigo.|Gelukt, maar het alarm vraagt een code.
+{} aparèy pa reponn.|{} appareils ne répondent pas.|{} devices did not respond.|{} aparatos no responden.|{} aparato no a kontestá.|{} apparaten reageerden niet.
+Touche ekran an pou louvri|Touchez l'écran pour ouvrir|Tap the screen to open|Toque la pantalla para abrir|Mishi ku e pantaya pa habri|Tik op het scherm om te openen
+Kopi nan cloud|Copie dans le cloud|Cloud backup|Copia en la nube|Backup den cloud|Kopie in de cloud
+Konekte yon cloud|Connecter un cloud|Connect a cloud|Conectar una nube|Konektá un cloud|Cloud verbinden
+Cloud la refize kle a|Le cloud refuse la clé|The cloud refused the key|La nube rechazó la clave|E cloud a nenga e yabi|De cloud weigerde de sleutel
+Bucket la pa la|Le bucket est introuvable|The bucket was not found|No se encuentra el bucket|No ta haña e bucket|De bucket is niet gevonden
+Cloud la pa reponn|Le cloud ne répond pas|The cloud does not answer|La nube no responde|E cloud no ta kontestá|De cloud reageert niet
+Salon an fè nwa.|Le salon est tamisé.|The living room is dimmed.|La sala está en penumbra.|E sala ta skur.|De woonkamer is gedimd.
+Limyè yo dous pou sware a.|Lumières douces pour la soirée.|The lights are soft for the evening.|Luces suaves para la noche.|E lusnan ta suave pa anochi.|Zacht licht voor de avond.
+Tout etenn. Dòmi byen.|Tout est éteint. Dormez bien.|Everything is off. Sleep well.|Todo está apagado. Que duermas bien.|Tur kos ta pagá. Drumi bon.|Alles is uit. Slaap lekker.
+Tout etenn.|Tout est éteint.|Everything is off.|Todo está apagado.|Tur kos ta pagá.|Alles is uit.
+Limyè ak medya yo etenn.|Lumières et médias éteints.|Lights and media are off.|Luces y medios apagados.|Lusnan i media ta pagá.|Licht en media zijn uit.
+Alam nan ap limen.|L'alarme s'active.|The alarm is arming.|La alarma se está activando.|E alarma ta sendiendo.|Het alarm gaat zo aan.
+Men alam nan pa limen. Verifye l.|Mais l'alarme ne s'est pas activée. Vérifiez-la.|But the alarm did not turn on. Check it.|Pero la alarma no se activó. Revísala.|Pero e alarma no a sende. Chèk e.|Maar het alarm ging niet aan. Controleer het.
+Poko genyen|Pas encore|None yet|Todavía no|Ainda no|Nog geen
+Etenn, {}|Éteint, {}|Off, {}|Apagado, {}|Pagá, {}|Uit, {}

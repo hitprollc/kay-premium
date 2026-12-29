@@ -1,0 +1,128 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kay Premium",
+        "description": "Ajouter le tableau de bord Kay Premium à la barre latérale ?"
+      }
+    }
+  },
+  "services": {
+    "mode": {
+      "name": "Lancer un mode",
+      "description": "Règle les lumières, les lecteurs et l'alarme en une fois.",
+      "fields": {
+        "mode": {
+          "name": "Mode",
+          "description": "Le mode à lancer."
+        },
+        "code": {
+          "name": "Code",
+          "description": "Code de l'alarme, seulement si elle en demande un. Il n'est pas enregistré."
+        }
+      }
+    },
+    "dismiss": {
+      "name": "Masquer un conseil",
+      "description": "Masque un conseil jusqu'à ce qu'il revienne.",
+      "fields": {
+        "key": {
+          "name": "Key",
+          "description": "La clé du conseil."
+        }
+      }
+    },
+    "check": {
+      "name": "Vérifier la maison",
+      "description": "Lance la surveillance tout de suite."
+    },
+    "test_notify": {
+      "name": "Envoyer une notification de test",
+      "description": "Envoie un test aux téléphones choisis."
+    },
+    "run_routine": {
+      "name": "Lancer une routine",
+      "description": "Lance une routine Kay Premium tout de suite.",
+      "fields": {
+        "id": {
+          "name": "ID",
+          "description": "L'identifiant de la routine."
+        }
+      }
+    },
+    "report": {
+      "name": "Envoyer le rapport",
+      "description": "Envoie le rapport du jour maintenant."
+    },
+    "ask": {
+      "name": "Demander à l'assistant",
+      "description": "Exécute une commande ou demande à l'IA choisie.",
+      "fields": {
+        "text": {
+          "name": "Texte",
+          "description": "La demande."
+        },
+        "conversation_id": {
+          "name": "Conversation",
+          "description": "Continuer une conversation."
+        }
+      }
+    }
+  },
+  "selector": {
+    "mode": {
+      "options": {
+        "fim": "Film",
+        "sware": "Soirée",
+        "domi": "Dormir",
+        "soti": "Je sors",
+        "off": "Tout éteindre"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kay Premium",
+        "description": "Que voulez-vous connecter ?",
+        "menu_options": {
+          "whatsapp": "WhatsApp",
+          "cloud": "Cloud pour les sauvegardes"
+        }
+      },
+      "whatsapp": {
+        "title": "WhatsApp",
+        "description": "Remplissez ceci pour écrire à votre maison sur WhatsApp. Laissez l'ID du numéro vide pour désactiver.\n\nDans Meta, Webhook > URL de rappel : `{url}`\n\nJeton de vérification : `{verify}`\n\nSi l'URL affiche -, cette maison n'a pas encore d'adresse https publique (Home Assistant Cloud ou votre domaine).",
+        "data": {
+          "phone_id": "ID du numéro de téléphone",
+          "token": "Jeton d'accès (vide garde l'ancien)",
+          "secret": "Clé secrète de l'app (vide garde l'ancienne)",
+          "numbers": "Numéros autorisés, avec l'indicatif du pays, séparés par des virgules"
+        }
+      },
+      "cloud": {
+        "title": "Cloud",
+        "description": "Gardez une copie des sauvegardes de Home Assistant hors de la maison. Fonctionne avec STRG et les autres stockages S3. Laissez l'adresse vide pour désactiver.\n\nAdresses STRG : `https://s3.us-east-1.strg.net` ou `https://s3.eu-central-1.strg.net`, selon la région de votre bucket.\n\nCréez une clé pour ce seul bucket, avec Full Access. Après l'enregistrement, choisissez cet emplacement dans Paramètres > Système > Sauvegardes, et gardez la clé de chiffrement en lieu sûr hors de la maison : sans elle, personne ne peut ouvrir les copies.",
+        "data": {
+          "endpoint": "Adresse (endpoint)",
+          "bucket": "Bucket",
+          "key": "Access key ID",
+          "secret": "Secret access key (vide garde celle enregistrée)",
+          "folder": "Dossier de cette maison"
+        }
+      }
+    },
+    "error": {
+      "bad_id": "L'ID ne contient que des chiffres.",
+      "required": "Ce champ est obligatoire.",
+      "bad_number": "Écrivez chaque numéro avec l'indicatif du pays, par exemple +59995551234.",
+      "invalid_auth": "Meta a refusé cet ID ou ce jeton.",
+      "cannot_connect": "Meta est injoignable.",
+      "bad_address": "Utilisez une adresse https sans chemin. Le http simple est réservé à une machine de la maison, par son adresse IP.",
+      "bad_folder": "Utilisez seulement des lettres sans accent, des chiffres, - et _.",
+      "bad_key": "Le cloud a refusé la clé, ou elle ne peut pas écrire et effacer ici. Vérifiez aussi la région.",
+      "no_bucket": "Ce bucket est introuvable à cette adresse.",
+      "no_cloud": "Impossible de joindre le cloud."
+    }
+  }
+}

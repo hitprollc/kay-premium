@@ -1,0 +1,128 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kay Premium",
+        "description": "Het dashboard Kay Premium aan de zijbalk toevoegen?"
+      }
+    }
+  },
+  "services": {
+    "mode": {
+      "name": "Een stand starten",
+      "description": "Zet lampen, mediaspelers en alarm in één stap goed.",
+      "fields": {
+        "mode": {
+          "name": "Stand",
+          "description": "Welke stand je wilt starten."
+        },
+        "code": {
+          "name": "Code",
+          "description": "Alarmcode, alleen als je alarm erom vraagt. Hij wordt niet bewaard."
+        }
+      }
+    },
+    "dismiss": {
+      "name": "Tip verbergen",
+      "description": "Verbergt een tip totdat hij terugkomt.",
+      "fields": {
+        "key": {
+          "name": "Sleutel",
+          "description": "De sleutel van de tip."
+        }
+      }
+    },
+    "check": {
+      "name": "Huis nu controleren",
+      "description": "Voert de controle meteen uit."
+    },
+    "test_notify": {
+      "name": "Testmelding sturen",
+      "description": "Stuurt een test naar de gekozen telefoons."
+    },
+    "run_routine": {
+      "name": "Routine nu uitvoeren",
+      "description": "Voert een routine van Kay Premium meteen uit.",
+      "fields": {
+        "id": {
+          "name": "ID",
+          "description": "Het ID van de routine."
+        }
+      }
+    },
+    "report": {
+      "name": "Rapport sturen",
+      "description": "Stuurt nu het dagelijkse rapport."
+    },
+    "ask": {
+      "name": "De assistent vragen",
+      "description": "Voert een opdracht uit of vraagt het aan de gekozen AI.",
+      "fields": {
+        "text": {
+          "name": "Tekst",
+          "description": "Wat je wilt vragen."
+        },
+        "conversation_id": {
+          "name": "Gesprek",
+          "description": "Gaat verder met een eerder gesprek."
+        }
+      }
+    }
+  },
+  "selector": {
+    "mode": {
+      "options": {
+        "fim": "Film",
+        "sware": "Avond",
+        "domi": "Slapen",
+        "soti": "Ik ga weg",
+        "off": "Alles uit"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kay Premium",
+        "description": "Wat wil je verbinden?",
+        "menu_options": {
+          "whatsapp": "WhatsApp",
+          "cloud": "Cloud voor back-ups"
+        }
+      },
+      "whatsapp": {
+        "title": "WhatsApp",
+        "description": "Vul dit in om via WhatsApp naar je huis te schrijven. Laat het ID van het telefoonnummer leeg om het uit te zetten.\n\nIn Meta, Webhook > Callback URL: `{url}`\n\nVerify token: `{verify}`\n\nStaat er - bij de Callback URL, dan heeft dit huis nog geen openbaar https-adres (Home Assistant Cloud of je eigen domein).",
+        "data": {
+          "phone_id": "ID van het telefoonnummer",
+          "token": "Toegangstoken (leeg houdt het opgeslagen token)",
+          "secret": "App-geheim (leeg houdt het opgeslagen geheim)",
+          "numbers": "Nummers die mogen schrijven, met landcode, met komma's ertussen"
+        }
+      },
+      "cloud": {
+        "title": "Cloud",
+        "description": "Bewaar een kopie van de back-ups van Home Assistant buiten het huis. Werkt met STRG en andere S3-opslag. Laat het adres leeg om het uit te zetten.\n\nAdressen van STRG: `https://s3.us-east-1.strg.net` of `https://s3.eu-central-1.strg.net`, afhankelijk van de regio van je bucket.\n\nMaak een sleutel voor alleen deze bucket, met Full Access. Kies na het opslaan deze plek in Instellingen > Systeem > Back-ups, en bewaar de encryptiesleutel op een veilige plek buiten het huis: zonder die sleutel kan niemand de kopieën openen.",
+        "data": {
+          "endpoint": "Adres (endpoint)",
+          "bucket": "Bucket",
+          "key": "Access key ID",
+          "secret": "Secret access key (leeg houdt de opgeslagen sleutel)",
+          "folder": "Map voor dit huis"
+        }
+      }
+    },
+    "error": {
+      "bad_id": "Het ID bevat alleen cijfers.",
+      "required": "Dit is verplicht.",
+      "bad_number": "Schrijf elk nummer met landcode, bijvoorbeeld +59995551234.",
+      "invalid_auth": "Meta weigerde dit ID of token.",
+      "cannot_connect": "Meta is niet bereikbaar.",
+      "bad_address": "Gebruik een https-adres zonder pad. Gewoon http is alleen voor een apparaat in huis, met zijn IP-adres.",
+      "bad_folder": "Gebruik alleen letters zonder accenten, cijfers, - en _.",
+      "bad_key": "De cloud weigerde de sleutel, of de sleutel mag hier niet schrijven en wissen. Controleer ook de regio.",
+      "no_bucket": "Deze bucket is niet gevonden op dit adres.",
+      "no_cloud": "De cloud is niet bereikbaar."
+    }
+  }
+}

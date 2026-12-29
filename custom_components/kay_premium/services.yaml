@@ -1,0 +1,36 @@
+mode:
+  fields:
+    mode:
+      required: true
+      selector:
+        select:
+          translation_key: mode
+          options: [fim, sware, domi, soti, "off"]
+    code:
+      selector:
+        text:
+          type: password
+dismiss:
+  fields:
+    key:
+      required: true
+      selector:
+        text:
+check:
+test_notify:
+run_routine:
+  fields:
+    id:
+      required: true
+      selector:
+        text:
+report:
+ask:
+  fields:
+    text:
+      required: true
+      selector:
+        text:
+    conversation_id:
+      selector:
+        text:
