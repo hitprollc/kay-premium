@@ -1,7 +1,7 @@
 """Constants for Kay Premium."""
 
 DOMAIN = "kay_premium"
-VERSION = "0.6.3"
+VERSION = "0.6.4"
 PANEL_URL = "kay-premium"
 STATIC_URL = "/kay_premium_static"
 MODES = ("fim", "sware", "domi", "soti", "off")

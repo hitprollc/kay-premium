@@ -1,4 +1,4 @@
-# Kay Premium pou Home Assistant (0.6.3)
+# Kay Premium pou Home Assistant (0.6.4)
 
 Yon ekran premium an 6 lang ki li chanm ak aparèy Home Assistant ou genyen, nan nenpòt kay.
 
@@ -24,6 +24,10 @@ San Marketplace: kopye dosye `custom_components/kay_premium` nan dosye `config/c
 - `kay_premium.report`: voye rapò a kounye a
 
 - `kay_premium.ask`: ekri yon demand, resevwa repons lan
+
+## Nouvo nan 0.6.4
+
+- Sèk memwa, pwosesè ak disk yo parèt kèlkeswa lang Home Assistant la.
 
 ## Nouvo nan 0.6.3
 
