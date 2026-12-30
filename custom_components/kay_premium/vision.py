@@ -20,7 +20,8 @@ if TYPE_CHECKING:
 
 _LOGGER = logging.getLogger(__name__)
 QUIET = 120  # seconds between two alerts of one camera
-KEEP = 60
+KEEP = 60  # alerts in the panel
+FILES = 400  # pictures on the disk, for the journal
 FOLDER = "kay_premium"
 LOOK = (
     "This is a still from a home security camera. In {language}, write one short plain sentence that says what is visible: "
@@ -75,10 +76,11 @@ class Vision:
         shot = {"at": dt_util.utcnow().isoformat(), "camera": camera_id, "file": file, "text": text}
         self.manager.shots = [*self.manager.shots, shot][-KEEP:]
         self.manager.note(text)
+        entry = self.manager.journal.add("camera", "motion", name=name, file=file)
         self.manager.changed()
         await self.manager.notify(text, urgent=True, image=file, tag=tag)
         if file and self.conf["ai"] and (said := await self.describe(file)):
-            shot["said"] = said
+            shot["said"] = entry["said"] = said
             self.manager.changed()
             await self.manager.notify(f"{name}: {said}", image=file, tag=tag, again=False, raw=True)
         return shot
@@ -101,7 +103,7 @@ class Vision:
             folder.mkdir(parents=True, exist_ok=True)
             (folder / name).write_bytes(image.content)
             # only pictures this integration made
-            for old in sorted(folder.glob("camera_*_*_*.*"), key=lambda p: p.stat().st_mtime)[:-KEEP]:
+            for old in sorted(folder.glob("camera_*_*_*.*"), key=lambda p: p.stat().st_mtime)[:-FILES]:
                 old.unlink(missing_ok=True)
 
         try:

@@ -1,7 +1,7 @@
 """Constants for Kay Premium."""
 
 DOMAIN = "kay_premium"
-VERSION = "0.6.4"
+VERSION = "0.7.0"
 PANEL_URL = "kay-premium"
 STATIC_URL = "/kay_premium_static"
 MODES = ("fim", "sware", "domi", "soti", "off")
@@ -27,12 +27,16 @@ DEFAULT_CONFIG = {
     "safety": {"lights": True, "all_phones": True, "valves": []},
     "energy": {"price": 0.0, "limit": 0, "minutes": 30},  # limit 0: no alert
     "voice": {"stt": None},
+    "blackout": {"on": False, "sensor": None, "battery": None, "plugs": [], "gap": 10},  # None: the server's own battery
+    "bell": {"on": False, "bells": [], "tvs": []},  # bells: a button and the camera that looks at it
+    "brand": {"name": "", "phone": "", "mail": "", "color": "", "logo": "", "note": ""},
+    "profiles": {},  # user id -> {"kind", "rooms": None or area ids, "can": [...]}
     "setup_done": False,
     "watch": {"battery": True, "offline": True, "lights": True, "open": True},
 }
 
 # settings that are saved piece by piece
-GROUPS = ("watch", "auto", "report", "ai", "cam", "vacation", "safety", "energy", "voice")
+GROUPS = ("watch", "auto", "report", "ai", "cam", "vacation", "safety", "energy", "voice", "blackout", "bell", "brand")
 
 # words in an area's name that say what kind of room it is, most specific first
 KIND_WORDS = (

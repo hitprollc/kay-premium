@@ -149,7 +149,7 @@ class HomeView(HomeAssistantView):
             return self.json_message("bad request", 400)
         home["report"], home["at"] = report, dt_util.utcnow().isoformat()
         manager.changed()
-        return self.json({"ok": True})
+        return self.json({"ok": True, "brand": manager.config["brand"] if manager.config["brand"]["name"] else None})
 
 
 def silent_homes(manager: Manager) -> list[dict]:
@@ -185,8 +185,28 @@ class HomeReporter:
         try:
             async with async_get_clientsession(self.hass).post(url, json=body, timeout=ClientTimeout(total=15), allow_redirects=False) as answer:
                 self.ok = answer.status == 200
+                if self.ok:
+                    await self.take_brand(answer)
         except (ClientError, TimeoutError, ValueError):
             self.ok = False
         if not self.ok:
             _LOGGER.warning("The installer's server did not take the report")
         return self.ok
+
+    async def take_brand(self, answer) -> None:
+        """The installer sets the logo once, on their own server. An answer that does not fit is ignored."""
+        from . import BRAND_SCHEMA, vol  # noqa: PLC0415
+
+        raw = b""
+        async for part in answer.content.iter_chunked(65536):
+            raw += part
+            if len(raw) > 300_000:
+                return
+        try:
+            brand = json.loads(raw).get("brand")
+            brand = vol.Schema(BRAND_SCHEMA)(brand) if brand else None
+        except (ValueError, AttributeError, vol.Invalid):
+            return
+        if brand != self.manager.brand_from:
+            self.manager.brand_from = brand
+            self.manager.changed()

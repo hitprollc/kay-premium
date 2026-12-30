@@ -18,7 +18,7 @@ class AdviceSensor(SensorEntity):
     _attr_name = "Kay Premium konsèy"
     _attr_icon = "mdi:shield-home"
     _attr_should_poll = False
-    _unrecorded_attributes = frozenset({"problems", "checked", "mode_at"})
+    _unrecorded_attributes = frozenset({"problems", "checked", "mode_at", "outage"})
 
     def __init__(self, entry: ConfigEntry) -> None:
         self._manager = entry.runtime_data
@@ -34,4 +34,4 @@ class AdviceSensor(SensorEntity):
     @property
     def extra_state_attributes(self) -> dict:
         m = self._manager
-        return {"problems": m.problems[:20], "mode": m.mode, "mode_at": m.mode_at, "checked": m.checked}
+        return {"problems": m.problems[:20], "mode": m.mode, "mode_at": m.mode_at, "checked": m.checked, "outage": m.outage}

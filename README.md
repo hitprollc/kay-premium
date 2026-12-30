@@ -1,4 +1,4 @@
-# Kay Premium pou Home Assistant (0.6.4)
+# Kay Premium pou Home Assistant (0.7.0)
 
 Yon ekran premium an 6 lang ki li chanm ak aparèy Home Assistant ou genyen, nan nenpòt kay.
 
@@ -24,6 +24,16 @@ San Marketplace: kopye dosye `custom_components/kay_premium` nan dosye `config/c
 - `kay_premium.report`: voye rapò a kounye a
 
 - `kay_premium.ask`: ekri yon demand, resevwa repons lan
+
+## Nouvo nan 0.7.0
+
+Tout yo nan paj **Sistèm**, kat **Fonksyon yo**. Yo etenn toutotan ou pa limen yo.
+
+- **Mòd blakawout:** lè kouran an koupe, sèvè a kontinye sou batri li epi li avèti telefòn yo. Lè kouran an tounen, priz ou chwazi yo limen youn apre lòt. Li bezwen entegrasyon **System Monitor** (batri laptop) oswa **NUT** (UPS). Modèm entènèt la bezwen yon ti UPS pou alèt yo rive.
+- **Mak pa w ak rapò PDF:** non, logo ak koulè enstalatè a nan kay la, ak yon rapò PDF pou kliyan an. Kay ki konekte ak sèvè enstalatè a resevwa mak la poukont yo.
+- **Jounal sekirite:** alam, pòt, seri, kamera, sonèt ak kouran nan yon sèl lis ou ka fouye. Li kenbe 90 jou, 3000 liy maksimòm, ak 400 dènye foto yo.
+- **Pwofil pou chak moun:** chwazi chanm ak bouton chak moun wè. Sa kache bagay nan Kay Premium; li pa yon seri sou Home Assistant.
+- **Sonèt entelijan:** foto moun ki sonnen an parèt sou ekran Kay Premium ki louvri yo, sou telefòn, ak sou yon televizyon ki ka montre foto.
 
 ## Nouvo nan 0.6.4
 

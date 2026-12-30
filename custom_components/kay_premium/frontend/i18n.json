@@ -4065,5 +4065,887 @@
 "es": "Todos en casa verán esta página al abrir Home Assistant.",
 "pap": "Tur hende den kas ta yega na e página akí ora nan habri Home Assistant.",
 "nl": "Iedereen in huis komt op deze pagina als Home Assistant wordt geopend."
+},
+"Kouran an koupe. Sèvè a sou batri.": {
+"fr": "Coupure de courant. Le serveur est sur batterie.",
+"en": "The power is out. The server runs on battery.",
+"es": "Se fue la luz. El servidor usa la batería.",
+"pap": "Koriente a bai. E server ta riba bateria.",
+"nl": "De stroom is uitgevallen. De server draait op de accu."
+},
+"Kouran an koupe. Sèvè a sou batri: {} %.": {
+"fr": "Coupure de courant. Le serveur est sur batterie : {} %.",
+"en": "The power is out. The server runs on battery: {} %.",
+"es": "Se fue la luz. El servidor usa la batería: {} %.",
+"pap": "Koriente a bai. E server ta riba bateria: {} %.",
+"nl": "De stroom is uitgevallen. De server draait op de accu: {} %."
+},
+"Kouran an koupe depi {}. Sèvè a sou batri.": {
+"fr": "Coupure de courant depuis {}. Le serveur est sur batterie.",
+"en": "The power has been out since {}. The server runs on battery.",
+"es": "No hay luz desde las {}. El servidor usa la batería.",
+"pap": "No tin koriente for di {}. E server ta riba bateria.",
+"nl": "Geen stroom sinds {}. De server draait op de accu."
+},
+"Kouran an poko tounen. Batri sèvè a rete {} %.": {
+"fr": "Le courant n'est pas revenu. Batterie du serveur : {} %.",
+"en": "The power is still out. Server battery: {} %.",
+"es": "La luz no ha vuelto. Batería del servidor: {} %.",
+"pap": "Koriente no a bini bèk ainda. Bateria di server: {} %.",
+"nl": "De stroom is nog niet terug. Accu van de server: {} %."
+},
+"Kouran an tounen apre {} minit.": {
+"fr": "Le courant est revenu après {} minutes.",
+"en": "The power is back after {} minutes.",
+"es": "La luz volvió después de {} minutos.",
+"pap": "Koriente a bini bèk despues di {} minüt.",
+"nl": "De stroom is terug na {} minuten."
+},
+"{} priz pa limen apre kouran an tounen. Verifye yo.": {
+"fr": "{} prises ne se sont pas rallumées après la coupure. Vérifiez-les.",
+"en": "{} plugs did not turn on after the power came back. Check them.",
+"es": "{} enchufes no se encendieron al volver la luz. Revísalos.",
+"pap": "{} stòpkontakt no a sende despues ku koriente a bini bèk. Chèk nan.",
+"nl": "{} stekkers gingen niet aan na de stroomstoring. Controleer ze."
+},
+"Gen moun nan pòt la": {
+"fr": "Quelqu'un est à la porte",
+"en": "Someone is at the door",
+"es": "Hay alguien en la puerta",
+"pap": "Tin hende na porta",
+"nl": "Er staat iemand voor de deur"
+},
+"Gen moun nan pòt la.": {
+"fr": "Quelqu'un est à la porte.",
+"en": "Someone is at the door.",
+"es": "Hay alguien en la puerta.",
+"pap": "Tin hende na porta.",
+"nl": "Er staat iemand voor de deur."
+},
+"Gen moun nan pòt la: {}.": {
+"fr": "Quelqu'un est à la porte : {}.",
+"en": "Someone is at the door: {}.",
+"es": "Hay alguien en la puerta: {}.",
+"pap": "Tin hende na porta: {}.",
+"nl": "Er staat iemand voor de deur: {}."
+},
+"Foto lè li te sonnen": {
+"fr": "Photo au moment de la sonnerie",
+"en": "Photo when the bell rang",
+"es": "Foto al tocar el timbre",
+"pap": "Potrèt ora bèl a zona",
+"nl": "Foto toen er werd aangebeld"
+},
+"Pa gen kamera pou sonèt sa a.": {
+"fr": "Pas de caméra pour cette sonnette.",
+"en": "No camera for this doorbell.",
+"es": "No hay cámara para este timbre.",
+"pap": "No tin kamera pa e bèl akí.",
+"nl": "Geen camera voor deze deurbel."
+},
+"Gade": {
+"fr": "Voir",
+"en": "Look",
+"es": "Ver",
+"pap": "Mira",
+"nl": "Bekijk"
+},
+"Jounal sekirite": {
+"fr": "Journal de sécurité",
+"en": "Security journal",
+"es": "Registro de seguridad",
+"pap": "Registro di seguridat",
+"nl": "Beveiligingslogboek"
+},
+"Kouran sèvè a": {
+"fr": "Alimentation du serveur",
+"en": "Server power",
+"es": "Alimentación del servidor",
+"pap": "Koriente di server",
+"nl": "Stroom van de server"
+},
+"Sou priz": {
+"fr": "Sur secteur",
+"en": "On mains",
+"es": "Con corriente",
+"pap": "Riba koriente",
+"nl": "Op netstroom"
+},
+"Sou batri": {
+"fr": "Sur batterie",
+"en": "On battery",
+"es": "Con batería",
+"pap": "Riba bateria",
+"nl": "Op accu"
+},
+"Kounye a": {
+"fr": "Maintenant",
+"en": "Now",
+"es": "Ahora",
+"pap": "Awor",
+"nl": "Nu"
+},
+"Mòd blakawout": {
+"fr": "Mode coupure de courant",
+"en": "Blackout mode",
+"es": "Modo apagón",
+"pap": "Modo sin koriente",
+"nl": "Stroomstoringsmodus"
+},
+"Limen mòd blakawout": {
+"fr": "Activer le mode coupure de courant",
+"en": "Turn on blackout mode",
+"es": "Activar el modo apagón",
+"pap": "Sende modo sin koriente",
+"nl": "Stroomstoringsmodus aanzetten"
+},
+"Detektè a pa reponn": {
+"fr": "Le détecteur ne répond pas",
+"en": "The detector does not answer",
+"es": "El detector no responde",
+"pap": "E detektor no ta kontestá",
+"nl": "De sensor reageert niet"
+},
+"Lè kouran an koupe, sèvè a kontinye sou batri li epi li avèti telefòn yo. Lè kouran an tounen, priz ou chwazi yo limen youn apre lòt.": {
+"fr": "En cas de coupure, le serveur continue sur sa batterie et prévient les téléphones. Au retour du courant, les prises choisies s'allument une par une.",
+"en": "When the power fails, the server carries on with its battery and warns the phones. When it returns, the plugs you choose turn on one by one.",
+"es": "Si se va la luz, el servidor sigue con su batería y avisa a los teléfonos. Cuando vuelve, los enchufes elegidos se encienden uno por uno.",
+"pap": "Ora koriente bai, e server ta sigui riba su bateria i ta avisá e telefònnan. Ora e bini bèk, e stòpkontaktnan skohí ta sende un pa un.",
+"nl": "Bij stroomuitval draait de server door op de accu en waarschuwt hij de telefoons. Daarna gaan de gekozen stekkers een voor een aan."
+},
+"Detektè batri sèvè a etenn nan Home Assistant.": {
+"fr": "Le détecteur de batterie du serveur est désactivé dans Home Assistant.",
+"en": "The server's battery detector is off in Home Assistant.",
+"es": "El detector de batería del servidor está desactivado en Home Assistant.",
+"pap": "E detektor di bateria di server ta pagá den Home Assistant.",
+"nl": "De accusensor van de server staat uit in Home Assistant."
+},
+"Limen detektè a": {
+"fr": "Activer le détecteur",
+"en": "Turn on the detector",
+"es": "Activar el detector",
+"pap": "Sende e detektor",
+"nl": "Sensor aanzetten"
+},
+"Detektè a ap parèt nan yon minit. Retounen sou paj sa a apre sa.": {
+"fr": "Le détecteur apparaîtra dans une minute. Revenez ensuite sur cette page.",
+"en": "The detector will appear within a minute. Come back to this page then.",
+"es": "El detector aparecerá en un minuto. Vuelve después a esta página.",
+"pap": "E detektor ta aparesé den un minüt. Bini bèk na e página akí despues.",
+"nl": "De sensor verschijnt binnen een minuut. Kom daarna terug op deze pagina."
+},
+"Home Assistant pa jwenn batri nan sèvè sa a. Yon UPS ka fè menm travay la.": {
+"fr": "Home Assistant ne trouve pas de batterie dans ce serveur. Un onduleur peut faire le même travail.",
+"en": "Home Assistant finds no battery in this server. A UPS can do the same job.",
+"es": "Home Assistant no encuentra batería en este servidor. Un SAI puede hacer lo mismo.",
+"pap": "Home Assistant no ta haña bateria den e server akí. Un UPS por hasi e mesun trabou.",
+"nl": "Home Assistant vindt geen accu in deze server. Een UPS kan hetzelfde doen."
+},
+"Ajoute entegrasyon System Monitor dabò. Li li batri laptop la.": {
+"fr": "Ajoutez d'abord l'intégration System Monitor. Elle lit la batterie du portable.",
+"en": "First add the System Monitor integration. It reads the laptop's battery.",
+"es": "Añade primero la integración System Monitor. Lee la batería del portátil.",
+"pap": "Agregá promé e integrashon System Monitor. E ta lesa e bateria di laptop.",
+"nl": "Voeg eerst de integratie System Monitor toe. Die leest de accu van de laptop."
+},
+"Detektè kouran": {
+"fr": "Détecteur de courant",
+"en": "Power detector",
+"es": "Detector de corriente",
+"pap": "Detektor di koriente",
+"nl": "Stroomsensor"
+},
+"Priz ki limen lè kouran an tounen": {
+"fr": "Prises à rallumer au retour du courant",
+"en": "Plugs that turn on when the power returns",
+"es": "Enchufes que se encienden al volver la luz",
+"pap": "Stòpkontakt ku ta sende ora koriente bini bèk",
+"nl": "Stekkers die aangaan als de stroom terug is"
+},
+"Pa chwazi yon aparèy ki chofe si pèsòn pa la pou veye l.": {
+"fr": "Ne choisissez pas un appareil qui chauffe s'il n'y a personne pour le surveiller.",
+"en": "Do not choose a device that heats up when nobody is there to watch it.",
+"es": "No elijas un aparato que se calienta si no hay nadie para vigilarlo.",
+"pap": "No skohe un aparato ku ta keinta si no tin niun hende pa wak e.",
+"nl": "Kies geen apparaat dat heet wordt als niemand erop let."
+},
+"Tan ant de priz": {
+"fr": "Temps entre deux prises",
+"en": "Time between two plugs",
+"es": "Tiempo entre dos enchufes",
+"pap": "Tempu entre dos stòpkontakt",
+"nl": "Tijd tussen twee stekkers"
+},
+"{} segonn": {
+"fr": "{} secondes",
+"en": "{} seconds",
+"es": "{} segundos",
+"pap": "{} sekònde",
+"nl": "{} seconden"
+},
+"Alèt yo rive sou telefòn sèlman si modèm entènèt la gen yon ti UPS tou.": {
+"fr": "Les alertes n'arrivent sur le téléphone que si la box internet a aussi un petit onduleur.",
+"en": "Alerts reach the phone only if the internet router has a small UPS too.",
+"es": "Los avisos llegan al teléfono solo si el router también tiene un pequeño SAI.",
+"pap": "E avisonan ta yega na telefòn solamente si e modem di internet tambe tin un UPS chikitu.",
+"nl": "Meldingen komen alleen aan op de telefoon als de router ook een kleine UPS heeft."
+},
+"Sonèt entelijan": {
+"fr": "Sonnette intelligente",
+"en": "Smart doorbell",
+"es": "Timbre inteligente",
+"pap": "Bèl inteligente",
+"nl": "Slimme deurbel"
+},
+"Limen sonèt entelijan": {
+"fr": "Activer la sonnette intelligente",
+"en": "Turn on the smart doorbell",
+"es": "Activar el timbre inteligente",
+"pap": "Sende e bèl inteligente",
+"nl": "Slimme deurbel aanzetten"
+},
+"Lè yon moun sonnen, foto a parèt sou tout ekran Kay Premium ki louvri ak sou telefòn yo.": {
+"fr": "Quand quelqu'un sonne, la photo apparaît sur tous les écrans Kay Premium ouverts et sur les téléphones.",
+"en": "When someone rings, the photo appears on every open Kay Premium screen and on the phones.",
+"es": "Cuando alguien llama, la foto aparece en todas las pantallas Kay Premium abiertas y en los teléfonos.",
+"pap": "Ora un hende zona bèl, e potrèt ta sali riba tur pantaya Kay Premium habrí i riba e telefònnan.",
+"nl": "Als iemand aanbelt, verschijnt de foto op elk open Kay Premium-scherm en op de telefoons."
+},
+"Bouton sonèt la": {
+"fr": "Bouton de la sonnette",
+"en": "Doorbell button",
+"es": "Botón del timbre",
+"pap": "Boton di e bèl",
+"nl": "Deurbelknop"
+},
+"Kamera ki gade pòt la": {
+"fr": "Caméra qui voit la porte",
+"en": "Camera that sees the door",
+"es": "Cámara que ve la puerta",
+"pap": "Kamera ku ta mira e porta",
+"nl": "Camera die de deur ziet"
+},
+"Pa gen sonèt konekte ankò.": {
+"fr": "Pas encore de sonnette connectée.",
+"en": "No doorbell connected yet.",
+"es": "Todavía no hay timbre conectado.",
+"pap": "Ainda no tin bèl konektá.",
+"nl": "Nog geen deurbel verbonden."
+},
+"Montre foto a sou televizyon": {
+"fr": "Montrer la photo sur la télévision",
+"en": "Show the photo on the TV",
+"es": "Mostrar la foto en el televisor",
+"pap": "Mustra e potrèt riba televishon",
+"nl": "Foto op de tv tonen"
+},
+"Pa gen televizyon ki ka montre yon foto.": {
+"fr": "Aucune télévision ne peut montrer une photo.",
+"en": "No TV can show a photo.",
+"es": "Ningún televisor puede mostrar una foto.",
+"pap": "No tin televishon ku por mustra un potrèt.",
+"nl": "Geen tv kan een foto tonen."
+},
+"Foto a ranplase sa televizyon an t ap jwe a.": {
+"fr": "La photo remplace ce que la télévision jouait.",
+"en": "The photo replaces what the TV was playing.",
+"es": "La foto reemplaza lo que el televisor mostraba.",
+"pap": "E potrèt ta remplasá loke e televishon tabata mustra.",
+"nl": "De foto vervangt wat de tv afspeelde."
+},
+"Chwazi bouton sonèt la.": {
+"fr": "Choisissez le bouton de la sonnette.",
+"en": "Choose the doorbell button.",
+"es": "Elige el botón del timbre.",
+"pap": "Skohe e boton di e bèl.",
+"nl": "Kies de deurbelknop."
+},
+"Pwofil chak moun": {
+"fr": "Profil de chaque personne",
+"en": "A profile for each person",
+"es": "Perfil de cada persona",
+"pap": "Perfil di kada hende",
+"nl": "Profiel per persoon"
+},
+"Tout moun wè tout bagay": {
+"fr": "Tout le monde voit tout",
+"en": "Everyone sees everything",
+"es": "Todos ven todo",
+"pap": "Tur hende ta mira tur kos",
+"nl": "Iedereen ziet alles"
+},
+"{} moun": {
+"fr": "{} personnes",
+"en": "{} people",
+"es": "{} personas",
+"pap": "{} hende",
+"nl": "{} personen"
+},
+"M ap li lis moun yo.": {
+"fr": "Lecture de la liste des personnes.",
+"en": "Reading the list of people.",
+"es": "Leyendo la lista de personas.",
+"pap": "Lesando e lista di hende.",
+"nl": "De lijst met personen wordt gelezen."
+},
+"Chwazi sa chak moun wè nan Kay Premium. Yon administratè toujou wè tout bagay.": {
+"fr": "Choisissez ce que chacun voit dans Kay Premium. Un administrateur voit toujours tout.",
+"en": "Choose what each person sees in Kay Premium. An administrator always sees everything.",
+"es": "Elige lo que cada persona ve en Kay Premium. Un administrador siempre lo ve todo.",
+"pap": "Skohe loke kada hende ta mira den Kay Premium. Un atministradó ta mira tur kos semper.",
+"nl": "Kies wat iedereen ziet in Kay Premium. Een beheerder ziet altijd alles."
+},
+"Pa gen lòt kont ankò. Kreye yon kont pou chak moun, san dwa administratè.": {
+"fr": "Pas encore d'autre compte. Créez un compte pour chacun, sans droits d'administrateur.",
+"en": "No other account yet. Create one for each person, without administrator rights.",
+"es": "Aún no hay otra cuenta. Crea una para cada persona, sin derechos de administrador.",
+"pap": "Ainda no tin otro kuenta. Krea un pa kada hende, sin derecho di atministradó.",
+"nl": "Nog geen ander account. Maak er een voor iedereen, zonder beheerdersrechten."
+},
+"Regle": {
+"fr": "Régler",
+"en": "Set up",
+"es": "Ajustar",
+"pap": "Regla",
+"nl": "Instellen"
+},
+"Ajoute yon moun": {
+"fr": "Ajouter une personne",
+"en": "Add a person",
+"es": "Añadir una persona",
+"pap": "Agregá un hende",
+"nl": "Persoon toevoegen"
+},
+"Pwofil la kache chanm ak bouton nan Kay Premium. Li pa yon seri: yon moun ki konn Home Assistant ka louvri lòt paj li yo. Pou yon moun ou pa fè konfyans, itilize lyen envite a.": {
+"fr": "Le profil cache des pièces et des boutons dans Kay Premium. Ce n'est pas un verrou : quelqu'un qui connaît Home Assistant peut ouvrir ses autres pages. Pour une personne sans confiance, utilisez le lien invité.",
+"en": "The profile hides rooms and buttons in Kay Premium. It is not a lock: someone who knows Home Assistant can open its other pages. For a person you do not trust, use the guest link.",
+"es": "El perfil oculta habitaciones y botones en Kay Premium. No es un candado: quien conoce Home Assistant puede abrir sus otras páginas. Para alguien sin confianza, usa el enlace de invitado.",
+"pap": "E perfil ta skonde kamber i boton den Kay Premium. E no ta un slòt: un hende ku konosé Home Assistant por habri su otro páginanan. Pa un hende ku bo no ta konfia, usa e link di bishita.",
+"nl": "Het profiel verbergt kamers en knoppen in Kay Premium. Het is geen slot: wie Home Assistant kent, kan de andere pagina's openen. Gebruik voor iemand die je niet vertrouwt de gastlink."
+},
+"Kalite pwofil": {
+"fr": "Type de profil",
+"en": "Kind of profile",
+"es": "Tipo de perfil",
+"pap": "Tipo di perfil",
+"nl": "Soort profiel"
+},
+"Wè tout bagay": {
+"fr": "Voit tout",
+"en": "Sees everything",
+"es": "Ve todo",
+"pap": "Ta mira tur kos",
+"nl": "Ziet alles"
+},
+"Paran": {
+"fr": "Parent",
+"en": "Parent",
+"es": "Padre o madre",
+"pap": "Mayor",
+"nl": "Ouder"
+},
+"Timoun": {
+"fr": "Enfant",
+"en": "Child",
+"es": "Niño",
+"pap": "Mucha",
+"nl": "Kind"
+},
+"Anplwaye": {
+"fr": "Employé",
+"en": "Staff",
+"es": "Empleado",
+"pap": "Empleado",
+"nl": "Personeel"
+},
+"Pèsonalize": {
+"fr": "Personnalisé",
+"en": "Custom",
+"es": "Personalizado",
+"pap": "Personalisá",
+"nl": "Aangepast"
+},
+"Chanm li wè": {
+"fr": "Pièces visibles",
+"en": "Rooms they see",
+"es": "Habitaciones que ve",
+"pap": "Kamber ku e ta mira",
+"nl": "Zichtbare kamers"
+},
+"Tout chanm yo": {
+"fr": "Toutes les pièces",
+"en": "All rooms",
+"es": "Todas las habitaciones",
+"pap": "Tur kamber",
+"nl": "Alle kamers"
+},
+"Sa li ka itilize": {
+"fr": "Ce qui est permis",
+"en": "What they can use",
+"es": "Lo que puede usar",
+"pap": "Loke e por usa",
+"nl": "Wat is toegestaan"
+},
+"Bouton yon sèl touche yo": {
+"fr": "Boutons d'ambiance",
+"en": "One-touch buttons",
+"es": "Botones de un toque",
+"pap": "Botonnan di un toke",
+"nl": "Knoppen met één tik"
+},
+"Pòt ak pòtay": {
+"fr": "Portes et portail",
+"en": "Doors and gates",
+"es": "Puertas y portón",
+"pap": "Porta i porton",
+"nl": "Deuren en poorten"
+},
+"Kamera ak sonèt": {
+"fr": "Caméras et sonnette",
+"en": "Cameras and doorbell",
+"es": "Cámaras y timbre",
+"pap": "Kamera i bèl",
+"nl": "Camera's en deurbel"
+},
+"Priz": {
+"fr": "Prises",
+"en": "Plugs",
+"es": "Enchufes",
+"pap": "Stòpkontakt",
+"nl": "Stekkers"
+},
+"Klimatizasyon": {
+"fr": "Climatisation",
+"en": "Air conditioning",
+"es": "Climatización",
+"pap": "Èrko",
+"nl": "Klimaat"
+},
+"Paj Sistèm ak kouran": {
+"fr": "Page Système et courant",
+"en": "System page and power",
+"es": "Página Sistema y corriente",
+"pap": "Página Sistema i koriente",
+"nl": "Systeempagina en stroom"
+},
+"Pale ak IA a": {
+"fr": "Parler à l'IA",
+"en": "Talk to the AI",
+"es": "Hablar con la IA",
+"pap": "Papia ku e AI",
+"nl": "Praten met de AI"
+},
+"Gade sa li pral wè": {
+"fr": "Aperçu de ce que cette personne verra",
+"en": "Preview what they will see",
+"es": "Ver lo que verá",
+"pap": "Mira loke e lo mira",
+"nl": "Bekijk wat deze persoon ziet"
+},
+"Moun sa a wè tout bagay.": {
+"fr": "Cette personne voit tout.",
+"en": "This person sees everything.",
+"es": "Esta persona lo ve todo.",
+"pap": "E hende akí ta mira tur kos.",
+"nl": "Deze persoon ziet alles."
+},
+"Soti nan apèsi a": {
+"fr": "Quitter l'aperçu",
+"en": "Leave the preview",
+"es": "Salir de la vista previa",
+"pap": "Sali for di e bista",
+"nl": "Voorbeeld sluiten"
+},
+"Mak pa w ak rapò PDF": {
+"fr": "Votre marque et rapport PDF",
+"en": "Your brand and PDF report",
+"es": "Tu marca e informe PDF",
+"pap": "Bo marka i rapòrt PDF",
+"nl": "Je merk en pdf-rapport"
+},
+"Mak": {
+"fr": "Marque",
+"en": "Brand",
+"es": "Marca",
+"pap": "Marka",
+"nl": "Merk"
+},
+"Sèvis": {
+"fr": "Service",
+"en": "Service",
+"es": "Servicio",
+"pap": "Servisio",
+"nl": "Service"
+},
+"Kay sa a deja resevwa mak {}.": {
+"fr": "Cette maison reçoit déjà la marque {}.",
+"en": "This home already receives the brand {}.",
+"es": "Esta casa ya recibe la marca {}.",
+"pap": "E kas akí ta risibí e marka {} kaba.",
+"nl": "Dit huis krijgt al het merk {}."
+},
+"Non, logo ak koulè w parèt nan kay sa a ak sou rapò a. Kay kliyan ki konekte ak sèvè w la resevwa yo poukont yo.": {
+"fr": "Votre nom, logo et couleur apparaissent dans cette maison et sur le rapport. Les maisons clientes reliées à votre serveur les reçoivent toutes seules.",
+"en": "Your name, logo and colour appear in this home and on the report. Customer homes joined to your server receive them by themselves.",
+"es": "Tu nombre, logo y color aparecen en esta casa y en el informe. Las casas de clientes unidas a tu servidor los reciben solas.",
+"pap": "Bo nòmber, logo i koló ta sali den e kas akí i riba e rapòrt. Kas di kliente konektá ku bo server ta risibí nan pa nan mes.",
+"nl": "Je naam, logo en kleur verschijnen in dit huis en op het rapport. Klanthuizen die met je server verbonden zijn krijgen ze vanzelf."
+},
+"Non konpayi w": {
+"fr": "Nom de votre entreprise",
+"en": "Your company name",
+"es": "Nombre de tu empresa",
+"pap": "Nòmber di bo kompania",
+"nl": "Naam van je bedrijf"
+},
+"Telefòn": {
+"fr": "Téléphone",
+"en": "Phone",
+"es": "Teléfono",
+"pap": "Telefòn",
+"nl": "Telefoon"
+},
+"Imèl oswa sit": {
+"fr": "E-mail ou site",
+"en": "Email or website",
+"es": "Correo o sitio web",
+"pap": "Email òf website",
+"nl": "E-mail of website"
+},
+"Logo": {
+"fr": "Logo",
+"en": "Logo",
+"es": "Logo",
+"pap": "Logo",
+"nl": "Logo"
+},
+"Retire logo a": {
+"fr": "Retirer le logo",
+"en": "Remove the logo",
+"es": "Quitar el logo",
+"pap": "Kita e logo",
+"nl": "Logo verwijderen"
+},
+"Itilize koulè pa m nan ekran an": {
+"fr": "Utiliser ma couleur à l'écran",
+"en": "Use my colour on the screen",
+"es": "Usar mi color en la pantalla",
+"pap": "Usa mi koló riba e pantaya",
+"nl": "Mijn kleur op het scherm gebruiken"
+},
+"Koulè": {
+"fr": "Couleur",
+"en": "Colour",
+"es": "Color",
+"pap": "Koló",
+"nl": "Kleur"
+},
+"Rapò pou kliyan an": {
+"fr": "Rapport pour le client",
+"en": "Report for the customer",
+"es": "Informe para el cliente",
+"pap": "Rapòrt pa e kliente",
+"nl": "Rapport voor de klant"
+},
+"Nòt ki nan rapò a": {
+"fr": "Note dans le rapport",
+"en": "Note in the report",
+"es": "Nota en el informe",
+"pap": "Nota den e rapòrt",
+"nl": "Opmerking in het rapport"
+},
+"Telechaje rapò PDF a": {
+"fr": "Télécharger le rapport PDF",
+"en": "Download the PDF report",
+"es": "Descargar el informe PDF",
+"pap": "Baha e rapòrt PDF",
+"nl": "Pdf-rapport downloaden"
+},
+"Rapò a ap telechaje.": {
+"fr": "Le rapport se télécharge.",
+"en": "The report is downloading.",
+"es": "El informe se está descargando.",
+"pap": "E rapòrt ta bahando.",
+"nl": "Het rapport wordt gedownload."
+},
+"Rapò a gen chanm, aparèy ak fonksyon yo. Sere chanjman w yo anvan ou telechaje l.": {
+"fr": "Le rapport contient les pièces, les appareils et les fonctions. Enregistrez vos changements avant de le télécharger.",
+"en": "The report lists rooms, devices and functions. Save your changes before you download it.",
+"es": "El informe incluye habitaciones, aparatos y funciones. Guarda tus cambios antes de descargarlo.",
+"pap": "E rapòrt tin kamber, aparato i funshonnan. Warda bo kambionan promé ku bo baha e.",
+"nl": "Het rapport bevat kamers, apparaten en functies. Sla je wijzigingen op voordat je het downloadt."
+},
+"Ekri non konpayi w.": {
+"fr": "Écrivez le nom de votre entreprise.",
+"en": "Enter your company name.",
+"es": "Escribe el nombre de tu empresa.",
+"pap": "Skirbi nòmber di bo kompania.",
+"nl": "Vul de naam van je bedrijf in."
+},
+"Imaj sa a pa ka louvri.": {
+"fr": "Cette image ne s'ouvre pas.",
+"en": "This image cannot be opened.",
+"es": "Esta imagen no se puede abrir.",
+"pap": "E imágen akí no por habri.",
+"nl": "Deze afbeelding kan niet worden geopend."
+},
+"Chèche yon pòt, yon moun, yon dat": {
+"fr": "Chercher une porte, une personne, une date",
+"en": "Search a door, a person, a date",
+"es": "Buscar una puerta, una persona, una fecha",
+"pap": "Buska un porta, un hende, un fecha",
+"nl": "Zoek een deur, persoon of datum"
+},
+"Chèche nan jounal la": {
+"fr": "Chercher dans le journal",
+"en": "Search the journal",
+"es": "Buscar en el registro",
+"pap": "Buska den e registro",
+"nl": "Zoeken in het logboek"
+},
+"Tout": {
+"fr": "Tout",
+"en": "All",
+"es": "Todo",
+"pap": "Tur",
+"nl": "Alles"
+},
+"Pòt": {
+"fr": "Portes",
+"en": "Doors",
+"es": "Puertas",
+"pap": "Porta",
+"nl": "Deuren"
+},
+"Sonèt": {
+"fr": "Sonnette",
+"en": "Doorbell",
+"es": "Timbre",
+"pap": "Bèl",
+"nl": "Deurbel"
+},
+"M ap li jounal la.": {
+"fr": "Lecture du journal.",
+"en": "Reading the journal.",
+"es": "Leyendo el registro.",
+"pap": "Lesando e registro.",
+"nl": "Het logboek wordt gelezen."
+},
+"Pa gen anyen ki koresponn.": {
+"fr": "Rien ne correspond.",
+"en": "Nothing matches.",
+"es": "Nada coincide.",
+"pap": "Nada no ta koresponde.",
+"nl": "Niets gevonden."
+},
+"Montre plis": {
+"fr": "Afficher plus",
+"en": "Show more",
+"es": "Mostrar más",
+"pap": "Mustra mas",
+"nl": "Meer tonen"
+},
+"Fèt pa {}": {
+"fr": "Par {}",
+"en": "By {}",
+"es": "Por {}",
+"pap": "Pa {}",
+"nl": "Door {}"
+},
+"Alam limen, tout moun deyò": {
+"fr": "Alarme activée, absents",
+"en": "Alarm on, everyone out",
+"es": "Alarma activada, todos fuera",
+"pap": "Alarma sendé, tur hende pafó",
+"nl": "Alarm aan, iedereen weg"
+},
+"Alam limen, moun lakay": {
+"fr": "Alarme activée, présents",
+"en": "Alarm on, people home",
+"es": "Alarma activada, en casa",
+"pap": "Alarma sendé, hende na kas",
+"nl": "Alarm aan, mensen thuis"
+},
+"Alam limen, lannwit": {
+"fr": "Alarme activée, nuit",
+"en": "Alarm on, night",
+"es": "Alarma activada, noche",
+"pap": "Alarma sendé, anochi",
+"nl": "Alarm aan, nacht"
+},
+"Alam limen, vakans": {
+"fr": "Alarme activée, vacances",
+"en": "Alarm on, holiday",
+"es": "Alarma activada, vacaciones",
+"pap": "Alarma sendé, fakansi",
+"nl": "Alarm aan, vakantie"
+},
+"Alam limen": {
+"fr": "Alarme activée",
+"en": "Alarm on",
+"es": "Alarma activada",
+"pap": "Alarma sendé",
+"nl": "Alarm aan"
+},
+"Alam etenn": {
+"fr": "Alarme désactivée",
+"en": "Alarm off",
+"es": "Alarma desactivada",
+"pap": "Alarma pagá",
+"nl": "Alarm uit"
+},
+"ALAM NAN SONNEN": {
+"fr": "L'ALARME A SONNÉ",
+"en": "THE ALARM RANG",
+"es": "SONÓ LA ALARMA",
+"pap": "E ALARMA A ZONA",
+"nl": "HET ALARM GING AF"
+},
+"Seri a louvri": {
+"fr": "Serrure ouverte",
+"en": "Unlocked",
+"es": "Cerradura abierta",
+"pap": "Slòt habrí",
+"nl": "Slot open"
+},
+"Seri a fèmen": {
+"fr": "Serrure fermée",
+"en": "Locked",
+"es": "Cerradura cerrada",
+"pap": "Slòt será",
+"nl": "Slot dicht"
+},
+"Mouvman": {
+"fr": "Mouvement",
+"en": "Movement",
+"es": "Movimiento",
+"pap": "Moveshon",
+"nl": "Beweging"
+},
+"Moun sonnen": {
+"fr": "On a sonné",
+"en": "Someone rang",
+"es": "Llamaron al timbre",
+"pap": "Un hende a zona bèl",
+"nl": "Er is aangebeld"
+},
+"Kouran koupe": {
+"fr": "Coupure de courant",
+"en": "Power out",
+"es": "Se fue la luz",
+"pap": "Koriente a bai",
+"nl": "Stroom uitgevallen"
+},
+"Kouran tounen": {
+"fr": "Courant revenu",
+"en": "Power back",
+"es": "Volvió la luz",
+"pap": "Koriente a bini bèk",
+"nl": "Stroom terug"
+},
+"Louvri foto a": {
+"fr": "Ouvrir la photo",
+"en": "Open the photo",
+"es": "Abrir la foto",
+"pap": "Habri e potrèt",
+"nl": "Foto openen"
+},
+"Foto sa a pa la ankò.": {
+"fr": "Cette photo n'existe plus.",
+"en": "This photo is gone.",
+"es": "Esta foto ya no existe.",
+"pap": "E potrèt akí no ta ei mas.",
+"nl": "Deze foto is er niet meer."
+},
+"Foto": {
+"fr": "Photo",
+"en": "Photo",
+"es": "Foto",
+"pap": "Potrèt",
+"nl": "Foto"
+},
+"Rapò enstalasyon": {
+"fr": "Rapport d'installation",
+"en": "Installation report",
+"es": "Informe de instalación",
+"pap": "Rapòrt di instalashon",
+"nl": "Installatierapport"
+},
+"Kantite chanm": {
+"fr": "Nombre de pièces",
+"en": "Number of rooms",
+"es": "Número de habitaciones",
+"pap": "Kantidat di kamber",
+"nl": "Aantal kamers"
+},
+"Aparèy ki konekte": {
+"fr": "Appareils connectés",
+"en": "Connected devices",
+"es": "Aparatos conectados",
+"pap": "Aparato konektá",
+"nl": "Verbonden apparaten"
+},
+"Aparèy nan chak chanm": {
+"fr": "Appareils par pièce",
+"en": "Devices in each room",
+"es": "Aparatos por habitación",
+"pap": "Aparato den kada kamber",
+"nl": "Apparaten per kamer"
+},
+"San chanm": {
+"fr": "Sans pièce",
+"en": "No room",
+"es": "Sin habitación",
+"pap": "Sin kamber",
+"nl": "Zonder kamer"
+},
+"Pou verifye": {
+"fr": "À vérifier",
+"en": "To check",
+"es": "Para revisar",
+"pap": "Pa kontrolá",
+"nl": "Te controleren"
+},
+"Tout bagay te mache lè rapò a fèt.": {
+"fr": "Tout fonctionnait au moment du rapport.",
+"en": "Everything worked when this report was made.",
+"es": "Todo funcionaba al hacer el informe.",
+"pap": "Tur kos tabata funshoná ora a traha e rapòrt.",
+"nl": "Alles werkte toen dit rapport werd gemaakt."
+},
+"Nòt enstalatè a": {
+"fr": "Note de l'installateur",
+"en": "Installer's note",
+"es": "Nota del instalador",
+"pap": "Nota di e instaladó",
+"nl": "Opmerking van de installateur"
+},
+"Siyati kliyan an": {
+"fr": "Signature du client",
+"en": "Customer's signature",
+"es": "Firma del cliente",
+"pap": "Firma di e kliente",
+"nl": "Handtekening klant"
+},
+"Siyati enstalatè a": {
+"fr": "Signature de l'installateur",
+"en": "Installer's signature",
+"es": "Firma del instalador",
+"pap": "Firma di e instaladó",
+"nl": "Handtekening installateur"
+},
+"Kòd alam ak modpas yo pa janm nan rapò sa a.": {
+"fr": "Les codes d'alarme et mots de passe ne figurent jamais dans ce rapport.",
+"en": "Alarm codes and passwords are never in this report.",
+"es": "Los códigos de alarma y contraseñas nunca están en este informe.",
+"pap": "Kódigo di alarma i password nunka ta den e rapòrt akí.",
+"nl": "Alarmcodes en wachtwoorden staan nooit in dit rapport."
+},
+"Alèt kouran": {
+"fr": "Alerte de consommation",
+"en": "Power alert",
+"es": "Aviso de consumo",
+"pap": "Aviso di konsumo",
+"nl": "Verbruiksmelding"
 }
 }

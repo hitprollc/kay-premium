@@ -16,8 +16,8 @@ from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import EVENT_STATE_CHANGED, Platform
 from homeassistant.core import Event, HomeAssistant, ServiceCall, SupportsResponse, callback
 from homeassistant.exceptions import ServiceValidationError
-from homeassistant.helpers import area_registry as ar, config_validation as cv
-from homeassistant.helpers.dispatcher import async_dispatcher_send
+from homeassistant.helpers import area_registry as ar, config_validation as cv, entity_registry as er
+from homeassistant.helpers.dispatcher import async_dispatcher_connect, async_dispatcher_send
 from homeassistant.helpers.event import async_call_later, async_track_time_interval
 from homeassistant.helpers.storage import Store
 from homeassistant.util import dt as dt_util
@@ -29,9 +29,14 @@ except ImportError:  # Home Assistant before the switch to probatio
 
 from .assistant import Assistant
 from .auto import AutoArm
+from .bell import SIGNAL_BELL, TRIGGERS, Bell
 from .const import DEFAULT_CONFIG, DOMAIN, GROUPS, MODES, PANEL_URL, STATIC_URL, VERSION
+from .handover import ReportView
 from .i18n import LANGS, Words
+from .journal import Journal
 from .logic import URGENT, ModeRunner, entity_areas, find_problems, room_kind
+from .people import CAN, allowed, profile, require
+from .power import Power, find as find_power
 from .routines import Scheduler, next_run
 from .safety import react
 from .sharing import GUEST_DOMAINS, HOME_PATH, GuestView, HomeReporter, HomeView, live, new_key, silent_homes
@@ -64,6 +69,14 @@ _ROUTINE = {
         {vol.Required("type"): "switch", vol.Required("entity_id"): cv.entity_domain(["switch", "fan", "light"]), vol.Required("on"): cv.boolean},
     ),
 }
+BRAND_SCHEMA = {
+    vol.Optional("name"): vol.All(cv.string, vol.Length(max=40)),
+    vol.Optional("phone"): vol.All(cv.string, vol.Length(max=40)),
+    vol.Optional("mail"): vol.All(cv.string, vol.Length(max=80)),
+    vol.Optional("color"): vol.Match(r"^(#[0-9a-f]{6})?$"),
+    vol.Optional("logo"): vol.All(vol.Length(max=200_000), vol.Match(r"^(data:image/(png|jpeg);base64,[A-Za-z0-9+/]+=*)?$")),
+    vol.Optional("note"): vol.All(cv.string, vol.Length(max=800)),
+}
 SAVE_SCHEMA = {
     vol.Optional("theme"): cv.string,
     vol.Optional("rooms"): {cv.string: {vol.Optional("kind"): vol.In(["", "s", "k", "c", "t", "l", "o"]), vol.Optional("hide"): cv.boolean}},
@@ -92,6 +105,26 @@ SAVE_SCHEMA = {
         vol.Optional("minutes"): vol.All(vol.Coerce(int), vol.Range(min=5, max=1440)),
     },
     vol.Optional("voice"): {vol.Optional("stt"): vol.Any(None, cv.entity_domain("stt"))},
+    vol.Optional("blackout"): {
+        vol.Optional("on"): cv.boolean,
+        vol.Optional("sensor"): vol.Any(None, cv.entity_domain(["binary_sensor", "sensor"])),
+        vol.Optional("battery"): vol.Any(None, cv.entity_domain("sensor")),
+        vol.Optional("plugs"): vol.All([cv.entity_domain(["switch", "light", "fan"])], vol.Length(max=40)),
+        vol.Optional("gap"): vol.All(vol.Coerce(int), vol.Range(min=1, max=300)),
+    },
+    vol.Optional("bell"): {
+        vol.Optional("on"): cv.boolean,
+        vol.Optional("bells"): vol.All([{vol.Required("sensor"): cv.entity_domain(list(TRIGGERS)), vol.Required("camera"): vol.Any(None, cv.entity_domain("camera"))}], vol.Length(max=10)),
+        vol.Optional("tvs"): vol.All([cv.entity_domain("media_player")], vol.Length(max=10)),
+    },
+    vol.Optional("brand"): BRAND_SCHEMA,
+    vol.Optional("profiles"): {
+        cv.string: {
+            vol.Required("kind"): vol.In(["parent", "child", "staff", "other"]),
+            vol.Required("rooms"): vol.Any(None, [cv.string]),
+            vol.Required("can"): [vol.In(CAN)],
+        }
+    },
     vol.Optional("setup_done"): cv.boolean,
     vol.Optional("auto"): {
         vol.Optional("leave"): cv.boolean,
@@ -104,7 +137,7 @@ SAVE_SCHEMA = {
 
 
 DID = {"valve": "Tiyo dlo a fèmen poukont li.", "valve_failed": "Tiyo dlo a PA fèmen. Al fèmen l ak men w."}
-KEPT = ("shots", "lit", "guests", "homes", "report_to", "seed")
+KEPT = ("shots", "lit", "guests", "homes", "report_to", "seed", "outage", "brand_from")
 
 
 class Manager:
@@ -132,9 +165,20 @@ class Manager:
         self.reporter: HomeReporter | None = None
         self.over: dict[str, datetime] = {}
         self.seed = secrets.token_hex(8)
+        self.outage: str | None = None  # when the mains failed, while it lasts
+        self.brand_from: dict | None = None  # the installer's own brand, sent by their server
+        self.journal = Journal(hass, self)
+        self.power: Power | None = None
         self.auto_armed = False  # True only while an alarm this integration armed by itself is on
 
+    @property
+    def brand(self) -> dict:
+        """The brand set in this home, else the one of the installer it is joined to."""
+        own = self.config["brand"]
+        return own if own["name"] or not self.brand_from else {**DEFAULT_CONFIG["brand"], **self.brand_from}
+
     async def load(self) -> None:
+        await self.journal.load()
         stored = await self.store.async_load()
         data = stored or {}
         saved = data.get("config", {})
@@ -196,6 +240,8 @@ class Manager:
         found = find_problems(self.hass, self.config, self.started) + self.hungry() + silent_homes(self)
         if self.config["vacation"]["on"]:  # those lights are on purpose
             found = [f for f in found if f["key"] != "lights"]
+        if self.outage:  # plugs without mains cannot answer
+            found = [f for f in found if not f["key"].startswith("offline:")]
         found.sort(key=lambda f: ("urgent", "warn", "info").index(f["level"]))
         keys = {f["key"] for f in found}
         # until devices had time to come up, a missing problem says nothing
@@ -241,7 +287,8 @@ async def async_setup(hass: HomeAssistant, config: dict) -> bool:
     await hass.http.async_register_static_paths([StaticPathConfig(STATIC_URL, str(Path(__file__).parent / "frontend"), False)])
     hass.http.register_view(GuestView(hass))
     hass.http.register_view(HomeView(hass))
-    for command in (ws_get, ws_save, ws_voice, ws_guest_add, ws_guest_remove, ws_home_add, ws_home_remove, ws_link, ws_try_camera):
+    hass.http.register_view(ReportView(hass))
+    for command in (ws_get, ws_save, ws_voice, ws_guest_add, ws_guest_remove, ws_home_add, ws_home_remove, ws_link, ws_try_camera, ws_journal, ws_users, ws_listen, ws_try_bell, ws_enable_power):
         websocket_api.async_register_command(hass, command)
     return True
 
@@ -256,6 +303,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     hass.data[DOMAIN] = manager
 
     async def run_mode(call: ServiceCall) -> dict:
+        await require(hass, manager, call.context, "modes")
         mode = call.data["mode"]
         result = await ModeRunner(hass, manager.config, call.context).run(mode, call.data.get("code"))
         manager.set_mode(mode)
@@ -274,6 +322,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     assistant = Assistant(hass, manager)
 
     async def ask(call: ServiceCall) -> dict:
+        await require(hass, manager, call.context, "ai")
         return await assistant.answer(call.data["text"], call.data.get("conversation_id"), call.context)
 
 
@@ -356,12 +405,17 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     entry.async_on_unload(auto.start())
     entry.async_on_unload(Vision(hass, manager).start())
     entry.async_on_unload(Vacation(hass, manager).start())
+    entry.async_on_unload(manager.journal.start())
+    entry.async_on_unload(Bell(hass, manager).start())
+    manager.power = Power(hass, manager)
+    entry.async_on_unload(manager.power.start())
     manager.reporter = HomeReporter(hass, manager)
     entry.async_on_unload(manager.reporter.start())
 
     async def settled(_now) -> None:
         manager.started = True
         auto.evaluate()
+        manager.power.evaluate()
         await manager.check()
 
     entry.async_on_unload(hass.bus.async_listen(EVENT_STATE_CHANGED, urgent, event_filter=urgent_filter))
@@ -407,6 +461,8 @@ def _admin(hass: HomeAssistant, manager: Manager) -> dict:
         "link": {"on": bool(manager.report_to), "ok": manager.reporter.ok if manager.reporter else None},
         "cloud": {"name": c.name, "last": c.last, "count": c.count, "error": c.error} if (c := manager.cloud) else None,
         "stt": None if engine is None else language(engine, manager.config["lang"]) is not None,
+        "power": {**find_power(hass), "mains": manager.power.mains() if manager.power else None, "level": manager.power.level() if manager.power else None},
+        "outage": manager.outage,
     }
 
 
@@ -416,7 +472,11 @@ def _reply(hass: HomeAssistant, manager: Manager, connection) -> dict:
     for routine in manager.config["routines"]:
         moment = next_run(hass, routine, now)
         runs[routine["id"]] = moment.isoformat() if moment else None
-    return {"config": manager.config, "kinds": kinds, "runs": runs, "wa": {"numbers": len(wa.allowed), "error": wa.error} if (wa := manager.whatsapp) else None, "log": manager.log, "shots": manager.shots[-12:], "admin": _admin(hass, manager) if connection.user.is_admin else None, "version": VERSION}
+    user, config = connection.user, manager.config
+    if not user.is_admin:
+        config = {k: v for k, v in config.items() if k != "profiles"}
+    sees = lambda what: allowed(manager, user, what)  # noqa: E731
+    return {"me": profile(manager, user), "brand": manager.brand, "config": config, "kinds": kinds, "runs": runs, "wa": {"numbers": len(wa.allowed), "error": wa.error} if (wa := manager.whatsapp) else None, "log": manager.log if sees("system") else [], "shots": manager.shots[-12:] if sees("cams") else [], "admin": _admin(hass, manager) if connection.user.is_admin else None, "version": VERSION}
 
 
 @websocket_api.websocket_command({vol.Required("type"): f"{DOMAIN}/get"})
@@ -439,6 +499,7 @@ def ws_save(hass, connection, msg) -> None:
     merged = {k: {**manager.config[k], **new[k]} for k in GROUPS if k in new}
     manager.config = {**manager.config, **new, **merged}
     manager.save()
+    manager.power.evaluate()
     hass.async_create_task(manager.check())
     connection.send_result(msg["id"], _reply(hass, manager, connection))
 
@@ -526,6 +587,7 @@ async def ws_link(hass, connection, msg) -> None:
         manager.report_to = None
     elif not msg["url"]:
         manager.reporter.ok = None
+        manager.brand_from = None
     manager.save()
     connection.send_result(msg["id"], _reply(hass, manager, connection))
 
@@ -536,3 +598,57 @@ async def ws_link(hass, connection, msg) -> None:
 async def ws_try_camera(hass, connection, msg) -> None:
     shot = await Vision(hass, hass.data[DOMAIN]).alert(msg["camera"])
     connection.send_result(msg["id"], shot)
+
+
+@websocket_api.websocket_command({vol.Required("type"): f"{DOMAIN}/journal"})
+@callback
+def ws_journal(hass, connection, msg) -> None:
+    manager = hass.data[DOMAIN]
+    if not allowed(manager, connection.user, "journal"):
+        connection.send_error(msg["id"], "unauthorized", "Not in this profile")
+        return
+    items = manager.journal.items
+    if not allowed(manager, connection.user, "cams"):
+        items = [{k: v for k, v in i.items() if k not in ("file", "said")} for i in items]
+    connection.send_result(msg["id"], {"items": items})
+
+
+@websocket_api.websocket_command({vol.Required("type"): f"{DOMAIN}/users"})
+@websocket_api.require_admin
+@websocket_api.async_response
+async def ws_users(hass, connection, msg) -> None:
+    users = [u for u in await hass.auth.async_get_users() if u.is_active and not u.system_generated]
+    connection.send_result(msg["id"], [{"id": u.id, "name": u.name or "?", "admin": u.is_admin} for u in users])
+
+
+@websocket_api.websocket_command({vol.Required("type"): f"{DOMAIN}/listen"})
+@callback
+def ws_listen(hass, connection, msg) -> None:
+    """Tells an open screen at once that someone rings."""
+
+    @callback
+    def rings(data: dict) -> None:
+        if allowed(hass.data[DOMAIN], connection.user, "cams"):
+            connection.send_message(websocket_api.event_message(msg["id"], data))
+
+    connection.subscriptions[msg["id"]] = async_dispatcher_connect(hass, SIGNAL_BELL, rings)
+    connection.send_result(msg["id"])
+
+
+@websocket_api.websocket_command({vol.Required("type"): f"{DOMAIN}/try_bell", vol.Required("sensor"): cv.entity_domain(list(TRIGGERS)), vol.Required("camera"): vol.Any(None, cv.entity_domain("camera"))})
+@websocket_api.require_admin
+@websocket_api.async_response
+async def ws_try_bell(hass, connection, msg) -> None:
+    connection.send_result(msg["id"], await Bell(hass, hass.data[DOMAIN]).ring({"sensor": msg["sensor"], "camera": msg["camera"]}))
+
+
+@websocket_api.websocket_command({vol.Required("type"): f"{DOMAIN}/enable_power"})
+@websocket_api.require_admin
+@callback
+def ws_enable_power(hass, connection, msg) -> None:
+    """Turn on System Monitor's own battery detectors, which start disabled. Home Assistant loads them within a minute."""
+    entities = er.async_get(hass)
+    for entity_id in find_power(hass)["off"]:
+        if entities.async_get(entity_id).disabled_by is er.RegistryEntryDisabler.INTEGRATION:
+            entities.async_update_entity(entity_id, disabled_by=None)
+    connection.send_result(msg["id"], _reply(hass, hass.data[DOMAIN], connection))

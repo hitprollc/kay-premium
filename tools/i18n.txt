@@ -579,3 +579,129 @@ Poko genyen|Pas encore|None yet|Todavía no|Ainda no|Nog geen
 Etenn, {}|Éteint, {}|Off, {}|Apagado, {}|Pagá, {}|Uit, {}
 Louvri Kay Premium dirèk kòm paj akèy|Ouvrir Kay Premium directement comme page d'accueil|Open Kay Premium first, as the home page|Abrir Kay Premium directamente como página de inicio|Habri Kay Premium direkt komo página prinsipal|Kay Premium meteen openen als startpagina
 Tout moun nan kay la ap tonbe sou paj sa a lè yo louvri Home Assistant.|Tout le monde dans la maison arrivera sur cette page en ouvrant Home Assistant.|Everyone in the home lands on this page when they open Home Assistant.|Todos en casa verán esta página al abrir Home Assistant.|Tur hende den kas ta yega na e página akí ora nan habri Home Assistant.|Iedereen in huis komt op deze pagina als Home Assistant wordt geopend.
+Kouran an koupe. Sèvè a sou batri.|Coupure de courant. Le serveur est sur batterie.|The power is out. The server runs on battery.|Se fue la luz. El servidor usa la batería.|Koriente a bai. E server ta riba bateria.|De stroom is uitgevallen. De server draait op de accu.
+Kouran an koupe. Sèvè a sou batri: {} %.|Coupure de courant. Le serveur est sur batterie : {} %.|The power is out. The server runs on battery: {} %.|Se fue la luz. El servidor usa la batería: {} %.|Koriente a bai. E server ta riba bateria: {} %.|De stroom is uitgevallen. De server draait op de accu: {} %.
+Kouran an koupe depi {}. Sèvè a sou batri.|Coupure de courant depuis {}. Le serveur est sur batterie.|The power has been out since {}. The server runs on battery.|No hay luz desde las {}. El servidor usa la batería.|No tin koriente for di {}. E server ta riba bateria.|Geen stroom sinds {}. De server draait op de accu.
+Kouran an poko tounen. Batri sèvè a rete {} %.|Le courant n'est pas revenu. Batterie du serveur : {} %.|The power is still out. Server battery: {} %.|La luz no ha vuelto. Batería del servidor: {} %.|Koriente no a bini bèk ainda. Bateria di server: {} %.|De stroom is nog niet terug. Accu van de server: {} %.
+Kouran an tounen apre {} minit.|Le courant est revenu après {} minutes.|The power is back after {} minutes.|La luz volvió después de {} minutos.|Koriente a bini bèk despues di {} minüt.|De stroom is terug na {} minuten.
+{} priz pa limen apre kouran an tounen. Verifye yo.|{} prises ne se sont pas rallumées après la coupure. Vérifiez-les.|{} plugs did not turn on after the power came back. Check them.|{} enchufes no se encendieron al volver la luz. Revísalos.|{} stòpkontakt no a sende despues ku koriente a bini bèk. Chèk nan.|{} stekkers gingen niet aan na de stroomstoring. Controleer ze.
+Gen moun nan pòt la|Quelqu'un est à la porte|Someone is at the door|Hay alguien en la puerta|Tin hende na porta|Er staat iemand voor de deur
+Gen moun nan pòt la.|Quelqu'un est à la porte.|Someone is at the door.|Hay alguien en la puerta.|Tin hende na porta.|Er staat iemand voor de deur.
+Gen moun nan pòt la: {}.|Quelqu'un est à la porte : {}.|Someone is at the door: {}.|Hay alguien en la puerta: {}.|Tin hende na porta: {}.|Er staat iemand voor de deur: {}.
+Foto lè li te sonnen|Photo au moment de la sonnerie|Photo when the bell rang|Foto al tocar el timbre|Potrèt ora bèl a zona|Foto toen er werd aangebeld
+Pa gen kamera pou sonèt sa a.|Pas de caméra pour cette sonnette.|No camera for this doorbell.|No hay cámara para este timbre.|No tin kamera pa e bèl akí.|Geen camera voor deze deurbel.
+Gade|Voir|Look|Ver|Mira|Bekijk
+Jounal sekirite|Journal de sécurité|Security journal|Registro de seguridad|Registro di seguridat|Beveiligingslogboek
+Kouran sèvè a|Alimentation du serveur|Server power|Alimentación del servidor|Koriente di server|Stroom van de server
+Sou priz|Sur secteur|On mains|Con corriente|Riba koriente|Op netstroom
+Sou batri|Sur batterie|On battery|Con batería|Riba bateria|Op accu
+Kounye a|Maintenant|Now|Ahora|Awor|Nu
+Mòd blakawout|Mode coupure de courant|Blackout mode|Modo apagón|Modo sin koriente|Stroomstoringsmodus
+Limen mòd blakawout|Activer le mode coupure de courant|Turn on blackout mode|Activar el modo apagón|Sende modo sin koriente|Stroomstoringsmodus aanzetten
+Detektè a pa reponn|Le détecteur ne répond pas|The detector does not answer|El detector no responde|E detektor no ta kontestá|De sensor reageert niet
+Lè kouran an koupe, sèvè a kontinye sou batri li epi li avèti telefòn yo. Lè kouran an tounen, priz ou chwazi yo limen youn apre lòt.|En cas de coupure, le serveur continue sur sa batterie et prévient les téléphones. Au retour du courant, les prises choisies s'allument une par une.|When the power fails, the server carries on with its battery and warns the phones. When it returns, the plugs you choose turn on one by one.|Si se va la luz, el servidor sigue con su batería y avisa a los teléfonos. Cuando vuelve, los enchufes elegidos se encienden uno por uno.|Ora koriente bai, e server ta sigui riba su bateria i ta avisá e telefònnan. Ora e bini bèk, e stòpkontaktnan skohí ta sende un pa un.|Bij stroomuitval draait de server door op de accu en waarschuwt hij de telefoons. Daarna gaan de gekozen stekkers een voor een aan.
+Detektè batri sèvè a etenn nan Home Assistant.|Le détecteur de batterie du serveur est désactivé dans Home Assistant.|The server's battery detector is off in Home Assistant.|El detector de batería del servidor está desactivado en Home Assistant.|E detektor di bateria di server ta pagá den Home Assistant.|De accusensor van de server staat uit in Home Assistant.
+Limen detektè a|Activer le détecteur|Turn on the detector|Activar el detector|Sende e detektor|Sensor aanzetten
+Detektè a ap parèt nan yon minit. Retounen sou paj sa a apre sa.|Le détecteur apparaîtra dans une minute. Revenez ensuite sur cette page.|The detector will appear within a minute. Come back to this page then.|El detector aparecerá en un minuto. Vuelve después a esta página.|E detektor ta aparesé den un minüt. Bini bèk na e página akí despues.|De sensor verschijnt binnen een minuut. Kom daarna terug op deze pagina.
+Home Assistant pa jwenn batri nan sèvè sa a. Yon UPS ka fè menm travay la.|Home Assistant ne trouve pas de batterie dans ce serveur. Un onduleur peut faire le même travail.|Home Assistant finds no battery in this server. A UPS can do the same job.|Home Assistant no encuentra batería en este servidor. Un SAI puede hacer lo mismo.|Home Assistant no ta haña bateria den e server akí. Un UPS por hasi e mesun trabou.|Home Assistant vindt geen accu in deze server. Een UPS kan hetzelfde doen.
+Ajoute entegrasyon System Monitor dabò. Li li batri laptop la.|Ajoutez d'abord l'intégration System Monitor. Elle lit la batterie du portable.|First add the System Monitor integration. It reads the laptop's battery.|Añade primero la integración System Monitor. Lee la batería del portátil.|Agregá promé e integrashon System Monitor. E ta lesa e bateria di laptop.|Voeg eerst de integratie System Monitor toe. Die leest de accu van de laptop.
+Detektè kouran|Détecteur de courant|Power detector|Detector de corriente|Detektor di koriente|Stroomsensor
+Priz ki limen lè kouran an tounen|Prises à rallumer au retour du courant|Plugs that turn on when the power returns|Enchufes que se encienden al volver la luz|Stòpkontakt ku ta sende ora koriente bini bèk|Stekkers die aangaan als de stroom terug is
+Pa chwazi yon aparèy ki chofe si pèsòn pa la pou veye l.|Ne choisissez pas un appareil qui chauffe s'il n'y a personne pour le surveiller.|Do not choose a device that heats up when nobody is there to watch it.|No elijas un aparato que se calienta si no hay nadie para vigilarlo.|No skohe un aparato ku ta keinta si no tin niun hende pa wak e.|Kies geen apparaat dat heet wordt als niemand erop let.
+Tan ant de priz|Temps entre deux prises|Time between two plugs|Tiempo entre dos enchufes|Tempu entre dos stòpkontakt|Tijd tussen twee stekkers
+{} segonn|{} secondes|{} seconds|{} segundos|{} sekònde|{} seconden
+Alèt yo rive sou telefòn sèlman si modèm entènèt la gen yon ti UPS tou.|Les alertes n'arrivent sur le téléphone que si la box internet a aussi un petit onduleur.|Alerts reach the phone only if the internet router has a small UPS too.|Los avisos llegan al teléfono solo si el router también tiene un pequeño SAI.|E avisonan ta yega na telefòn solamente si e modem di internet tambe tin un UPS chikitu.|Meldingen komen alleen aan op de telefoon als de router ook een kleine UPS heeft.
+Sonèt entelijan|Sonnette intelligente|Smart doorbell|Timbre inteligente|Bèl inteligente|Slimme deurbel
+Limen sonèt entelijan|Activer la sonnette intelligente|Turn on the smart doorbell|Activar el timbre inteligente|Sende e bèl inteligente|Slimme deurbel aanzetten
+Lè yon moun sonnen, foto a parèt sou tout ekran Kay Premium ki louvri ak sou telefòn yo.|Quand quelqu'un sonne, la photo apparaît sur tous les écrans Kay Premium ouverts et sur les téléphones.|When someone rings, the photo appears on every open Kay Premium screen and on the phones.|Cuando alguien llama, la foto aparece en todas las pantallas Kay Premium abiertas y en los teléfonos.|Ora un hende zona bèl, e potrèt ta sali riba tur pantaya Kay Premium habrí i riba e telefònnan.|Als iemand aanbelt, verschijnt de foto op elk open Kay Premium-scherm en op de telefoons.
+Bouton sonèt la|Bouton de la sonnette|Doorbell button|Botón del timbre|Boton di e bèl|Deurbelknop
+Kamera ki gade pòt la|Caméra qui voit la porte|Camera that sees the door|Cámara que ve la puerta|Kamera ku ta mira e porta|Camera die de deur ziet
+Pa gen sonèt konekte ankò.|Pas encore de sonnette connectée.|No doorbell connected yet.|Todavía no hay timbre conectado.|Ainda no tin bèl konektá.|Nog geen deurbel verbonden.
+Montre foto a sou televizyon|Montrer la photo sur la télévision|Show the photo on the TV|Mostrar la foto en el televisor|Mustra e potrèt riba televishon|Foto op de tv tonen
+Pa gen televizyon ki ka montre yon foto.|Aucune télévision ne peut montrer une photo.|No TV can show a photo.|Ningún televisor puede mostrar una foto.|No tin televishon ku por mustra un potrèt.|Geen tv kan een foto tonen.
+Foto a ranplase sa televizyon an t ap jwe a.|La photo remplace ce que la télévision jouait.|The photo replaces what the TV was playing.|La foto reemplaza lo que el televisor mostraba.|E potrèt ta remplasá loke e televishon tabata mustra.|De foto vervangt wat de tv afspeelde.
+Chwazi bouton sonèt la.|Choisissez le bouton de la sonnette.|Choose the doorbell button.|Elige el botón del timbre.|Skohe e boton di e bèl.|Kies de deurbelknop.
+Pwofil chak moun|Profil de chaque personne|A profile for each person|Perfil de cada persona|Perfil di kada hende|Profiel per persoon
+Tout moun wè tout bagay|Tout le monde voit tout|Everyone sees everything|Todos ven todo|Tur hende ta mira tur kos|Iedereen ziet alles
+{} moun|{} personnes|{} people|{} personas|{} hende|{} personen
+M ap li lis moun yo.|Lecture de la liste des personnes.|Reading the list of people.|Leyendo la lista de personas.|Lesando e lista di hende.|De lijst met personen wordt gelezen.
+Chwazi sa chak moun wè nan Kay Premium. Yon administratè toujou wè tout bagay.|Choisissez ce que chacun voit dans Kay Premium. Un administrateur voit toujours tout.|Choose what each person sees in Kay Premium. An administrator always sees everything.|Elige lo que cada persona ve en Kay Premium. Un administrador siempre lo ve todo.|Skohe loke kada hende ta mira den Kay Premium. Un atministradó ta mira tur kos semper.|Kies wat iedereen ziet in Kay Premium. Een beheerder ziet altijd alles.
+Pa gen lòt kont ankò. Kreye yon kont pou chak moun, san dwa administratè.|Pas encore d'autre compte. Créez un compte pour chacun, sans droits d'administrateur.|No other account yet. Create one for each person, without administrator rights.|Aún no hay otra cuenta. Crea una para cada persona, sin derechos de administrador.|Ainda no tin otro kuenta. Krea un pa kada hende, sin derecho di atministradó.|Nog geen ander account. Maak er een voor iedereen, zonder beheerdersrechten.
+Regle|Régler|Set up|Ajustar|Regla|Instellen
+Ajoute yon moun|Ajouter une personne|Add a person|Añadir una persona|Agregá un hende|Persoon toevoegen
+Pwofil la kache chanm ak bouton nan Kay Premium. Li pa yon seri: yon moun ki konn Home Assistant ka louvri lòt paj li yo. Pou yon moun ou pa fè konfyans, itilize lyen envite a.|Le profil cache des pièces et des boutons dans Kay Premium. Ce n'est pas un verrou : quelqu'un qui connaît Home Assistant peut ouvrir ses autres pages. Pour une personne sans confiance, utilisez le lien invité.|The profile hides rooms and buttons in Kay Premium. It is not a lock: someone who knows Home Assistant can open its other pages. For a person you do not trust, use the guest link.|El perfil oculta habitaciones y botones en Kay Premium. No es un candado: quien conoce Home Assistant puede abrir sus otras páginas. Para alguien sin confianza, usa el enlace de invitado.|E perfil ta skonde kamber i boton den Kay Premium. E no ta un slòt: un hende ku konosé Home Assistant por habri su otro páginanan. Pa un hende ku bo no ta konfia, usa e link di bishita.|Het profiel verbergt kamers en knoppen in Kay Premium. Het is geen slot: wie Home Assistant kent, kan de andere pagina's openen. Gebruik voor iemand die je niet vertrouwt de gastlink.
+Kalite pwofil|Type de profil|Kind of profile|Tipo de perfil|Tipo di perfil|Soort profiel
+Wè tout bagay|Voit tout|Sees everything|Ve todo|Ta mira tur kos|Ziet alles
+Paran|Parent|Parent|Padre o madre|Mayor|Ouder
+Timoun|Enfant|Child|Niño|Mucha|Kind
+Anplwaye|Employé|Staff|Empleado|Empleado|Personeel
+Pèsonalize|Personnalisé|Custom|Personalizado|Personalisá|Aangepast
+Chanm li wè|Pièces visibles|Rooms they see|Habitaciones que ve|Kamber ku e ta mira|Zichtbare kamers
+Tout chanm yo|Toutes les pièces|All rooms|Todas las habitaciones|Tur kamber|Alle kamers
+Sa li ka itilize|Ce qui est permis|What they can use|Lo que puede usar|Loke e por usa|Wat is toegestaan
+Bouton yon sèl touche yo|Boutons d'ambiance|One-touch buttons|Botones de un toque|Botonnan di un toke|Knoppen met één tik
+Pòt ak pòtay|Portes et portail|Doors and gates|Puertas y portón|Porta i porton|Deuren en poorten
+Kamera ak sonèt|Caméras et sonnette|Cameras and doorbell|Cámaras y timbre|Kamera i bèl|Camera's en deurbel
+Priz|Prises|Plugs|Enchufes|Stòpkontakt|Stekkers
+Klimatizasyon|Climatisation|Air conditioning|Climatización|Èrko|Klimaat
+Paj Sistèm ak kouran|Page Système et courant|System page and power|Página Sistema y corriente|Página Sistema i koriente|Systeempagina en stroom
+Pale ak IA a|Parler à l'IA|Talk to the AI|Hablar con la IA|Papia ku e AI|Praten met de AI
+Gade sa li pral wè|Aperçu de ce que cette personne verra|Preview what they will see|Ver lo que verá|Mira loke e lo mira|Bekijk wat deze persoon ziet
+Moun sa a wè tout bagay.|Cette personne voit tout.|This person sees everything.|Esta persona lo ve todo.|E hende akí ta mira tur kos.|Deze persoon ziet alles.
+Soti nan apèsi a|Quitter l'aperçu|Leave the preview|Salir de la vista previa|Sali for di e bista|Voorbeeld sluiten
+Mak pa w ak rapò PDF|Votre marque et rapport PDF|Your brand and PDF report|Tu marca e informe PDF|Bo marka i rapòrt PDF|Je merk en pdf-rapport
+Mak|Marque|Brand|Marca|Marka|Merk
+Sèvis|Service|Service|Servicio|Servisio|Service
+Kay sa a deja resevwa mak {}.|Cette maison reçoit déjà la marque {}.|This home already receives the brand {}.|Esta casa ya recibe la marca {}.|E kas akí ta risibí e marka {} kaba.|Dit huis krijgt al het merk {}.
+Non, logo ak koulè w parèt nan kay sa a ak sou rapò a. Kay kliyan ki konekte ak sèvè w la resevwa yo poukont yo.|Votre nom, logo et couleur apparaissent dans cette maison et sur le rapport. Les maisons clientes reliées à votre serveur les reçoivent toutes seules.|Your name, logo and colour appear in this home and on the report. Customer homes joined to your server receive them by themselves.|Tu nombre, logo y color aparecen en esta casa y en el informe. Las casas de clientes unidas a tu servidor los reciben solas.|Bo nòmber, logo i koló ta sali den e kas akí i riba e rapòrt. Kas di kliente konektá ku bo server ta risibí nan pa nan mes.|Je naam, logo en kleur verschijnen in dit huis en op het rapport. Klanthuizen die met je server verbonden zijn krijgen ze vanzelf.
+Non konpayi w|Nom de votre entreprise|Your company name|Nombre de tu empresa|Nòmber di bo kompania|Naam van je bedrijf
+Telefòn|Téléphone|Phone|Teléfono|Telefòn|Telefoon
+Imèl oswa sit|E-mail ou site|Email or website|Correo o sitio web|Email òf website|E-mail of website
+Logo|Logo|Logo|Logo|Logo|Logo
+Retire logo a|Retirer le logo|Remove the logo|Quitar el logo|Kita e logo|Logo verwijderen
+Itilize koulè pa m nan ekran an|Utiliser ma couleur à l'écran|Use my colour on the screen|Usar mi color en la pantalla|Usa mi koló riba e pantaya|Mijn kleur op het scherm gebruiken
+Koulè|Couleur|Colour|Color|Koló|Kleur
+Rapò pou kliyan an|Rapport pour le client|Report for the customer|Informe para el cliente|Rapòrt pa e kliente|Rapport voor de klant
+Nòt ki nan rapò a|Note dans le rapport|Note in the report|Nota en el informe|Nota den e rapòrt|Opmerking in het rapport
+Telechaje rapò PDF a|Télécharger le rapport PDF|Download the PDF report|Descargar el informe PDF|Baha e rapòrt PDF|Pdf-rapport downloaden
+Rapò a ap telechaje.|Le rapport se télécharge.|The report is downloading.|El informe se está descargando.|E rapòrt ta bahando.|Het rapport wordt gedownload.
+Rapò a gen chanm, aparèy ak fonksyon yo. Sere chanjman w yo anvan ou telechaje l.|Le rapport contient les pièces, les appareils et les fonctions. Enregistrez vos changements avant de le télécharger.|The report lists rooms, devices and functions. Save your changes before you download it.|El informe incluye habitaciones, aparatos y funciones. Guarda tus cambios antes de descargarlo.|E rapòrt tin kamber, aparato i funshonnan. Warda bo kambionan promé ku bo baha e.|Het rapport bevat kamers, apparaten en functies. Sla je wijzigingen op voordat je het downloadt.
+Ekri non konpayi w.|Écrivez le nom de votre entreprise.|Enter your company name.|Escribe el nombre de tu empresa.|Skirbi nòmber di bo kompania.|Vul de naam van je bedrijf in.
+Imaj sa a pa ka louvri.|Cette image ne s'ouvre pas.|This image cannot be opened.|Esta imagen no se puede abrir.|E imágen akí no por habri.|Deze afbeelding kan niet worden geopend.
+Chèche yon pòt, yon moun, yon dat|Chercher une porte, une personne, une date|Search a door, a person, a date|Buscar una puerta, una persona, una fecha|Buska un porta, un hende, un fecha|Zoek een deur, persoon of datum
+Chèche nan jounal la|Chercher dans le journal|Search the journal|Buscar en el registro|Buska den e registro|Zoeken in het logboek
+Tout|Tout|All|Todo|Tur|Alles
+Pòt|Portes|Doors|Puertas|Porta|Deuren
+Sonèt|Sonnette|Doorbell|Timbre|Bèl|Deurbel
+M ap li jounal la.|Lecture du journal.|Reading the journal.|Leyendo el registro.|Lesando e registro.|Het logboek wordt gelezen.
+Pa gen anyen ki koresponn.|Rien ne correspond.|Nothing matches.|Nada coincide.|Nada no ta koresponde.|Niets gevonden.
+Montre plis|Afficher plus|Show more|Mostrar más|Mustra mas|Meer tonen
+Fèt pa {}|Par {}|By {}|Por {}|Pa {}|Door {}
+Alam limen, tout moun deyò|Alarme activée, absents|Alarm on, everyone out|Alarma activada, todos fuera|Alarma sendé, tur hende pafó|Alarm aan, iedereen weg
+Alam limen, moun lakay|Alarme activée, présents|Alarm on, people home|Alarma activada, en casa|Alarma sendé, hende na kas|Alarm aan, mensen thuis
+Alam limen, lannwit|Alarme activée, nuit|Alarm on, night|Alarma activada, noche|Alarma sendé, anochi|Alarm aan, nacht
+Alam limen, vakans|Alarme activée, vacances|Alarm on, holiday|Alarma activada, vacaciones|Alarma sendé, fakansi|Alarm aan, vakantie
+Alam limen|Alarme activée|Alarm on|Alarma activada|Alarma sendé|Alarm aan
+Alam etenn|Alarme désactivée|Alarm off|Alarma desactivada|Alarma pagá|Alarm uit
+ALAM NAN SONNEN|L'ALARME A SONNÉ|THE ALARM RANG|SONÓ LA ALARMA|E ALARMA A ZONA|HET ALARM GING AF
+Seri a louvri|Serrure ouverte|Unlocked|Cerradura abierta|Slòt habrí|Slot open
+Seri a fèmen|Serrure fermée|Locked|Cerradura cerrada|Slòt será|Slot dicht
+Mouvman|Mouvement|Movement|Movimiento|Moveshon|Beweging
+Moun sonnen|On a sonné|Someone rang|Llamaron al timbre|Un hende a zona bèl|Er is aangebeld
+Kouran koupe|Coupure de courant|Power out|Se fue la luz|Koriente a bai|Stroom uitgevallen
+Kouran tounen|Courant revenu|Power back|Volvió la luz|Koriente a bini bèk|Stroom terug
+Louvri foto a|Ouvrir la photo|Open the photo|Abrir la foto|Habri e potrèt|Foto openen
+Foto sa a pa la ankò.|Cette photo n'existe plus.|This photo is gone.|Esta foto ya no existe.|E potrèt akí no ta ei mas.|Deze foto is er niet meer.
+Foto|Photo|Photo|Foto|Potrèt|Foto
+Rapò enstalasyon|Rapport d'installation|Installation report|Informe de instalación|Rapòrt di instalashon|Installatierapport
+Kantite chanm|Nombre de pièces|Number of rooms|Número de habitaciones|Kantidat di kamber|Aantal kamers
+Aparèy ki konekte|Appareils connectés|Connected devices|Aparatos conectados|Aparato konektá|Verbonden apparaten
+Aparèy nan chak chanm|Appareils par pièce|Devices in each room|Aparatos por habitación|Aparato den kada kamber|Apparaten per kamer
+San chanm|Sans pièce|No room|Sin habitación|Sin kamber|Zonder kamer
+Pou verifye|À vérifier|To check|Para revisar|Pa kontrolá|Te controleren
+Tout bagay te mache lè rapò a fèt.|Tout fonctionnait au moment du rapport.|Everything worked when this report was made.|Todo funcionaba al hacer el informe.|Tur kos tabata funshoná ora a traha e rapòrt.|Alles werkte toen dit rapport werd gemaakt.
+Nòt enstalatè a|Note de l'installateur|Installer's note|Nota del instalador|Nota di e instaladó|Opmerking van de installateur
+Siyati kliyan an|Signature du client|Customer's signature|Firma del cliente|Firma di e kliente|Handtekening klant
+Siyati enstalatè a|Signature de l'installateur|Installer's signature|Firma del instalador|Firma di e instaladó|Handtekening installateur
+Kòd alam ak modpas yo pa janm nan rapò sa a.|Les codes d'alarme et mots de passe ne figurent jamais dans ce rapport.|Alarm codes and passwords are never in this report.|Los códigos de alarma y contraseñas nunca están en este informe.|Kódigo di alarma i password nunka ta den e rapòrt akí.|Alarmcodes en wachtwoorden staan nooit in dit rapport.
+Alèt kouran|Alerte de consommation|Power alert|Aviso de consumo|Aviso di konsumo|Verbruiksmelding
